@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Schulwissen Bayern</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Schulwissen">
+<meta name="theme-color" content="#1f4e8c">
+<style>
+  :root{--bg:#f6f7fb;--fg:#1b1e27;--card:#fff;--accent:#1f4e8c;--accent-fg:#fff;--muted:#6b7280;--user:#dbe8ff;--line:#e3e6ee}
+  @media (prefers-color-scheme:dark){:root{--bg:#12141a;--fg:#e8eaf0;--card:#1c1f28;--accent:#7aa7ff;--accent-fg:#10131a;--muted:#9aa1b0;--user:#26324d;--line:#2a2e3a}}
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--fg);display:flex;flex-direction:column;
+       padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+  header{display:flex;align-items:center;gap:8px;padding:10px 12px;border-bottom:1px solid var(--line);background:var(--card)}
+  header h1{font-size:17px;margin:0;flex:1}
+  button,select,input,textarea{font:inherit;color:inherit}
+  .btn{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:7px 11px;cursor:pointer}
+  .btn.primary{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+  .btn:disabled{opacity:.6}
+  #filter{display:flex;gap:8px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line)}
+  #chips{display:flex;gap:6px;overflow-x:auto;flex:1;padding-bottom:2px}
+  .chip{white-space:nowrap;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 12px;cursor:pointer;font-size:14px}
+  .chip.on{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+  #stufe{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:5px 6px}
+  #status{font-size:12px;color:var(--muted);padding:4px 12px;min-height:22px}
+  #chat{flex:1;overflow-y:auto;padding:10px 12px;display:flex;flex-direction:column;gap:10px}
+  .msg{max-width:min(720px,92%);padding:10px 13px;border-radius:14px;line-height:1.45;word-wrap:break-word;overflow-wrap:anywhere}
+  .msg.user{align-self:flex-end;background:var(--user)}
+  .msg.bot{align-self:flex-start;background:var(--card);border:1px solid var(--line)}
+  .karte{margin-top:8px;padding:8px 10px;border-left:3px solid var(--accent);background:var(--bg);border-radius:6px}
+  .tag{font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 7px;margin-left:4px}
+  .quellen{margin-top:8px;font-size:12px;color:var(--muted)}
+  #eingabe{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line);background:var(--card)}
+  #frage{flex:1;resize:none;border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--bg);max-height:140px}
+  dialog{border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--fg);max-width:min(440px,92vw)}
+  dialog label{display:block;margin:10px 0 4px;font-size:14px}
+  dialog input,dialog select{width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+  dialog p{font-size:12px;color:var(--muted);line-height:1.4}
+</style>
+</head>
+<body>
+<header>
+  <h1>Schulwissen Bayern</h1>
+  <button class="btn primary" id="upd" title="Neueste App- und Wissensdateien laden">⟳ Aktualisieren</button>
+  <button class="btn" id="set" title="Einstellungen" aria-label="Einstellungen">⚙</button>
+</header>
+<div id="filter">
+  <div id="chips"></div>
+  <select id="stufe" aria-label="Jahrgangsstufe"></select>
+</div>
+<div id="status"></div>
+<div id="chat" aria-live="polite"></div>
+<div id="eingabe">
+  <textarea id="frage" rows="1" placeholder="Frage stellen oder Stichwort suchen …"></textarea>
+  <button class="btn primary" id="senden">Senden</button>
+</div>
+
+<dialog id="dlg">
+  <h3 style="margin-top:0">Einstellungen</h3>
+  <label for="key">Anthropic-API-Schlüssel (für KI-Antworten online)</label>
+  <input id="key" type="password" autocomplete="off" placeholder="sk-ant-…">
+  <label for="modell">Modell</label>
+  <select id="modell"></select>
+  <p>Der Schlüssel wird nur auf diesem Gerät gespeichert. Die Kosten laufen über dein Anthropic-API-Konto (console.anthropic.com), getrennt vom Chat-Abo. Ohne Schlüssel oder ohne Internet durchsucht die App nur das Wissenspaket.</p>
+  <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:8px">
+    <button class="btn" id="leeren">Chat leeren</button>
+    <button class="btn primary" id="speichern">Speichern</button>
+  </div>
+</dialog>
+
+<script>
+const FAECHER = ["Deutsch","Latein","Chemie","Physik","Biologie","Geografie","Politik und Gesellschaft","Informatik","Wirtschaft und Recht","Musik","Mathematik","Englisch","Religion","Geschichte"];
+const MODELLE = {"claude-sonnet-5-5":"Sonnet 5.5 (beste Antworten)","claude-haiku-5-5":"Haiku 5.5 (schneller)"};
+let wissen = {version:"–", eintraege:[]};
+let fach = "Alle", stufe = "Alle", verlauf = [];
+const $ = s => document.querySelector(s);
+const store = {
+  get(k,d){ try{ const v=localStorage.getItem(k); return v===null?d:v; }catch(e){ return d; } },
+  set(k,v){ try{ localStorage.setItem(k,v); }catch(e){} }
+};
+
+function esc(s){ return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function fmt(s){ return esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\n/g,"<br>"); }
+function norm(s){ return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ß/g,"ss"); }
+function zeigeStatus(t){ $("#status").textContent = t; }
+function add(rolle, html){
+  const d = document.createElement("div");
+  d.className = "msg " + rolle; d.innerHTML = html;
+  $("#chat").appendChild(d); d.scrollIntoView({block:"end"});
+  return d;
+}
+
+async function ladeWissen(erzwingen){
+  try{
+    const r = await fetch("wissen.json" + (erzwingen ? "?t=" + Date.now() : ""), {cache: erzwingen ? "reload" : "default"});
+    if(!r.ok) throw new Error(r.status);
+    wissen = await r.json();
+  }catch(e){ /* offline: Service Worker liefert die gespeicherte Version */ }
+  zeigeStatus("Wissenspaket Version " + wissen.version + " · " + wissen.eintraege.length + " Einträge");
+}
+
+const FUELLWORTE = new Set(("was ist sind ein eine einen einem einer der die das den dem des und oder wie wer wann wo warum wieso " +
+  "weshalb mit von bei fur auf mir mich mein meine ich du bitte kannst erklare erklar erklaren nicht zum zur im in an als auch " +
+  "gibt es man kann wird wurde haben hat sich dass wenn dann nur noch sehr mal gib zeig sag").split(" "));
+
+function suche(q, n){
+  n = n || 4;
+  const woerter = norm(q).split(/[^a-z0-9]+/).filter(w => w.length > 2 && !FUELLWORTE.has(w));
+  if(!woerter.length) return [];
+  return wissen.eintraege
+    .filter(e => (fach==="Alle" || e.fach===fach) && (stufe==="Alle" || !e.stufe || e.stufe===stufe))
+    .map(e => {
+      const t = norm(e.thema), x = norm(e.text);
+      const tags = (e.tags||[]).map(norm);
+      let s = 0;
+      for(const w of woerter){
+        if(t.includes(w)) s += 3;
+        for(const tg of tags){
+          if(tg === w) s += 4;
+          else if((tg.length >= 3 && w.includes(tg)) || (w.length >= 4 && tg.includes(w))) s += 2;
+        }
+        if(x.includes(w)) s += 1;
+      }
+      return {e, s};
+    })
+    .filter(o => o.s > 0).sort((a,b) => b.s - a.s).slice(0, n).map(o => o.e);
+}
+
+function karten(l){
+  return l.map(e => '<div class="karte"><b>' + esc(e.thema) + '</b><span class="tag">' + esc(e.fach) + '</span><br>' + fmt(e.text) + '</div>').join("");
+}
+function quellen(l){
+  return l.length ? '<div class="quellen">Wissenspaket: ' + l.map(e => esc(e.thema)).join(" · ") + '</div>' : "";
+}
+
+async function frageClaude(q, treffer, key){
+  const ctx = treffer.map(e => "- [" + e.fach + "] " + e.thema + ": " + e.text).join("\n");
+  const system =
+    "Du bist ein geduldiger, präziser Nachhilfelehrer für Schülerinnen und Schüler an bayerischen Gymnasien (LehrplanPLUS). " +
+    "Aktuelles Fach: " + (fach==="Alle" ? "nicht festgelegt (erkenne es aus der Frage)" : fach) + ". " +
+    "Jahrgangsstufe: " + (stufe==="Alle" ? "nicht festgelegt" : stufe) + ". " +
+    "Antworte auf Deutsch, klar und altersgerecht, in kurzen Schritten mit Beispielen. " +
+    "Wenn du dir bei Fakten, Jahreszahlen, Formeln oder Formen nicht sicher bist, sag das offen und rate nicht. " +
+    "Erfinde keine Lehrplaninhalte. Erkläre den Lösungsweg, damit die Person es versteht." +
+    (ctx ? "\n\nRelevante Einträge aus dem Wissenspaket (nutze sie, wenn sie passen):\n" + ctx : "");
+  const messages = verlauf.slice(-10).concat([{role:"user", content:q}]);
+  const r = await fetch("https://api.anthropic.com/v1/messages", {
+    method: "POST",
+    headers: {
+      "content-type": "application/json",
+      "x-api-key": key,
+      "anthropic-version": "2023-06-01",
+      "anthropic-dangerous-direct-browser-access": "true"
+    },
+    body: JSON.stringify({model: store.get("modell","claude-sonnet-5-5"), max_tokens: 1500, system, messages})
+  });
+  if(!r.ok){ const t = await r.text(); throw new Error(r.status + " " + t.slice(0,300)); }
+  const d = await r.json();
+  const text = (d.content||[]).filter(b => b.type==="text").map(b => b.text).join("").trim() || "(leere Antwort)";
+  verlauf.push({role:"user", content:q}, {role:"assistant", content:text});
+  return text;
+}
+
+async function senden(){
+  const q = $("#frage").value.trim();
+  if(!q) return;
+  $("#frage").value = ""; $("#frage").style.height = "auto";
+  add("user", fmt(q));
+  const treffer = suche(q);
+  const key = store.get("apikey","");
+  if(key && navigator.onLine){
+    const warte = add("bot","<i>Denke nach …</i>");
+    try{
+      const antwort = await frageClaude(q, treffer, key);
+      warte.innerHTML = fmt(antwort) + quellen(treffer);
+    }catch(e){
+      warte.innerHTML = "KI-Anfrage fehlgeschlagen: " + esc(e.message || e) +
+        (treffer.length ? "<br><br>Offline-Treffer aus dem Wissenspaket:" + karten(treffer) : "");
+    }
+  }else{
+    add("bot", treffer.length
+      ? "Offline-Treffer aus dem Wissenspaket:" + karten(treffer)
+      : "Dazu habe ich im Wissenspaket nichts gefunden. Für KI-Antworten brauchst du Internet und einen API-Schlüssel (⚙).");
+  }
+}
+
+async function aktualisieren(){
+  const b = $("#upd");
+  b.disabled = true; b.textContent = "Aktualisiere …";
+  try{
+    if("caches" in window){ const keys = await caches.keys(); await Promise.all(keys.map(k => caches.delete(k))); }
+    if("serviceWorker" in navigator){ const reg = await navigator.serviceWorker.getRegistration(); if(reg) await reg.update(); }
+    await ladeWissen(true);
+    await Promise.all(["./","index.html","manifest.webmanifest"].map(u => fetch(u,{cache:"reload"}).catch(()=>{})));
+    zeigeStatus("Aktualisiert: Version " + wissen.version + " · " + wissen.eintraege.length + " Einträge. Bei Änderungen an der App selbst: einmal neu starten.");
+  }catch(e){
+    zeigeStatus("Aktualisieren fehlgeschlagen – bitte Internetverbindung prüfen.");
+  }
+  b.disabled = false; b.textContent = "⟳ Aktualisieren";
+}
+
+function baueFilter(){
+  const chips = $("#chips");
+  ["Alle"].concat(FAECHER).forEach(f => {
+    const c = document.createElement("button");
+    c.className = "chip" + (f===fach ? " on" : ""); c.textContent = f;
+    c.onclick = () => { fach = f; chips.querySelectorAll(".chip").forEach(x => x.classList.toggle("on", x.textContent===f)); };
+    chips.appendChild(c);
+  });
+  const s = $("#stufe");
+  ["Alle","5","6","7","8","9","10","11","12","13"].forEach(v => {
+    const o = document.createElement("option"); o.value = v; o.textContent = v==="Alle" ? "Alle Stufen" : "Jgst. " + v; s.appendChild(o);
+  });
+  s.onchange = () => { stufe = s.value; };
+}
+
+function baueEinstellungen(){
+  const m = $("#modell");
+  Object.keys(MODELLE).forEach(k => { const o = document.createElement("option"); o.value = k; o.textContent = MODELLE[k]; m.appendChild(o); });
+  $("#set").onclick = () => { $("#key").value = store.get("apikey",""); m.value = store.get("modell","claude-sonnet-5-5"); $("#dlg").showModal(); };
+  $("#speichern").onclick = () => { store.set("apikey", $("#key").value.trim()); store.set("modell", m.value); $("#dlg").close(); };
+  $("#leeren").onclick = () => { verlauf = []; $("#chat").innerHTML = ""; $("#dlg").close(); };
+}
+
+(async function start(){
+  baueFilter(); baueEinstellungen();
+  $("#upd").onclick = aktualisieren;
+  $("#senden").onclick = senden;
+  $("#frage").addEventListener("keydown", e => { if(e.key==="Enter" && !e.shiftKey){ e.preventDefault(); senden(); } });
+  $("#frage").addEventListener("input", e => { e.target.style.height = "auto"; e.target.style.height = e.target.scrollHeight + "px"; });
+  if("serviceWorker" in navigator){ navigator.serviceWorker.register("sw.js").catch(()=>{}); }
+  await ladeWissen(false);
+  add("bot", "Hallo! Wähle oben ein Fach und stell deine Frage. Mit Internet und API-Schlüssel (⚙) antwortet die KI, sonst durchsuche ich das Wissenspaket offline. Bei Fakten, Formeln und Jahreszahlen bitte immer kurz mit Schulbuch oder Heft abgleichen.");
+})();
+</script>
+</body>
+</html>
