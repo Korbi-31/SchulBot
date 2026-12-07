@@ -24,11 +24,11 @@
   .btn{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:7px 11px;cursor:pointer}
   .btn.primary{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
   .btn:disabled{opacity:.6}
-  #filter{display:flex;gap:8px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line)}
-  #chips{display:flex;gap:6px;overflow-x:auto;flex:1;padding-bottom:2px}
+  #filter{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 12px;border-bottom:1px solid var(--line)}
+  #chips{display:flex;gap:6px;overflow-x:auto;flex:1 1 220px;min-width:0;padding-bottom:2px}
   .chip{white-space:nowrap;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 12px;cursor:pointer;font-size:14px}
   .chip.on{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
-  #stufe{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:5px 6px}
+  #stufe,#stil{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:5px 6px;max-width:48%}
   #status{font-size:12px;color:var(--muted);padding:4px 12px;min-height:22px}
   #chat{flex:1;overflow-y:auto;padding:10px 12px;display:flex;flex-direction:column;gap:10px}
   .msg{max-width:min(720px,92%);padding:10px 13px;border-radius:14px;line-height:1.45;word-wrap:break-word;overflow-wrap:anywhere}
@@ -41,7 +41,7 @@
   #frage{flex:1;resize:none;border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--bg);max-height:140px}
   dialog{border:1px solid var(--line);border-radius:14px;background:var(--card);color:var(--fg);max-width:min(440px,92vw)}
   dialog label{display:block;margin:10px 0 4px;font-size:14px}
-  dialog input,dialog select{width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+  dialog input,dialog select,dialog textarea{width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
   dialog p{font-size:12px;color:var(--muted);line-height:1.4}
 </style>
 </head>
@@ -54,6 +54,7 @@
 <div id="filter">
   <div id="chips"></div>
   <select id="stufe" aria-label="Jahrgangsstufe"></select>
+  <select id="stil" aria-label="Antwortstil"></select>
 </div>
 <div id="status"></div>
 <div id="chat" aria-live="polite"></div>
@@ -68,6 +69,8 @@
   <input id="key" type="password" autocomplete="off" placeholder="sk-ant-…">
   <label for="modell">Modell</label>
   <select id="modell"></select>
+  <label for="zusatz">Eigener Zusatzwunsch an die KI (optional)</label>
+  <textarea id="zusatz" rows="3" placeholder="z. B. Erkläre bitte besonders kurz und mit Beispielen aus dem Alltag."></textarea>
   <p>Der Schlüssel wird nur auf diesem Gerät gespeichert. Die Kosten laufen über dein Anthropic-API-Konto (console.anthropic.com), getrennt vom Chat-Abo. Ohne Schlüssel oder ohne Internet durchsucht die App nur das Wissenspaket.</p>
   <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:8px">
     <button class="btn" id="leeren">Chat leeren</button>
@@ -77,8 +80,15 @@
 
 <script>
 const FAECHER = ["Deutsch","Latein","Chemie","Physik","Biologie","Geografie","Politik und Gesellschaft","Informatik","Wirtschaft und Recht","Musik","Mathematik","Englisch","Religion","Geschichte"];
-const MODELLE = {"claude-sonnet-5-5":"Sonnet 5.5 (beste Antworten)","claude-haiku-5-5":"Haiku 5.5 (schneller)"};
+const STANDARD_BOT = {
+  version: "eingebaut", standardModell: "claude-sonnet-5-5", maxTokens: 1500, trefferAnzahl: 4,
+  modelle: {"claude-sonnet-5-5":"Sonnet 5.5 (beste Antworten)","claude-haiku-5-5":"Haiku 5.5 (schneller)"},
+  grundprompt: "Du bist ein geduldiger, präziser Nachhilfelehrer für Schülerinnen und Schüler an bayerischen Gymnasien (LehrplanPLUS). Antworte auf Deutsch, klar und altersgerecht, in kurzen Schritten mit Beispielen. Wenn du dir bei Fakten, Jahreszahlen, Formeln oder Formen nicht sicher bist, sag das offen und rate nicht. Erfinde keine Lehrplaninhalte. Erkläre den Lösungsweg, damit die Person es versteht.",
+  kontexthinweis: "Relevante Einträge aus dem Wissenspaket (nutze sie, wenn sie passen):",
+  stile: [{id:"standard", name:"Standard", prompt:""}], faecher: {}, stufen: {}
+};
 let wissen = {version:"–", eintraege:[]};
+let bot = STANDARD_BOT;
 let fach = "Alle", stufe = "Alle", verlauf = [];
 const $ = s => document.querySelector(s);
 const store = {
@@ -90,6 +100,7 @@ function esc(s){ return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",
 function fmt(s){ return esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>").replace(/\n/g,"<br>"); }
 function norm(s){ return String(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ß/g,"ss"); }
 function zeigeStatus(t){ $("#status").textContent = t; }
+function statusText(){ return "Wissenspaket " + wissen.version + " · " + wissen.eintraege.length + " Einträge · Bot-Paket " + bot.version; }
 function add(rolle, html){
   const d = document.createElement("div");
   d.className = "msg " + rolle; d.innerHTML = html;
@@ -103,12 +114,37 @@ async function ladeWissen(erzwingen){
     if(!r.ok) throw new Error(r.status);
     wissen = await r.json();
   }catch(e){ /* offline: Service Worker liefert die gespeicherte Version */ }
-  zeigeStatus("Wissenspaket Version " + wissen.version + " · " + wissen.eintraege.length + " Einträge");
 }
 
-const FUELLWORTE = new Set(("was ist sind ein eine einen einem einer der die das den dem des und oder wie wer wann wo warum wieso " +
-  "weshalb mit von bei fur auf mir mich mein meine ich du bitte kannst erklare erklar erklaren nicht zum zur im in an als auch " +
-  "gibt es man kann wird wurde haben hat sich dass wenn dann nur noch sehr mal gib zeig sag").split(" "));
+async function ladeBot(erzwingen){
+  try{
+    const r = await fetch("bot.json" + (erzwingen ? "?t=" + Date.now() : ""), {cache: erzwingen ? "reload" : "default"});
+    if(!r.ok) throw new Error(r.status);
+    bot = Object.assign({}, STANDARD_BOT, await r.json());
+  }catch(e){ /* sonst bleiben die eingebauten Standardwerte */ }
+  baueStil(); fuelleModelle();
+}
+
+function baueStil(){
+  const s = $("#stil"); s.innerHTML = "";
+  (bot.stile || []).forEach(x => {
+    const o = document.createElement("option"); o.value = x.id; o.textContent = x.name; s.appendChild(o);
+  });
+  const gespeichert = store.get("stil", "");
+  if((bot.stile || []).some(x => x.id === gespeichert)) s.value = gespeichert;
+}
+
+function fuelleModelle(){
+  const m = $("#modell"); m.innerHTML = "";
+  Object.keys(bot.modelle || {}).forEach(k => {
+    const o = document.createElement("option"); o.value = k; o.textContent = bot.modelle[k]; m.appendChild(o);
+  });
+}
+
+function aktuellesModell(){
+  const gespeichert = store.get("modell", "");
+  return (bot.modelle && bot.modelle[gespeichert]) ? gespeichert : bot.standardModell;
+}
 
 function suche(q, n){
   n = n || 4;
@@ -132,6 +168,9 @@ function suche(q, n){
     })
     .filter(o => o.s > 0).sort((a,b) => b.s - a.s).slice(0, n).map(o => o.e);
 }
+const FUELLWORTE = new Set(("was ist sind ein eine einen einem einer der die das den dem des und oder wie wer wann wo warum wieso " +
+  "weshalb mit von bei fur auf mir mich mein meine ich du bitte kannst erklare erklar erklaren nicht zum zur im in an als auch " +
+  "gibt es man kann wird wurde haben hat sich dass wenn dann nur noch sehr mal gib zeig sag").split(" "));
 
 function karten(l){
   return l.map(e => '<div class="karte"><b>' + esc(e.thema) + '</b><span class="tag">' + esc(e.fach) + '</span><br>' + fmt(e.text) + '</div>').join("");
@@ -140,16 +179,29 @@ function quellen(l){
   return l.length ? '<div class="quellen">Wissenspaket: ' + l.map(e => esc(e.thema)).join(" · ") + '</div>' : "";
 }
 
+function stufenText(){
+  const n = parseInt(stufe, 10);
+  if(isNaN(n)) return "";
+  const k = n <= 7 ? "unterstufe" : n <= 10 ? "mittelstufe" : "oberstufe";
+  return (bot.stufen || {})[k] || "";
+}
+
+function baueSystem(treffer){
+  const teile = [bot.grundprompt];
+  teile.push("Aktuelles Fach: " + (fach==="Alle" ? "nicht festgelegt - erkenne das Fach aus der Frage und beachte dessen Besonderheiten." : fach) +
+             ". Jahrgangsstufe: " + (stufe==="Alle" ? "nicht festgelegt" : stufe) + ".");
+  const fp = fach !== "Alle" ? (bot.faecher || {})[fach] : "";
+  if(fp) teile.push(fp);
+  const st = stufenText(); if(st) teile.push(st);
+  const s = (bot.stile || []).find(x => x.id === $("#stil").value);
+  if(s && s.prompt) teile.push("Antwortstil: " + s.prompt);
+  const zusatz = store.get("zusatz", "").trim();
+  if(zusatz) teile.push("Zusatzwunsch der Person (betrifft nur Stil und Form, nicht Fachinhalt oder Ehrlichkeit): " + zusatz);
+  if(treffer.length) teile.push(bot.kontexthinweis + "\n" + treffer.map(e => "- [" + e.fach + "] " + e.thema + ": " + e.text).join("\n"));
+  return teile.join("\n\n");
+}
+
 async function frageClaude(q, treffer, key){
-  const ctx = treffer.map(e => "- [" + e.fach + "] " + e.thema + ": " + e.text).join("\n");
-  const system =
-    "Du bist ein geduldiger, präziser Nachhilfelehrer für Schülerinnen und Schüler an bayerischen Gymnasien (LehrplanPLUS). " +
-    "Aktuelles Fach: " + (fach==="Alle" ? "nicht festgelegt (erkenne es aus der Frage)" : fach) + ". " +
-    "Jahrgangsstufe: " + (stufe==="Alle" ? "nicht festgelegt" : stufe) + ". " +
-    "Antworte auf Deutsch, klar und altersgerecht, in kurzen Schritten mit Beispielen. " +
-    "Wenn du dir bei Fakten, Jahreszahlen, Formeln oder Formen nicht sicher bist, sag das offen und rate nicht. " +
-    "Erfinde keine Lehrplaninhalte. Erkläre den Lösungsweg, damit die Person es versteht." +
-    (ctx ? "\n\nRelevante Einträge aus dem Wissenspaket (nutze sie, wenn sie passen):\n" + ctx : "");
   const messages = verlauf.slice(-10).concat([{role:"user", content:q}]);
   const r = await fetch("https://api.anthropic.com/v1/messages", {
     method: "POST",
@@ -159,7 +211,7 @@ async function frageClaude(q, treffer, key){
       "anthropic-version": "2023-06-01",
       "anthropic-dangerous-direct-browser-access": "true"
     },
-    body: JSON.stringify({model: store.get("modell","claude-sonnet-5-5"), max_tokens: 1500, system, messages})
+    body: JSON.stringify({model: aktuellesModell(), max_tokens: bot.maxTokens || 1500, system: baueSystem(treffer), messages})
   });
   if(!r.ok){ const t = await r.text(); throw new Error(r.status + " " + t.slice(0,300)); }
   const d = await r.json();
@@ -173,7 +225,7 @@ async function senden(){
   if(!q) return;
   $("#frage").value = ""; $("#frage").style.height = "auto";
   add("user", fmt(q));
-  const treffer = suche(q);
+  const treffer = suche(q, bot.trefferAnzahl || 4);
   const key = store.get("apikey","");
   if(key && navigator.onLine){
     const warte = add("bot","<i>Denke nach …</i>");
@@ -182,11 +234,12 @@ async function senden(){
       warte.innerHTML = fmt(antwort) + quellen(treffer);
     }catch(e){
       warte.innerHTML = "KI-Anfrage fehlgeschlagen: " + esc(e.message || e) +
-        (treffer.length ? "<br><br>Offline-Treffer aus dem Wissenspaket:" + karten(treffer) : "");
+        (treffer.length ? "<br><br>Offline-Treffer aus dem Wissenspaket:" + karten(treffer.slice(0,4)) : "");
     }
   }else{
-    add("bot", treffer.length
-      ? "Offline-Treffer aus dem Wissenspaket:" + karten(treffer)
+    const t4 = treffer.slice(0,4);
+    add("bot", t4.length
+      ? "Offline-Treffer aus dem Wissenspaket:" + karten(t4)
       : "Dazu habe ich im Wissenspaket nichts gefunden. Für KI-Antworten brauchst du Internet und einen API-Schlüssel (⚙).");
   }
 }
@@ -197,9 +250,9 @@ async function aktualisieren(){
   try{
     if("caches" in window){ const keys = await caches.keys(); await Promise.all(keys.map(k => caches.delete(k))); }
     if("serviceWorker" in navigator){ const reg = await navigator.serviceWorker.getRegistration(); if(reg) await reg.update(); }
-    await ladeWissen(true);
+    await Promise.all([ladeWissen(true), ladeBot(true)]);
     await Promise.all(["./","index.html","manifest.webmanifest"].map(u => fetch(u,{cache:"reload"}).catch(()=>{})));
-    zeigeStatus("Aktualisiert: Version " + wissen.version + " · " + wissen.eintraege.length + " Einträge. Bei Änderungen an der App selbst: einmal neu starten.");
+    zeigeStatus("Aktualisiert: " + statusText() + ". Bei Änderungen an der App selbst: einmal neu starten.");
   }catch(e){
     zeigeStatus("Aktualisieren fehlgeschlagen – bitte Internetverbindung prüfen.");
   }
@@ -219,13 +272,22 @@ function baueFilter(){
     const o = document.createElement("option"); o.value = v; o.textContent = v==="Alle" ? "Alle Stufen" : "Jgst. " + v; s.appendChild(o);
   });
   s.onchange = () => { stufe = s.value; };
+  $("#stil").onchange = () => { store.set("stil", $("#stil").value); };
 }
 
 function baueEinstellungen(){
-  const m = $("#modell");
-  Object.keys(MODELLE).forEach(k => { const o = document.createElement("option"); o.value = k; o.textContent = MODELLE[k]; m.appendChild(o); });
-  $("#set").onclick = () => { $("#key").value = store.get("apikey",""); m.value = store.get("modell","claude-sonnet-5-5"); $("#dlg").showModal(); };
-  $("#speichern").onclick = () => { store.set("apikey", $("#key").value.trim()); store.set("modell", m.value); $("#dlg").close(); };
+  $("#set").onclick = () => {
+    $("#key").value = store.get("apikey","");
+    $("#modell").value = aktuellesModell();
+    $("#zusatz").value = store.get("zusatz","");
+    $("#dlg").showModal();
+  };
+  $("#speichern").onclick = () => {
+    store.set("apikey", $("#key").value.trim());
+    store.set("modell", $("#modell").value);
+    store.set("zusatz", $("#zusatz").value.trim());
+    $("#dlg").close();
+  };
   $("#leeren").onclick = () => { verlauf = []; $("#chat").innerHTML = ""; $("#dlg").close(); };
 }
 
@@ -236,8 +298,10 @@ function baueEinstellungen(){
   $("#frage").addEventListener("keydown", e => { if(e.key==="Enter" && !e.shiftKey){ e.preventDefault(); senden(); } });
   $("#frage").addEventListener("input", e => { e.target.style.height = "auto"; e.target.style.height = e.target.scrollHeight + "px"; });
   if("serviceWorker" in navigator){ navigator.serviceWorker.register("sw.js").catch(()=>{}); }
-  await ladeWissen(false);
-  add("bot", "Hallo! Wähle oben ein Fach und stell deine Frage. Mit Internet und API-Schlüssel (⚙) antwortet die KI, sonst durchsuche ich das Wissenspaket offline. Bei Fakten, Formeln und Jahreszahlen bitte immer kurz mit Schulbuch oder Heft abgleichen.");
+  baueStil(); fuelleModelle();
+  await Promise.all([ladeWissen(false), ladeBot(false)]);
+  zeigeStatus(statusText());
+  add("bot", "Hallo! Wähle oben ein Fach, eine Jahrgangsstufe und einen Antwortstil und stell deine Frage. Mit Internet und API-Schlüssel (⚙) antwortet die KI, sonst durchsuche ich das Wissenspaket offline. Bei Fakten, Formeln und Jahreszahlen bitte immer kurz mit Schulbuch oder Heft abgleichen.");
 })();
 </script>
 </body>

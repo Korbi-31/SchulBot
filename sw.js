@@ -1,5 +1,5 @@
-const CACHE = "schulwissen-v1";
-const SHELL = ["./", "index.html", "manifest.webmanifest", "wissen.json",
+const CACHE = "schulwissen-v2";
+const SHELL = ["./", "index.html", "manifest.webmanifest", "wissen.json", "bot.json",
                "icon-192.png", "icon-512.png", "apple-touch-icon.png"];
 
 function key(url) {
