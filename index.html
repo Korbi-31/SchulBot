@@ -213,11 +213,23 @@ async function frageClaude(q, treffer, key){
     },
     body: JSON.stringify({model: aktuellesModell(), max_tokens: bot.maxTokens || 1500, system: baueSystem(treffer), messages})
   });
-  if(!r.ok){ const t = await r.text(); throw new Error(r.status + " " + t.slice(0,300)); }
+  if(!r.ok){ const t = await r.text(); console.warn("API-Fehler", r.status, t.slice(0,300)); const err = new Error("api"); err.status = r.status; err.body = t; throw err; }
   const d = await r.json();
-  const text = (d.content||[]).filter(b => b.type==="text").map(b => b.text).join("").trim() || "(leere Antwort)";
+  const text = (d.content||[]).filter(b => b.type==="text").map(b => b.text).join("").trim() || "Dazu habe ich kein Wissen.";
   verlauf.push({role:"user", content:q}, {role:"assistant", content:text});
   return text;
+}
+
+function fehlerText(e){
+  const s = e && e.status;
+  const b = String((e && e.body) || "").toLowerCase();
+  if(b.includes("credit balance")) return "Das Guthaben auf deinem API-Konto ist aufgebraucht. Bitte lade es in der Konsole auf.";
+  if(s === 401 || s === 403) return "Mit dem API-Schlüssel stimmt etwas nicht. Bitte prüfe ihn unter ⚙.";
+  if(s === 404) return "Dieses Modell ist gerade nicht verfügbar. Wähle unter ⚙ ein anderes Modell.";
+  if(s === 429) return "Gerade sind zu viele Anfragen unterwegs. Bitte warte kurz und versuche es noch einmal.";
+  if(s >= 500) return "Die KI ist gerade nicht erreichbar. Bitte versuche es später noch einmal.";
+  if(!s) return "Ich konnte die KI nicht erreichen. Bitte prüfe deine Internetverbindung.";
+  return "Dazu kann ich gerade keine Antwort geben. Bitte versuche es noch einmal.";
 }
 
 async function senden(){
@@ -233,14 +245,15 @@ async function senden(){
       const antwort = await frageClaude(q, treffer, key);
       warte.innerHTML = fmt(antwort) + quellen(treffer);
     }catch(e){
-      warte.innerHTML = "KI-Anfrage fehlgeschlagen: " + esc(e.message || e) +
-        (treffer.length ? "<br><br>Offline-Treffer aus dem Wissenspaket:" + karten(treffer.slice(0,4)) : "");
+      console.warn("KI-Anfrage fehlgeschlagen", e);
+      warte.innerHTML = esc(fehlerText(e)) +
+        (treffer.length ? "<br><br>Das habe ich dazu im Wissenspaket gefunden:" + karten(treffer.slice(0,4)) : "");
     }
   }else{
     const t4 = treffer.slice(0,4);
     add("bot", t4.length
       ? "Offline-Treffer aus dem Wissenspaket:" + karten(t4)
-      : "Dazu habe ich im Wissenspaket nichts gefunden. Für KI-Antworten brauchst du Internet und einen API-Schlüssel (⚙).");
+      : "Dazu habe ich kein Wissen. Versuch es mit anderen Stichwörtern oder wähle ein Fach. Für ausführlichere Antworten brauchst du Internet und einen API-Schlüssel (⚙).");
   }
 }
 
