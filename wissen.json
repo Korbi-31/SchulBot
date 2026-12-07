@@ -1,72 +1,3463 @@
 {
-  "version": "2026-12-06 (Startpaket)",
-  "hinweis": "Starterpaket mit allgemeinem Schulwissen. Bitte mit Lehrplan und Schulbuch abgleichen und beliebig erweitern.",
-  "eintraege": [
-    {"fach":"Deutsch","stufe":"","thema":"Literaturepochen im Überblick","tags":["epoche","aufklärung","sturm und drang","klassik","romantik","realismus"],"text":"Aufklärung (ca. 1720-1785), Sturm und Drang (ca. 1767-1785), Klassik (ca. 1786-1805), Romantik (ca. 1795-1835), Realismus (ca. 1848-1890). Die Zeitangaben sind Richtwerte und variieren je nach Lehrwerk."},
-    {"fach":"Deutsch","stufe":"","thema":"Stilmittel","tags":["metapher","vergleich","personifikation","anapher","euphemismus"],"text":"Metapher: Bildübertragung ohne \"wie\" (\"Zeitdieb\"). Vergleich: mit \"wie\" oder \"als ob\". Personifikation: Dinge handeln wie Menschen. Anapher: Wiederholung desselben Wortes am Satz- oder Versanfang. Euphemismus: beschönigende Umschreibung."},
-    {"fach":"Deutsch","stufe":"","thema":"Aufbau einer Erörterung","tags":["erörterung","argument","these","einleitung","schluss"],"text":"Einleitung (Hinführung, Fragestellung), Hauptteil (Argumente nach dem Schema These - Begründung - Beispiel, meist vom schwächeren zum stärkeren Argument), Schluss (Fazit, eigene Stellungnahme). Lineare Erörterung: nur eine Position. Dialektische Erörterung: Pro und Kontra."},
-
-    {"fach":"Latein","stufe":"","thema":"Die Deklinationen","tags":["deklination","a-deklination","o-deklination","kasus","terra"],"text":"Es gibt fünf Deklinationsklassen: a-, o-, konsonantische, i-, e- und u-Deklination (je nach Lehrbuch gezählt). a-Deklination, Singular von terra, terrae f.: Nom. terra, Gen. terrae, Dat. terrae, Akk. terram, Abl. terra."},
-    {"fach":"Latein","stufe":"","thema":"Präsens Aktiv der a-Konjugation","tags":["konjugation","präsens","laudare","a-konjugation","endungen"],"text":"laudare (loben): laudo, laudas, laudat, laudamus, laudatis, laudant. Stammformen: laudo, laudavi, laudatum. Endungen im Präsens: -o, -s, -t, -mus, -tis, -nt."},
-    {"fach":"Latein","stufe":"","thema":"AcI (Akkusativ mit Infinitiv)","tags":["aci","infinitiv","akkusativ","zeitverhältnis","dicere"],"text":"Der AcI steht nach Verben des Sagens, Meinens und Wahrnehmens. Das Subjekt steht im Akkusativ, das Prädikat im Infinitiv. Übersetzung meist mit dass-Satz: Dico puerum currere = Ich sage, dass der Junge läuft. Infinitiv Präsens = gleichzeitig, Infinitiv Perfekt = vorzeitig, Infinitiv Futur = nachzeitig."},
-    {"fach":"Latein","stufe":"","thema":"Ablativus absolutus","tags":["abl. abs.","partizip","ppp","ablativ","participium"],"text":"Der Ablativus absolutus besteht aus einem Substantiv im Ablativ und einem Partizip im Ablativ (meist PPP oder PPA). Er ist grammatisch vom Satz losgelöst und wird oft mit einem Adverbialsatz übersetzt (temporal, kausal, konzessiv, modal). Beispiel: urbe capta = nachdem die Stadt erobert worden war."},
-
-    {"fach":"Chemie","stufe":"","thema":"Atombau","tags":["atom","proton","neutron","elektron","ordnungszahl","massenzahl"],"text":"Protonen (positiv) und Neutronen (neutral) bilden den Atomkern, Elektronen (negativ) bilden die Hülle. Ordnungszahl = Protonenzahl. Massenzahl = Protonenzahl + Neutronenzahl. Ein neutrales Atom hat gleich viele Protonen wie Elektronen."},
-    {"fach":"Chemie","stufe":"","thema":"Periodensystem","tags":["periodensystem","gruppe","periode","valenzelektronen","hauptgruppe"],"text":"Die Perioden (Zeilen) geben die Zahl der besetzten Elektronenschalen an. Die Hauptgruppen (Spalten) geben die Zahl der Außenelektronen (Valenzelektronen) an. Elemente einer Hauptgruppe haben ähnliche chemische Eigenschaften."},
-    {"fach":"Chemie","stufe":"","thema":"Bindungsarten","tags":["ionenbindung","atombindung","metallbindung","elektronenpaar","salz"],"text":"Ionenbindung: Metall und Nichtmetall, Elektronenübertragung, Ionengitter (z. B. NaCl). Atombindung (Elektronenpaarbindung): Nichtmetalle teilen Elektronenpaare (z. B. H2O). Metallbindung: positive Atomrümpfe in einem Elektronengas."},
-    {"fach":"Chemie","stufe":"","thema":"Säuren, Basen und pH-Wert","tags":["säure","base","ph","brønsted","protonen","lauge"],"text":"pH < 7 sauer, pH = 7 neutral, pH > 7 basisch (alkalisch). Nach Brønsted ist eine Säure ein Protonendonator (gibt H+ ab) und eine Base ein Protonenakzeptor (nimmt H+ auf)."},
-
-    {"fach":"Physik","stufe":"","thema":"Newtonsche Gesetze","tags":["newton","trägheit","kraft","masse","beschleunigung","actio reactio"],"text":"1. Trägheitsgesetz: Ohne äußere Kraft bleibt ein Körper in Ruhe oder in gleichförmiger Bewegung. 2. Grundgesetz: F = m · a. 3. Wechselwirkungsgesetz: Kraft und Gegenkraft sind gleich groß, entgegengerichtet und greifen an verschiedenen Körpern an."},
-    {"fach":"Physik","stufe":"","thema":"Ohmsches Gesetz und Stromkreis","tags":["ohm","spannung","stromstärke","widerstand","leistung"],"text":"Ohmsches Gesetz: U = R · I (Spannung in V, Widerstand in Ohm, Stromstärke in A). Elektrische Leistung: P = U · I. Elektrische Energie: E = P · t."},
-    {"fach":"Physik","stufe":"","thema":"Mechanische Energie","tags":["energie","kinetische energie","lageenergie","geschwindigkeit","fallbeschleunigung"],"text":"Geschwindigkeit: v = s / t. Kinetische Energie: E = 1/2 · m · v². Lageenergie (potenzielle Energie): E = m · g · h mit g ≈ 9,81 m/s². Im Idealfall ohne Reibung bleibt die Summe der mechanischen Energien erhalten."},
-    {"fach":"Physik","stufe":"","thema":"Licht","tags":["lichtgeschwindigkeit","reflexion","brechung","optik"],"text":"Die Lichtgeschwindigkeit im Vakuum beträgt etwa 299 792 km/s (ca. 3 · 10^8 m/s). Reflexionsgesetz: Einfallswinkel = Reflexionswinkel (beide zum Lot gemessen). Beim Übergang in ein optisch dichteres Medium wird das Licht zum Lot hin gebrochen."},
-
-    {"fach":"Biologie","stufe":"","thema":"Aufbau der Zelle","tags":["zelle","zellkern","mitochondrien","chloroplasten","zellwand","vakuole"],"text":"Tier- und Pflanzenzellen haben Zellkern, Zellplasma, Zellmembran und Mitochondrien. Pflanzenzellen haben zusätzlich Zellwand, Chloroplasten und eine große Vakuole. Bakterien (Prokaryoten) haben keinen echten Zellkern."},
-    {"fach":"Biologie","stufe":"","thema":"Fotosynthese","tags":["fotosynthese","photosynthese","chlorophyll","glucose","sauerstoff"],"text":"6 CO2 + 6 H2O + Lichtenergie → C6H12O6 + 6 O2. Sie läuft in den Chloroplasten ab. Kohlenstoffdioxid und Wasser werden mithilfe von Licht zu Traubenzucker (Glucose) und Sauerstoff umgesetzt."},
-    {"fach":"Biologie","stufe":"","thema":"Mendelsche Regeln und DNA","tags":["mendel","vererbung","uniformität","spaltung","dna","basen","allel"],"text":"1. Uniformitätsregel: Die F1-Generation reinerbiger Eltern ist einheitlich. 2. Spaltungsregel: In der F2 spalten sich die Merkmale (bei dominant-rezessiv 3 : 1). 3. Unabhängigkeitsregel. DNA besteht aus den Basen A, T, G und C; Paarung A-T und G-C."},
-    {"fach":"Biologie","stufe":"","thema":"Evolutionsfaktoren","tags":["evolution","darwin","selektion","mutation","isolation","rekombination"],"text":"Wichtige Evolutionsfaktoren sind Mutation, Rekombination, Selektion, Isolation und Gendrift. Nach Darwin überleben und vermehren sich Individuen mit vorteilhaften Merkmalen häufiger (natürliche Selektion)."},
-
-    {"fach":"Geografie","stufe":"","thema":"Plattentektonik","tags":["platten","erdbeben","vulkan","subduktion","lithosphäre"],"text":"Die Lithosphäre ist in Platten gegliedert. Konvergente Plattengrenzen: Platten bewegen sich aufeinander zu (Subduktion, Gebirgsbildung). Divergente Grenzen: Platten bewegen sich auseinander (z. B. mittelozeanischer Rücken). Transformstörungen: Platten gleiten aneinander vorbei. An Plattengrenzen treten gehäuft Erdbeben und Vulkane auf."},
-    {"fach":"Geografie","stufe":"","thema":"Gradnetz der Erde","tags":["breitenkreis","längenkreis","äquator","nullmeridian","koordinaten"],"text":"Breitenkreise verlaufen parallel zum Äquator (0°) bis zu den Polen (90° N bzw. S). Längenkreise (Meridiane) verlaufen von Pol zu Pol, der Nullmeridian geht durch Greenwich (0°). Beide zusammen ergeben das Gradnetz."},
-    {"fach":"Geografie","stufe":"","thema":"Klimazonen der Erde","tags":["klima","tropen","subtropen","gemäßigte zone","polar"],"text":"Man unterscheidet Tropen, Subtropen, gemäßigte Zone, Subpolarzone und Polarzone. Die Zonen ergeben sich vor allem aus dem Einstrahlungswinkel der Sonne und damit aus der Breitenlage."},
-    {"fach":"Geografie","stufe":"","thema":"Bayern im Überblick","tags":["bayern","regierungsbezirk","münchen","zugspitze","franken","schwaben"],"text":"Hauptstadt ist München. Bayern hat sieben Regierungsbezirke: Oberbayern, Niederbayern, Oberpfalz, Oberfranken, Mittelfranken, Unterfranken und Schwaben. Höchster Berg Deutschlands ist die Zugspitze (2962 m)."},
-
-    {"fach":"Politik und Gesellschaft","stufe":"","thema":"Gewaltenteilung","tags":["gewaltenteilung","legislative","exekutive","judikative","bundestag","gericht"],"text":"Legislative (Gesetzgebung): Bundestag und Bundesrat. Exekutive (Ausführung): Bundesregierung und Verwaltung. Judikative (Rechtsprechung): Gerichte, an der Spitze das Bundesverfassungsgericht. Die Gewalten kontrollieren sich gegenseitig."},
-    {"fach":"Politik und Gesellschaft","stufe":"","thema":"Das Grundgesetz","tags":["grundgesetz","menschenwürde","artikel 1","grundrechte","1949"],"text":"Das Grundgesetz trat am 23. Mai 1949 in Kraft. Artikel 1 Absatz 1: Die Würde des Menschen ist unantastbar. Die Grundrechte binden Gesetzgebung, vollziehende Gewalt und Rechtsprechung."},
-    {"fach":"Politik und Gesellschaft","stufe":"","thema":"Wahlrechtsgrundsätze","tags":["wahl","wahlgrundsätze","allgemein","unmittelbar","frei","gleich","geheim"],"text":"Bundestagswahlen sind allgemein, unmittelbar, frei, gleich und geheim (Art. 38 GG)."},
-    {"fach":"Politik und Gesellschaft","stufe":"","thema":"Organe der Europäischen Union","tags":["eu","europäisches parlament","kommission","rat","eugh","europäischer rat"],"text":"Wichtige Organe: Europäisches Parlament (direkt gewählt), Europäischer Rat (Staats- und Regierungschefs), Rat der Europäischen Union (Fachminister), Europäische Kommission (schlägt Gesetze vor, wacht über die Verträge) und Gerichtshof der Europäischen Union."},
-
-    {"fach":"Informatik","stufe":"","thema":"Binärsystem","tags":["binär","dual","dezimal","bit","byte","zahlensystem"],"text":"Im Binärsystem gibt es nur 0 und 1. Umrechnung: 13 = 8 + 4 + 1 = 1101 (binär). Ein Byte besteht aus 8 Bit und kann 256 Werte darstellen."},
-    {"fach":"Informatik","stufe":"","thema":"Grundstrukturen von Algorithmen","tags":["algorithmus","sequenz","verzweigung","schleife","wiederholung","python"],"text":"Jeder Algorithmus lässt sich aus drei Grundstrukturen aufbauen: Sequenz (nacheinander), Verzweigung (if/else) und Wiederholung (Schleife, z. B. for oder while)."},
-    {"fach":"Informatik","stufe":"","thema":"Datenbanken und SQL","tags":["sql","datenbank","primärschlüssel","fremdschlüssel","select","tabelle"],"text":"Grundform einer Abfrage: SELECT Spalte FROM Tabelle WHERE Bedingung. Ein Primärschlüssel identifiziert einen Datensatz eindeutig, ein Fremdschlüssel verweist auf den Primärschlüssel einer anderen Tabelle."},
-    {"fach":"Informatik","stufe":"","thema":"Objektorientierung","tags":["klasse","objekt","attribut","methode","vererbung","oop"],"text":"Eine Klasse beschreibt Attribute (Daten) und Methoden (Verhalten). Ein Objekt ist eine konkrete Instanz einer Klasse. Durch Vererbung übernimmt eine Unterklasse Attribute und Methoden einer Oberklasse."},
-
-    {"fach":"Wirtschaft und Recht","stufe":"","thema":"Ökonomisches Prinzip","tags":["knappheit","bedürfnisse","minimalprinzip","maximalprinzip","güter"],"text":"Weil Güter knapp sind, muss gewirtschaftet werden. Maximalprinzip: Mit gegebenen Mitteln einen möglichst großen Ertrag erzielen. Minimalprinzip: Ein gegebenes Ziel mit möglichst geringem Mitteleinsatz erreichen."},
-    {"fach":"Wirtschaft und Recht","stufe":"","thema":"Rechts- und Geschäftsfähigkeit","tags":["bgb","geschäftsfähigkeit","rechtsfähigkeit","minderjährig","taschengeld","volljährig"],"text":"Rechtsfähigkeit beginnt mit Vollendung der Geburt (§ 1 BGB). Volljährig ist man mit 18 Jahren (§ 2 BGB). Kinder unter 7 sind geschäftsunfähig, Minderjährige von 7 bis 17 beschränkt geschäftsfähig (§ 106 BGB). Der Taschengeldparagraph ist § 110 BGB."},
-    {"fach":"Wirtschaft und Recht","stufe":"","thema":"Preisbildung auf dem Markt","tags":["angebot","nachfrage","gleichgewichtspreis","markt","preis"],"text":"Bei steigendem Preis sinkt in der Regel die nachgefragte Menge und das Angebot steigt. Der Gleichgewichtspreis ist der Preis, bei dem Angebot und Nachfrage übereinstimmen."},
-    {"fach":"Wirtschaft und Recht","stufe":"","thema":"Einfacher Wirtschaftskreislauf","tags":["wirtschaftskreislauf","haushalte","unternehmen","staat","ausland"],"text":"Im Wirtschaftskreislauf tauschen private Haushalte, Unternehmen, Staat und Ausland Güter, Dienstleistungen, Einkommen und Geld aus. Haushalte stellen Arbeitskraft bereit und erhalten dafür Einkommen, mit dem sie Güter kaufen."},
-
-    {"fach":"Musik","stufe":"","thema":"Notenwerte und Intervalle","tags":["noten","notenwerte","intervall","terz","quinte","oktave","prim"],"text":"Notenwerte: ganze, halbe, Viertel- und Achtelnote, jeweils halbiert. Intervalle: Prim, Sekunde, Terz, Quarte, Quinte, Sexte, Septime, Oktave (nach der Anzahl der Stufen gezählt)."},
-    {"fach":"Musik","stufe":"","thema":"Dur-Tonleiter und Dreiklänge","tags":["dur","moll","tonleiter","c-dur","halbton","dreiklang","parallele"],"text":"Dur-Tonleiter: Ganzton, Ganzton, Halbton, Ganzton, Ganzton, Ganzton, Halbton. C-Dur: c d e f g a h c. Der Dur-Dreiklang besteht aus großer Terz plus kleiner Terz, der Moll-Dreiklang aus kleiner Terz plus großer Terz. Parallele Molltonart zu C-Dur ist a-Moll."},
-    {"fach":"Musik","stufe":"","thema":"Musikepochen","tags":["barock","klassik","romantik","bach","mozart","beethoven","epoche"],"text":"Barock (ca. 1600-1750): z. B. Bach, Händel. Wiener Klassik (ca. 1750-1830): Haydn, Mozart, Beethoven. Romantik (ca. 1820-1900): z. B. Schubert, Schumann, Chopin. Die Zeitangaben sind Richtwerte."},
-
-    {"fach":"Mathematik","stufe":"","thema":"Satz des Pythagoras","tags":["pythagoras","rechtwinklig","hypotenuse","kathete","dreieck"],"text":"Im rechtwinkligen Dreieck gilt a² + b² = c², wobei c die Hypotenuse ist (die Seite gegenüber dem rechten Winkel). Beispiel: Katheten 3 und 4 ergeben c = 5."},
-    {"fach":"Mathematik","stufe":"","thema":"Quadratische Gleichungen","tags":["quadratisch","mitternachtsformel","abc-formel","diskriminante","nullstellen","parabel"],"text":"Für ax² + bx + c = 0 gilt x = (-b ± √(b² - 4ac)) / (2a). Diskriminante D = b² - 4ac: D > 0 zwei Lösungen, D = 0 eine Lösung, D < 0 keine reelle Lösung."},
-    {"fach":"Mathematik","stufe":"","thema":"Ableitungsregeln","tags":["ableitung","differenzieren","potenzregel","produktregel","kettenregel","analysis"],"text":"Potenzregel: (x^n)' = n · x^(n-1). Produktregel: (u · v)' = u' · v + u · v'. Kettenregel: (f(g(x)))' = f'(g(x)) · g'(x). Die Ableitung gibt die Steigung der Tangente an."},
-    {"fach":"Mathematik","stufe":"","thema":"Trigonometrie und binomische Formeln","tags":["sinus","kosinus","tangens","binomisch","gegenkathete","ankathete"],"text":"Im rechtwinkligen Dreieck: sin = Gegenkathete / Hypotenuse, cos = Ankathete / Hypotenuse, tan = Gegenkathete / Ankathete. Es gilt sin²x + cos²x = 1. Binomische Formeln: (a+b)² = a² + 2ab + b², (a-b)² = a² - 2ab + b², (a+b)(a-b) = a² - b²."},
-
-    {"fach":"Englisch","stufe":"","thema":"Simple Past und Present Perfect","tags":["tenses","present perfect","simple past","signal words","since","for"],"text":"Present Perfect = have/has + past participle, Bezug zur Gegenwart (signal words: already, yet, ever, never, since, for). Simple Past für abgeschlossene Handlungen in der Vergangenheit (signal words: yesterday, last year, ago)."},
-    {"fach":"Englisch","stufe":"","thema":"If-Sätze (conditionals)","tags":["if clause","conditional","type 1","type 2","type 3","would"],"text":"Type 1: If + simple present, will-future (If it rains, we will stay home). Type 2: If + simple past, would + infinitive (If I had time, I would help). Type 3: If + past perfect, would have + past participle (If I had known, I would have come)."},
-    {"fach":"Englisch","stufe":"","thema":"Passiv und indirekte Rede","tags":["passive","reported speech","backshift","past participle"],"text":"Passiv: Form von be + past participle (The book was written by her). Indirekte Rede: Beim Zeitenrücksprung (backshift) wird present zu past, will zu would, present perfect zu past perfect (He said that he was tired)."},
-
-    {"fach":"Religion","stufe":"","thema":"Die Zehn Gebote","tags":["dekalog","zehn gebote","mose","exodus","bibel"],"text":"Der Dekalog steht in der Bibel in Exodus 20 und Deuteronomium 5. Er enthält Weisungen zum Verhältnis zu Gott (z. B. keine anderen Götter, Sabbat) und zum Mitmenschen (z. B. Eltern ehren, nicht töten, nicht stehlen)."},
-    {"fach":"Religion","stufe":"","thema":"Weltreligionen im Überblick","tags":["judentum","christentum","islam","hinduismus","buddhismus","fünf säulen"],"text":"Judentum, Christentum und Islam sind monotheistische Religionen mit Bezug auf Abraham. Der Islam kennt die fünf Säulen: Glaubensbekenntnis, Gebet, Almosen, Fasten im Ramadan, Pilgerfahrt nach Mekka. Hinduismus und Buddhismus entstanden in Indien."},
-    {"fach":"Religion","stufe":"","thema":"Reformation","tags":["luther","reformation","95 thesen","1517","augsburger religionsfrieden"],"text":"1517 veröffentlichte Martin Luther seine 95 Thesen gegen den Ablasshandel. Er betonte Rechtfertigung allein aus Glauben (sola fide) und die Bibel als Maßstab (sola scriptura). Der Augsburger Religionsfriede von 1555 regelte das Nebeneinander der Konfessionen im Reich."},
-
-    {"fach":"Geschichte","stufe":"","thema":"Römische Geschichte im Überblick","tags":["rom","republik","kaiserzeit","augustus","753","476"],"text":"Nach der Überlieferung wurde Rom 753 v. Chr. gegründet. Römische Republik: 509 v. Chr. bis 27 v. Chr. Mit Augustus beginnt 27 v. Chr. die Kaiserzeit. Das Weströmische Reich endete 476 n. Chr."},
-    {"fach":"Geschichte","stufe":"","thema":"Französische Revolution","tags":["französische revolution","1789","bastille","menschenrechte","ständegesellschaft"],"text":"Die Revolution begann 1789. Am 14. Juli 1789 wurde die Bastille gestürmt. Im August 1789 wurde die Erklärung der Menschen- und Bürgerrechte verabschiedet. Die Revolution beendete die Ständegesellschaft des Ancien Régime."},
-    {"fach":"Geschichte","stufe":"","thema":"Weimarer Republik und Nationalsozialismus","tags":["weimar","hitler","1933","zweiter weltkrieg","1945","machtübernahme"],"text":"Weimarer Republik: 1918/19 bis 1933. Am 30. Januar 1933 wurde Hitler zum Reichskanzler ernannt. Der Zweite Weltkrieg begann am 1. September 1939 mit dem Überfall auf Polen und endete in Europa mit der Kapitulation am 8. Mai 1945."},
-    {"fach":"Geschichte","stufe":"","thema":"Deutsche Teilung und Wiedervereinigung","tags":["ddr","brd","mauerbau","mauerfall","1989","1990","wiedervereinigung"],"text":"Gründung der Bundesrepublik: 23. Mai 1949, der DDR: 7. Oktober 1949. Bau der Berliner Mauer: 13. August 1961. Fall der Mauer: 9. November 1989. Wiedervereinigung: 3. Oktober 1990."},
-    {"fach":"Geschichte","stufe":"","thema":"Bayerische Geschichte","tags":["bayern","königreich bayern","freistaat","1806","1918","wittelsbacher"],"text":"Bayern wurde 1806 Königreich (Haus Wittelsbach). Nach der Revolution 1918 endete die Monarchie, seitdem ist Bayern ein Freistaat."}
-  ]
+ "version": "2026-12-07 (Jgst. 10 erweitert)",
+ "hinweis": "Wissenspaket mit allgemeinem Schulwissen und Schwerpunkt Jahrgangsstufe 10. Bitte mit Lehrplan (lehrplanplus.bayern.de) und Schulbuch abgleichen; die Zuordnung einzelner Themen zu Jahrgangsstufen kann je nach Ausbildungsrichtung abweichen.",
+ "eintraege": [
+  {
+   "fach": "Deutsch",
+   "stufe": "",
+   "thema": "Literaturepochen im Überblick",
+   "tags": [
+    "epoche",
+    "aufklärung",
+    "sturm und drang",
+    "klassik",
+    "romantik",
+    "realismus"
+   ],
+   "text": "Aufklärung (ca. 1720-1785), Sturm und Drang (ca. 1767-1785), Klassik (ca. 1786-1805), Romantik (ca. 1795-1835), Realismus (ca. 1848-1890). Die Zeitangaben sind Richtwerte und variieren je nach Lehrwerk."
+  },
+  {
+   "fach": "Deutsch",
+   "stufe": "",
+   "thema": "Stilmittel",
+   "tags": [
+    "metapher",
+    "vergleich",
+    "personifikation",
+    "anapher",
+    "euphemismus"
+   ],
+   "text": "Metapher: Bildübertragung ohne \"wie\" (\"Zeitdieb\"). Vergleich: mit \"wie\" oder \"als ob\". Personifikation: Dinge handeln wie Menschen. Anapher: Wiederholung desselben Wortes am Satz- oder Versanfang. Euphemismus: beschönigende Umschreibung."
+  },
+  {
+   "fach": "Deutsch",
+   "stufe": "",
+   "thema": "Aufbau einer Erörterung",
+   "tags": [
+    "erörterung",
+    "argument",
+    "these",
+    "einleitung",
+    "schluss"
+   ],
+   "text": "Einleitung (Hinführung, Fragestellung), Hauptteil (Argumente nach dem Schema These - Begründung - Beispiel, meist vom schwächeren zum stärkeren Argument), Schluss (Fazit, eigene Stellungnahme). Lineare Erörterung: nur eine Position. Dialektische Erörterung: Pro und Kontra."
+  },
+  {
+   "fach": "Latein",
+   "stufe": "",
+   "thema": "Die Deklinationen",
+   "tags": [
+    "deklination",
+    "a-deklination",
+    "o-deklination",
+    "kasus",
+    "terra"
+   ],
+   "text": "Es gibt fünf Deklinationsklassen: a-, o-, konsonantische, i-, e- und u-Deklination (je nach Lehrbuch gezählt). a-Deklination, Singular von terra, terrae f.: Nom. terra, Gen. terrae, Dat. terrae, Akk. terram, Abl. terra."
+  },
+  {
+   "fach": "Latein",
+   "stufe": "",
+   "thema": "Präsens Aktiv der a-Konjugation",
+   "tags": [
+    "konjugation",
+    "präsens",
+    "laudare",
+    "a-konjugation",
+    "endungen"
+   ],
+   "text": "laudare (loben): laudo, laudas, laudat, laudamus, laudatis, laudant. Stammformen: laudo, laudavi, laudatum. Endungen im Präsens: -o, -s, -t, -mus, -tis, -nt."
+  },
+  {
+   "fach": "Latein",
+   "stufe": "",
+   "thema": "AcI (Akkusativ mit Infinitiv)",
+   "tags": [
+    "aci",
+    "infinitiv",
+    "akkusativ",
+    "zeitverhältnis",
+    "dicere"
+   ],
+   "text": "Der AcI steht nach Verben des Sagens, Meinens und Wahrnehmens. Das Subjekt steht im Akkusativ, das Prädikat im Infinitiv. Übersetzung meist mit dass-Satz: Dico puerum currere = Ich sage, dass der Junge läuft. Infinitiv Präsens = gleichzeitig, Infinitiv Perfekt = vorzeitig, Infinitiv Futur = nachzeitig."
+  },
+  {
+   "fach": "Latein",
+   "stufe": "",
+   "thema": "Ablativus absolutus",
+   "tags": [
+    "abl. abs.",
+    "partizip",
+    "ppp",
+    "ablativ",
+    "participium"
+   ],
+   "text": "Der Ablativus absolutus besteht aus einem Substantiv im Ablativ und einem Partizip im Ablativ (meist PPP oder PPA). Er ist grammatisch vom Satz losgelöst und wird oft mit einem Adverbialsatz übersetzt (temporal, kausal, konzessiv, modal). Beispiel: urbe capta = nachdem die Stadt erobert worden war."
+  },
+  {
+   "fach": "Chemie",
+   "stufe": "",
+   "thema": "Atombau",
+   "tags": [
+    "atom",
+    "proton",
+    "neutron",
+    "elektron",
+    "ordnungszahl",
+    "massenzahl"
+   ],
+   "text": "Protonen (positiv) und Neutronen (neutral) bilden den Atomkern, Elektronen (negativ) bilden die Hülle. Ordnungszahl = Protonenzahl. Massenzahl = Protonenzahl + Neutronenzahl. Ein neutrales Atom hat gleich viele Protonen wie Elektronen."
+  },
+  {
+   "fach": "Chemie",
+   "stufe": "",
+   "thema": "Periodensystem",
+   "tags": [
+    "periodensystem",
+    "gruppe",
+    "periode",
+    "valenzelektronen",
+    "hauptgruppe"
+   ],
+   "text": "Die Perioden (Zeilen) geben die Zahl der besetzten Elektronenschalen an. Die Hauptgruppen (Spalten) geben die Zahl der Außenelektronen (Valenzelektronen) an. Elemente einer Hauptgruppe haben ähnliche chemische Eigenschaften."
+  },
+  {
+   "fach": "Chemie",
+   "stufe": "",
+   "thema": "Bindungsarten",
+   "tags": [
+    "ionenbindung",
+    "atombindung",
+    "metallbindung",
+    "elektronenpaar",
+    "salz"
+   ],
+   "text": "Ionenbindung: Metall und Nichtmetall, Elektronenübertragung, Ionengitter (z. B. NaCl). Atombindung (Elektronenpaarbindung): Nichtmetalle teilen Elektronenpaare (z. B. H2O). Metallbindung: positive Atomrümpfe in einem Elektronengas."
+  },
+  {
+   "fach": "Chemie",
+   "stufe": "",
+   "thema": "Säuren, Basen und pH-Wert",
+   "tags": [
+    "säure",
+    "base",
+    "ph",
+    "brønsted",
+    "protonen",
+    "lauge"
+   ],
+   "text": "pH < 7 sauer, pH = 7 neutral, pH > 7 basisch (alkalisch). Nach Brønsted ist eine Säure ein Protonendonator (gibt H+ ab) und eine Base ein Protonenakzeptor (nimmt H+ auf)."
+  },
+  {
+   "fach": "Physik",
+   "stufe": "",
+   "thema": "Newtonsche Gesetze",
+   "tags": [
+    "newton",
+    "trägheit",
+    "kraft",
+    "masse",
+    "beschleunigung",
+    "actio reactio"
+   ],
+   "text": "1. Trägheitsgesetz: Ohne äußere Kraft bleibt ein Körper in Ruhe oder in gleichförmiger Bewegung. 2. Grundgesetz: F = m · a. 3. Wechselwirkungsgesetz: Kraft und Gegenkraft sind gleich groß, entgegengerichtet und greifen an verschiedenen Körpern an."
+  },
+  {
+   "fach": "Physik",
+   "stufe": "",
+   "thema": "Ohmsches Gesetz und Stromkreis",
+   "tags": [
+    "ohm",
+    "spannung",
+    "stromstärke",
+    "widerstand",
+    "leistung"
+   ],
+   "text": "Ohmsches Gesetz: U = R · I (Spannung in V, Widerstand in Ohm, Stromstärke in A). Elektrische Leistung: P = U · I. Elektrische Energie: E = P · t."
+  },
+  {
+   "fach": "Physik",
+   "stufe": "",
+   "thema": "Mechanische Energie",
+   "tags": [
+    "energie",
+    "kinetische energie",
+    "lageenergie",
+    "geschwindigkeit",
+    "fallbeschleunigung"
+   ],
+   "text": "Geschwindigkeit: v = s / t. Kinetische Energie: E = 1/2 · m · v². Lageenergie (potenzielle Energie): E = m · g · h mit g ≈ 9,81 m/s². Im Idealfall ohne Reibung bleibt die Summe der mechanischen Energien erhalten."
+  },
+  {
+   "fach": "Physik",
+   "stufe": "",
+   "thema": "Licht",
+   "tags": [
+    "lichtgeschwindigkeit",
+    "reflexion",
+    "brechung",
+    "optik"
+   ],
+   "text": "Die Lichtgeschwindigkeit im Vakuum beträgt etwa 299 792 km/s (ca. 3 · 10^8 m/s). Reflexionsgesetz: Einfallswinkel = Reflexionswinkel (beide zum Lot gemessen). Beim Übergang in ein optisch dichteres Medium wird das Licht zum Lot hin gebrochen."
+  },
+  {
+   "fach": "Biologie",
+   "stufe": "",
+   "thema": "Aufbau der Zelle",
+   "tags": [
+    "zelle",
+    "zellkern",
+    "mitochondrien",
+    "chloroplasten",
+    "zellwand",
+    "vakuole"
+   ],
+   "text": "Tier- und Pflanzenzellen haben Zellkern, Zellplasma, Zellmembran und Mitochondrien. Pflanzenzellen haben zusätzlich Zellwand, Chloroplasten und eine große Vakuole. Bakterien (Prokaryoten) haben keinen echten Zellkern."
+  },
+  {
+   "fach": "Biologie",
+   "stufe": "",
+   "thema": "Fotosynthese",
+   "tags": [
+    "fotosynthese",
+    "photosynthese",
+    "chlorophyll",
+    "glucose",
+    "sauerstoff"
+   ],
+   "text": "6 CO2 + 6 H2O + Lichtenergie → C6H12O6 + 6 O2. Sie läuft in den Chloroplasten ab. Kohlenstoffdioxid und Wasser werden mithilfe von Licht zu Traubenzucker (Glucose) und Sauerstoff umgesetzt."
+  },
+  {
+   "fach": "Biologie",
+   "stufe": "",
+   "thema": "Mendelsche Regeln und DNA",
+   "tags": [
+    "mendel",
+    "vererbung",
+    "uniformität",
+    "spaltung",
+    "dna",
+    "basen",
+    "allel"
+   ],
+   "text": "1. Uniformitätsregel: Die F1-Generation reinerbiger Eltern ist einheitlich. 2. Spaltungsregel: In der F2 spalten sich die Merkmale (bei dominant-rezessiv 3 : 1). 3. Unabhängigkeitsregel. DNA besteht aus den Basen A, T, G und C; Paarung A-T und G-C."
+  },
+  {
+   "fach": "Biologie",
+   "stufe": "",
+   "thema": "Evolutionsfaktoren",
+   "tags": [
+    "evolution",
+    "darwin",
+    "selektion",
+    "mutation",
+    "isolation",
+    "rekombination"
+   ],
+   "text": "Wichtige Evolutionsfaktoren sind Mutation, Rekombination, Selektion, Isolation und Gendrift. Nach Darwin überleben und vermehren sich Individuen mit vorteilhaften Merkmalen häufiger (natürliche Selektion)."
+  },
+  {
+   "fach": "Geografie",
+   "stufe": "",
+   "thema": "Plattentektonik",
+   "tags": [
+    "platten",
+    "erdbeben",
+    "vulkan",
+    "subduktion",
+    "lithosphäre"
+   ],
+   "text": "Die Lithosphäre ist in Platten gegliedert. Konvergente Plattengrenzen: Platten bewegen sich aufeinander zu (Subduktion, Gebirgsbildung). Divergente Grenzen: Platten bewegen sich auseinander (z. B. mittelozeanischer Rücken). Transformstörungen: Platten gleiten aneinander vorbei. An Plattengrenzen treten gehäuft Erdbeben und Vulkane auf."
+  },
+  {
+   "fach": "Geografie",
+   "stufe": "",
+   "thema": "Gradnetz der Erde",
+   "tags": [
+    "breitenkreis",
+    "längenkreis",
+    "äquator",
+    "nullmeridian",
+    "koordinaten"
+   ],
+   "text": "Breitenkreise verlaufen parallel zum Äquator (0°) bis zu den Polen (90° N bzw. S). Längenkreise (Meridiane) verlaufen von Pol zu Pol, der Nullmeridian geht durch Greenwich (0°). Beide zusammen ergeben das Gradnetz."
+  },
+  {
+   "fach": "Geografie",
+   "stufe": "",
+   "thema": "Klimazonen der Erde",
+   "tags": [
+    "klima",
+    "tropen",
+    "subtropen",
+    "gemäßigte zone",
+    "polar"
+   ],
+   "text": "Man unterscheidet Tropen, Subtropen, gemäßigte Zone, Subpolarzone und Polarzone. Die Zonen ergeben sich vor allem aus dem Einstrahlungswinkel der Sonne und damit aus der Breitenlage."
+  },
+  {
+   "fach": "Geografie",
+   "stufe": "",
+   "thema": "Bayern im Überblick",
+   "tags": [
+    "bayern",
+    "regierungsbezirk",
+    "münchen",
+    "zugspitze",
+    "franken",
+    "schwaben"
+   ],
+   "text": "Hauptstadt ist München. Bayern hat sieben Regierungsbezirke: Oberbayern, Niederbayern, Oberpfalz, Oberfranken, Mittelfranken, Unterfranken und Schwaben. Höchster Berg Deutschlands ist die Zugspitze (2962 m)."
+  },
+  {
+   "fach": "Politik und Gesellschaft",
+   "stufe": "",
+   "thema": "Gewaltenteilung",
+   "tags": [
+    "gewaltenteilung",
+    "legislative",
+    "exekutive",
+    "judikative",
+    "bundestag",
+    "gericht"
+   ],
+   "text": "Legislative (Gesetzgebung): Bundestag und Bundesrat. Exekutive (Ausführung): Bundesregierung und Verwaltung. Judikative (Rechtsprechung): Gerichte, an der Spitze das Bundesverfassungsgericht. Die Gewalten kontrollieren sich gegenseitig."
+  },
+  {
+   "fach": "Politik und Gesellschaft",
+   "stufe": "",
+   "thema": "Das Grundgesetz",
+   "tags": [
+    "grundgesetz",
+    "menschenwürde",
+    "artikel 1",
+    "grundrechte",
+    "1949"
+   ],
+   "text": "Das Grundgesetz trat am 23. Mai 1949 in Kraft. Artikel 1 Absatz 1: Die Würde des Menschen ist unantastbar. Die Grundrechte binden Gesetzgebung, vollziehende Gewalt und Rechtsprechung."
+  },
+  {
+   "fach": "Politik und Gesellschaft",
+   "stufe": "",
+   "thema": "Wahlrechtsgrundsätze",
+   "tags": [
+    "wahl",
+    "wahlgrundsätze",
+    "allgemein",
+    "unmittelbar",
+    "frei",
+    "gleich",
+    "geheim"
+   ],
+   "text": "Bundestagswahlen sind allgemein, unmittelbar, frei, gleich und geheim (Art. 38 GG)."
+  },
+  {
+   "fach": "Politik und Gesellschaft",
+   "stufe": "",
+   "thema": "Organe der Europäischen Union",
+   "tags": [
+    "eu",
+    "europäisches parlament",
+    "kommission",
+    "rat",
+    "eugh",
+    "europäischer rat"
+   ],
+   "text": "Wichtige Organe: Europäisches Parlament (direkt gewählt), Europäischer Rat (Staats- und Regierungschefs), Rat der Europäischen Union (Fachminister), Europäische Kommission (schlägt Gesetze vor, wacht über die Verträge) und Gerichtshof der Europäischen Union."
+  },
+  {
+   "fach": "Informatik",
+   "stufe": "",
+   "thema": "Binärsystem",
+   "tags": [
+    "binär",
+    "dual",
+    "dezimal",
+    "bit",
+    "byte",
+    "zahlensystem"
+   ],
+   "text": "Im Binärsystem gibt es nur 0 und 1. Umrechnung: 13 = 8 + 4 + 1 = 1101 (binär). Ein Byte besteht aus 8 Bit und kann 256 Werte darstellen."
+  },
+  {
+   "fach": "Informatik",
+   "stufe": "",
+   "thema": "Grundstrukturen von Algorithmen",
+   "tags": [
+    "algorithmus",
+    "sequenz",
+    "verzweigung",
+    "schleife",
+    "wiederholung",
+    "python"
+   ],
+   "text": "Jeder Algorithmus lässt sich aus drei Grundstrukturen aufbauen: Sequenz (nacheinander), Verzweigung (if/else) und Wiederholung (Schleife, z. B. for oder while)."
+  },
+  {
+   "fach": "Informatik",
+   "stufe": "",
+   "thema": "Datenbanken und SQL",
+   "tags": [
+    "sql",
+    "datenbank",
+    "primärschlüssel",
+    "fremdschlüssel",
+    "select",
+    "tabelle"
+   ],
+   "text": "Grundform einer Abfrage: SELECT Spalte FROM Tabelle WHERE Bedingung. Ein Primärschlüssel identifiziert einen Datensatz eindeutig, ein Fremdschlüssel verweist auf den Primärschlüssel einer anderen Tabelle."
+  },
+  {
+   "fach": "Informatik",
+   "stufe": "",
+   "thema": "Objektorientierung",
+   "tags": [
+    "klasse",
+    "objekt",
+    "attribut",
+    "methode",
+    "vererbung",
+    "oop"
+   ],
+   "text": "Eine Klasse beschreibt Attribute (Daten) und Methoden (Verhalten). Ein Objekt ist eine konkrete Instanz einer Klasse. Durch Vererbung übernimmt eine Unterklasse Attribute und Methoden einer Oberklasse."
+  },
+  {
+   "fach": "Wirtschaft und Recht",
+   "stufe": "",
+   "thema": "Ökonomisches Prinzip",
+   "tags": [
+    "knappheit",
+    "bedürfnisse",
+    "minimalprinzip",
+    "maximalprinzip",
+    "güter"
+   ],
+   "text": "Weil Güter knapp sind, muss gewirtschaftet werden. Maximalprinzip: Mit gegebenen Mitteln einen möglichst großen Ertrag erzielen. Minimalprinzip: Ein gegebenes Ziel mit möglichst geringem Mitteleinsatz erreichen."
+  },
+  {
+   "fach": "Wirtschaft und Recht",
+   "stufe": "",
+   "thema": "Rechts- und Geschäftsfähigkeit",
+   "tags": [
+    "bgb",
+    "geschäftsfähigkeit",
+    "rechtsfähigkeit",
+    "minderjährig",
+    "taschengeld",
+    "volljährig"
+   ],
+   "text": "Rechtsfähigkeit beginnt mit Vollendung der Geburt (§ 1 BGB). Volljährig ist man mit 18 Jahren (§ 2 BGB). Kinder unter 7 sind geschäftsunfähig, Minderjährige von 7 bis 17 beschränkt geschäftsfähig (§ 106 BGB). Der Taschengeldparagraph ist § 110 BGB."
+  },
+  {
+   "fach": "Wirtschaft und Recht",
+   "stufe": "",
+   "thema": "Preisbildung auf dem Markt",
+   "tags": [
+    "angebot",
+    "nachfrage",
+    "gleichgewichtspreis",
+    "markt",
+    "preis"
+   ],
+   "text": "Bei steigendem Preis sinkt in der Regel die nachgefragte Menge und das Angebot steigt. Der Gleichgewichtspreis ist der Preis, bei dem Angebot und Nachfrage übereinstimmen."
+  },
+  {
+   "fach": "Wirtschaft und Recht",
+   "stufe": "",
+   "thema": "Einfacher Wirtschaftskreislauf",
+   "tags": [
+    "wirtschaftskreislauf",
+    "haushalte",
+    "unternehmen",
+    "staat",
+    "ausland"
+   ],
+   "text": "Im Wirtschaftskreislauf tauschen private Haushalte, Unternehmen, Staat und Ausland Güter, Dienstleistungen, Einkommen und Geld aus. Haushalte stellen Arbeitskraft bereit und erhalten dafür Einkommen, mit dem sie Güter kaufen."
+  },
+  {
+   "fach": "Musik",
+   "stufe": "",
+   "thema": "Notenwerte und Intervalle",
+   "tags": [
+    "noten",
+    "notenwerte",
+    "intervall",
+    "terz",
+    "quinte",
+    "oktave",
+    "prim"
+   ],
+   "text": "Notenwerte: ganze, halbe, Viertel- und Achtelnote, jeweils halbiert. Intervalle: Prim, Sekunde, Terz, Quarte, Quinte, Sexte, Septime, Oktave (nach der Anzahl der Stufen gezählt)."
+  },
+  {
+   "fach": "Musik",
+   "stufe": "",
+   "thema": "Dur-Tonleiter und Dreiklänge",
+   "tags": [
+    "dur",
+    "moll",
+    "tonleiter",
+    "c-dur",
+    "halbton",
+    "dreiklang",
+    "parallele"
+   ],
+   "text": "Dur-Tonleiter: Ganzton, Ganzton, Halbton, Ganzton, Ganzton, Ganzton, Halbton. C-Dur: c d e f g a h c. Der Dur-Dreiklang besteht aus großer Terz plus kleiner Terz, der Moll-Dreiklang aus kleiner Terz plus großer Terz. Parallele Molltonart zu C-Dur ist a-Moll."
+  },
+  {
+   "fach": "Musik",
+   "stufe": "",
+   "thema": "Musikepochen",
+   "tags": [
+    "barock",
+    "klassik",
+    "romantik",
+    "bach",
+    "mozart",
+    "beethoven",
+    "epoche"
+   ],
+   "text": "Barock (ca. 1600-1750): z. B. Bach, Händel. Wiener Klassik (ca. 1750-1830): Haydn, Mozart, Beethoven. Romantik (ca. 1820-1900): z. B. Schubert, Schumann, Chopin. Die Zeitangaben sind Richtwerte."
+  },
+  {
+   "fach": "Mathematik",
+   "stufe": "",
+   "thema": "Satz des Pythagoras",
+   "tags": [
+    "pythagoras",
+    "rechtwinklig",
+    "hypotenuse",
+    "kathete",
+    "dreieck"
+   ],
+   "text": "Im rechtwinkligen Dreieck gilt a² + b² = c², wobei c die Hypotenuse ist (die Seite gegenüber dem rechten Winkel). Beispiel: Katheten 3 und 4 ergeben c = 5."
+  },
+  {
+   "fach": "Mathematik",
+   "stufe": "",
+   "thema": "Quadratische Gleichungen",
+   "tags": [
+    "quadratisch",
+    "mitternachtsformel",
+    "abc-formel",
+    "diskriminante",
+    "nullstellen",
+    "parabel"
+   ],
+   "text": "Für ax² + bx + c = 0 gilt x = (-b ± √(b² - 4ac)) / (2a). Diskriminante D = b² - 4ac: D > 0 zwei Lösungen, D = 0 eine Lösung, D < 0 keine reelle Lösung."
+  },
+  {
+   "fach": "Mathematik",
+   "stufe": "",
+   "thema": "Ableitungsregeln",
+   "tags": [
+    "ableitung",
+    "differenzieren",
+    "potenzregel",
+    "produktregel",
+    "kettenregel",
+    "analysis"
+   ],
+   "text": "Potenzregel: (x^n)' = n · x^(n-1). Produktregel: (u · v)' = u' · v + u · v'. Kettenregel: (f(g(x)))' = f'(g(x)) · g'(x). Die Ableitung gibt die Steigung der Tangente an."
+  },
+  {
+   "fach": "Mathematik",
+   "stufe": "",
+   "thema": "Trigonometrie und binomische Formeln",
+   "tags": [
+    "sinus",
+    "kosinus",
+    "tangens",
+    "binomisch",
+    "gegenkathete",
+    "ankathete"
+   ],
+   "text": "Im rechtwinkligen Dreieck: sin = Gegenkathete / Hypotenuse, cos = Ankathete / Hypotenuse, tan = Gegenkathete / Ankathete. Es gilt sin²x + cos²x = 1. Binomische Formeln: (a+b)² = a² + 2ab + b², (a-b)² = a² - 2ab + b², (a+b)(a-b) = a² - b²."
+  },
+  {
+   "fach": "Englisch",
+   "stufe": "",
+   "thema": "Simple Past und Present Perfect",
+   "tags": [
+    "tenses",
+    "present perfect",
+    "simple past",
+    "signal words",
+    "since",
+    "for"
+   ],
+   "text": "Present Perfect = have/has + past participle, Bezug zur Gegenwart (signal words: already, yet, ever, never, since, for). Simple Past für abgeschlossene Handlungen in der Vergangenheit (signal words: yesterday, last year, ago)."
+  },
+  {
+   "fach": "Englisch",
+   "stufe": "",
+   "thema": "If-Sätze (conditionals)",
+   "tags": [
+    "if clause",
+    "conditional",
+    "type 1",
+    "type 2",
+    "type 3",
+    "would"
+   ],
+   "text": "Type 1: If + simple present, will-future (If it rains, we will stay home). Type 2: If + simple past, would + infinitive (If I had time, I would help). Type 3: If + past perfect, would have + past participle (If I had known, I would have come)."
+  },
+  {
+   "fach": "Englisch",
+   "stufe": "",
+   "thema": "Passiv und indirekte Rede",
+   "tags": [
+    "passive",
+    "reported speech",
+    "backshift",
+    "past participle"
+   ],
+   "text": "Passiv: Form von be + past participle (The book was written by her). Indirekte Rede: Beim Zeitenrücksprung (backshift) wird present zu past, will zu would, present perfect zu past perfect (He said that he was tired)."
+  },
+  {
+   "fach": "Religion",
+   "stufe": "",
+   "thema": "Die Zehn Gebote",
+   "tags": [
+    "dekalog",
+    "zehn gebote",
+    "mose",
+    "exodus",
+    "bibel"
+   ],
+   "text": "Der Dekalog steht in der Bibel in Exodus 20 und Deuteronomium 5. Er enthält Weisungen zum Verhältnis zu Gott (z. B. keine anderen Götter, Sabbat) und zum Mitmenschen (z. B. Eltern ehren, nicht töten, nicht stehlen)."
+  },
+  {
+   "fach": "Religion",
+   "stufe": "",
+   "thema": "Weltreligionen im Überblick",
+   "tags": [
+    "judentum",
+    "christentum",
+    "islam",
+    "hinduismus",
+    "buddhismus",
+    "fünf säulen"
+   ],
+   "text": "Judentum, Christentum und Islam sind monotheistische Religionen mit Bezug auf Abraham. Der Islam kennt die fünf Säulen: Glaubensbekenntnis, Gebet, Almosen, Fasten im Ramadan, Pilgerfahrt nach Mekka. Hinduismus und Buddhismus entstanden in Indien."
+  },
+  {
+   "fach": "Religion",
+   "stufe": "",
+   "thema": "Reformation",
+   "tags": [
+    "luther",
+    "reformation",
+    "95 thesen",
+    "1517",
+    "augsburger religionsfrieden"
+   ],
+   "text": "1517 veröffentlichte Martin Luther seine 95 Thesen gegen den Ablasshandel. Er betonte Rechtfertigung allein aus Glauben (sola fide) und die Bibel als Maßstab (sola scriptura). Der Augsburger Religionsfriede von 1555 regelte das Nebeneinander der Konfessionen im Reich."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "",
+   "thema": "Römische Geschichte im Überblick",
+   "tags": [
+    "rom",
+    "republik",
+    "kaiserzeit",
+    "augustus",
+    "753",
+    "476"
+   ],
+   "text": "Nach der Überlieferung wurde Rom 753 v. Chr. gegründet. Römische Republik: 509 v. Chr. bis 27 v. Chr. Mit Augustus beginnt 27 v. Chr. die Kaiserzeit. Das Weströmische Reich endete 476 n. Chr."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "",
+   "thema": "Französische Revolution",
+   "tags": [
+    "französische revolution",
+    "1789",
+    "bastille",
+    "menschenrechte",
+    "ständegesellschaft"
+   ],
+   "text": "Die Revolution begann 1789. Am 14. Juli 1789 wurde die Bastille gestürmt. Im August 1789 wurde die Erklärung der Menschen- und Bürgerrechte verabschiedet. Die Revolution beendete die Ständegesellschaft des Ancien Régime."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "",
+   "thema": "Weimarer Republik und Nationalsozialismus",
+   "tags": [
+    "weimar",
+    "hitler",
+    "1933",
+    "zweiter weltkrieg",
+    "1945",
+    "machtübernahme"
+   ],
+   "text": "Weimarer Republik: 1918/19 bis 1933. Am 30. Januar 1933 wurde Hitler zum Reichskanzler ernannt. Der Zweite Weltkrieg begann am 1. September 1939 mit dem Überfall auf Polen und endete in Europa mit der Kapitulation am 8. Mai 1945."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "",
+   "thema": "Deutsche Teilung und Wiedervereinigung",
+   "tags": [
+    "ddr",
+    "brd",
+    "mauerbau",
+    "mauerfall",
+    "1989",
+    "1990",
+    "wiedervereinigung"
+   ],
+   "text": "Gründung der Bundesrepublik: 23. Mai 1949, der DDR: 7. Oktober 1949. Bau der Berliner Mauer: 13. August 1961. Fall der Mauer: 9. November 1989. Wiedervereinigung: 3. Oktober 1990."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "",
+   "thema": "Bayerische Geschichte",
+   "tags": [
+    "bayern",
+    "königreich bayern",
+    "freistaat",
+    "1806",
+    "1918",
+    "wittelsbacher"
+   ],
+   "text": "Bayern wurde 1806 Königreich (Haus Wittelsbach). Nach der Revolution 1918 endete die Monarchie, seitdem ist Bayern ein Freistaat."
+  },
+  {
+   "fach": "Deutsch",
+   "stufe": "10",
+   "thema": "Expressionismus (ca. 1910-1925)",
+   "tags": [
+    "expressionismus",
+    "heym",
+    "trakl",
+    "benn",
+    "lasker-schüler",
+    "großstadt",
+    "weltende",
+    "lyrik"
+   ],
+   "text": "Themen: Großstadt, Krieg, Entfremdung, Angst, Weltende. Vertreter: Georg Heym, Georg Trakl, Else Lasker-Schüler, Gottfried Benn, Jakob van Hoddis (\"Weltende\", 1911). Stilmittel: Ellipsen, Neologismen, Reihungen, harte Bilder, Verzicht auf Satzzeichen oder Satzbau."
+  },
+  {
+   "fach": "Deutsch",
+   "stufe": "10",
+   "thema": "Episches Theater (Bertolt Brecht)",
+   "tags": [
+    "brecht",
+    "episches theater",
+    "verfremdungseffekt",
+    "v-effekt",
+    "mutter courage",
+    "galilei",
+    "dreigroschenoper"
+   ],
+   "text": "Brecht wollte, dass der Zuschauer nicht mitfühlt, sondern kritisch nachdenkt. Mittel: Verfremdungseffekt (V-Effekt), Songs, Erzähler, Spruchbänder, offene Bühne. Werke: \"Mutter Courage und ihre Kinder\", \"Leben des Galilei\", \"Die Dreigroschenoper\". Gegenstück: aristotelisches (dramatisches) Theater mit Einfühlung und Katharsis."
+  },
+  {
+   "fach": "Deutsch",
+   "stufe": "10",
+   "thema": "Friedrich Dürrenmatt und die Groteske",
+   "tags": [
+    "dürrenmatt",
+    "besuch der alten dame",
+    "die physiker",
+    "groteske",
+    "tragikomödie",
+    "21 punkte"
+   ],
+   "text": "Dürrenmatt (Schweizer Autor) schrieb Tragikomödien und Grotesken. \"Der Besuch der alten Dame\" (1956): Claire Zachanassian will mit Geld Gerechtigkeit erkaufen, die Gemeinde Güllen wird käuflich. \"Die Physiker\" (1962): Verantwortung der Wissenschaft, Satz: Was einmal gedacht wurde, kann nicht mehr zurückgenommen werden."
+  },
+  {
+   "fach": "Deutsch",
+   "stufe": "10",
+   "thema": "Literatur nach 1945",
+   "tags": [
+    "trümmerliteratur",
+    "kahlschlag",
+    "gruppe 47",
+    "borchert",
+    "draußen vor der tür",
+    "nachkriegsliteratur",
+    "kurzgeschichte"
+   ],
+   "text": "Trümmer- oder Kahlschlagliteratur: knappe, nüchterne Sprache, Themen Krieg, Heimkehr, Not (Wolfgang Borchert, \"Draußen vor der Tür\", 1947; Kurzgeschichten wie \"Das Brot\"). Gruppe 47: Schriftstellerkreis (u. a. Böll, Grass, Bachmann). Später Wirtschaftswunder-Kritik, Literatur der DDR, Gegenwartsliteratur."
+  },
+  {
+   "fach": "Deutsch",
+   "stufe": "10",
+   "thema": "Merkmale der Kurzgeschichte",
+   "tags": [
+    "kurzgeschichte",
+    "merkmale",
+    "wendepunkt",
+    "offenes ende",
+    "alltag",
+    "symbol",
+    "borchert"
+   ],
+   "text": "Typisch: Alltagssituation, wenige Figuren, unmittelbarer Anfang (ohne Einleitung), offenes Ende, Wendepunkt, knappe und schlichte Sprache, oft Symbole, kurzer Zeitraum. Analyse: Inhalt, Aufbau, Figuren, Erzählperspektive, Sprache, Aussage."
+  },
+  {
+   "fach": "Deutsch",
+   "stufe": "10",
+   "thema": "Textanalyse und Interpretation schreiben",
+   "tags": [
+    "interpretation",
+    "analyse",
+    "einleitung",
+    "inhaltsangabe",
+    "präsens",
+    "aufsatz",
+    "textanalyse"
+   ],
+   "text": "Einleitung: Autor, Titel, Textsorte, Entstehungsjahr, Thema. Hauptteil: Inhalt/Aufbau, Figuren, Sprache und Stilmittel, jeweils mit Textbelegen (Zitat + Zeilenangabe) und Deutung. Schluss: Gesamtdeutung. Inhaltsangabe: Präsens, eigene Worte, keine wörtliche Rede, sachlich, Wesentliches in Kürze."
+  },
+  {
+   "fach": "Deutsch",
+   "stufe": "10",
+   "thema": "Sprachgeschichte des Deutschen",
+   "tags": [
+    "sprachgeschichte",
+    "althochdeutsch",
+    "mittelhochdeutsch",
+    "frühneuhochdeutsch",
+    "lautverschiebung",
+    "diphthongierung",
+    "monophthongierung"
+   ],
+   "text": "Epochen: Althochdeutsch (ca. 750-1050), Mittelhochdeutsch (ca. 1050-1350), Frühneuhochdeutsch (ca. 1350-1650), Neuhochdeutsch (ab ca. 1650). Lautwandel: Zweite Lautverschiebung (z. B. Water → Wasser), neuhochdeutsche Diphthongierung (mîn hûs → mein Haus), Monophthongierung (liebe guote brüeder → liebe guten Brüder). Luthers Bibelübersetzung prägte die Schriftsprache."
+  },
+  {
+   "fach": "Deutsch",
+   "stufe": "10",
+   "thema": "Gedichte analysieren: Reim und Metrum",
+   "tags": [
+    "lyrik",
+    "reim",
+    "kreuzreim",
+    "paarreim",
+    "umarmender reim",
+    "jambus",
+    "trochäus",
+    "daktylus",
+    "enjambement",
+    "kadenz",
+    "metrum"
+   ],
+   "text": "Reimschemata: Paarreim (aabb), Kreuzreim (abab), umarmender Reim (abba). Metrum: Jambus (x X), Trochäus (X x), Daktylus (X x x). Kadenz: männlich (betonte Endsilbe), weiblich (unbetont). Enjambement: Zeilensprung. Weitere Begriffe: lyrisches Ich, Strophe, Vers, Refrain."
+  },
+  {
+   "fach": "Deutsch",
+   "stufe": "10",
+   "thema": "Reden und Argumentation analysieren",
+   "tags": [
+    "rede",
+    "rhetorik",
+    "rhetorische frage",
+    "klimax",
+    "antithese",
+    "parallelismus",
+    "appell",
+    "argumentation",
+    "adressat"
+   ],
+   "text": "Redeanalyse: Redner, Anlass, Adressat, Ziel, Aufbau, Argumente, Appelle, sprachliche Mittel. Rhetorische Mittel: rhetorische Frage, Anapher, Parallelismus, Klimax (Steigerung), Antithese (Gegensatz), Trikolon (Dreierfigur). Argument = These + Begründung + Beispiel."
+  },
+  {
+   "fach": "Deutsch",
+   "stufe": "10",
+   "thema": "Sachtexte und Kommentar",
+   "tags": [
+    "sachtext",
+    "kommentar",
+    "glosse",
+    "bericht",
+    "meinungsbildung",
+    "textsorten",
+    "medien"
+   ],
+   "text": "Nachricht/Bericht informiert sachlich (W-Fragen), Kommentar bewertet und wirbt für eine Meinung, Glosse ist kurz, spitz und ironisch, Reportage erzählt lebendig. Kommentar aufbauen: Anlass, These, Argumente mit Beispielen, Schlussfolgerung/Appell."
+  },
+  {
+   "fach": "Latein",
+   "stufe": "10",
+   "thema": "Konjunktiv im Hauptsatz",
+   "tags": [
+    "konjunktiv",
+    "hortativ",
+    "jussiv",
+    "optativ",
+    "potentialis",
+    "irrealis",
+    "prohibitiv",
+    "utinam"
+   ],
+   "text": "Hortativ (1. Pers. Pl.): faciamus = lasst uns tun. Jussiv (3. Pers.): faciat = er soll tun. Optativ: utinam veniat = wenn er doch käme / möge er kommen. Potentialis: dicas = man könnte sagen. Irrealis: Konj. Imperfekt (Gegenwart), Konj. Plusquamperfekt (Vergangenheit). Prohibitiv: ne feceris = tu das nicht."
+  },
+  {
+   "fach": "Latein",
+   "stufe": "10",
+   "thema": "cum-Sätze",
+   "tags": [
+    "cum",
+    "temporal",
+    "historicum",
+    "causale",
+    "concessivum",
+    "adversativum",
+    "nebensatz",
+    "konjunktiv"
+   ],
+   "text": "cum temporale (Indikativ): wenn, immer wenn. cum historicum (Konj. Impf./Plusqu.): als. cum causale (Konjunktiv): da, weil. cum concessivum (Konjunktiv): obwohl. cum adversativum (Konjunktiv): während dagegen. Der Modus verrät die Bedeutung: Indikativ zeitlich, Konjunktiv meist inhaltlich."
+  },
+  {
+   "fach": "Latein",
+   "stufe": "10",
+   "thema": "ut- und ne-Sätze",
+   "tags": [
+    "ut",
+    "ne",
+    "final",
+    "konsekutiv",
+    "objektsatz",
+    "damit",
+    "sodass",
+    "tam",
+    "ita",
+    "adeo"
+   ],
+   "text": "ut final (Konjunktiv): damit; ne final: damit nicht. ut konsekutiv (Konjunktiv): sodass; Signalwörter tam, ita, adeo, tantus, talis. ut mit Indikativ: wie bzw. sobald. Objektsatz nach Verben des Bittens, Wollens, Befehlens: ut/ne + Konjunktiv (z. B. oro, ut veniat = ich bitte, dass er kommt)."
+  },
+  {
+   "fach": "Latein",
+   "stufe": "10",
+   "thema": "Gerundium und Gerundivum",
+   "tags": [
+    "gerundium",
+    "gerundivum",
+    "nd-form",
+    "carthago delenda est",
+    "zweck",
+    "pflicht"
+   ],
+   "text": "Gerundium: substantiviertes Verb, nur Neutrum Singular (-ndi, -ndo, -ndum): ars bene dicendi = die Kunst des guten Redens. Gerundivum: Adjektiv mit -nd-, kongruent: ad urbem delendam = zur Zerstörung der Stadt. Prädikativ (Pflicht/Notwendigkeit): Carthago delenda est = Karthago muss zerstört werden; Urheber im Dativ: mihi scribendum est = ich muss schreiben."
+  },
+  {
+   "fach": "Latein",
+   "stufe": "10",
+   "thema": "Deponentien und Semideponentien",
+   "tags": [
+    "deponens",
+    "semideponens",
+    "loqui",
+    "sequi",
+    "mori",
+    "uti",
+    "fungi",
+    "audere",
+    "gaudere",
+    "passiv"
+   ],
+   "text": "Deponentien haben passive Formen, aber aktive Bedeutung: loquor, locutus sum (sprechen), sequor (folgen), morior (sterben), ūtor + Abl. (benutzen), fungor + Abl. (verwalten). Semideponentien (im Perfekt passive Form): audeo, ausus sum (wagen), gaudeo, gavisus sum (sich freuen), soleo, solitus sum (pflegen), fido, fisus sum (vertrauen)."
+  },
+  {
+   "fach": "Latein",
+   "stufe": "10",
+   "thema": "Zeitenfolge und indirekte Fragesätze",
+   "tags": [
+    "consecutio temporum",
+    "zeitenfolge",
+    "indirekte frage",
+    "konjunktiv",
+    "gleichzeitig",
+    "vorzeitig",
+    "nachzeitig"
+   ],
+   "text": "Indirekte Fragen stehen im Konjunktiv: quaero, quid faciat (Ich frage, was er tut). Zeitenfolge: Hauptsatz Haupttempus (Präs., Fut.): gleichzeitig Konj. Präsens, vorzeitig Konj. Perfekt. Hauptsatz Nebentempus (Impf., Perf., Plusqu.): gleichzeitig Konj. Imperfekt, vorzeitig Konj. Plusquamperfekt."
+  },
+  {
+   "fach": "Latein",
+   "stufe": "10",
+   "thema": "Oratio obliqua (indirekte Rede)",
+   "tags": [
+    "oratio obliqua",
+    "indirekte rede",
+    "aci",
+    "konjunktiv",
+    "befehl",
+    "frage"
+   ],
+   "text": "Aussagen im Hauptsatz stehen im AcI. Nebensätze stehen im Konjunktiv. Befehle werden zum Konjunktiv (Präsens/Imperfekt). Echte Fragen: Konjunktiv, rhetorische Fragen: AcI. Pronomen und Personen wechseln in die 3. Person (se, suus für den Redenden)."
+  },
+  {
+   "fach": "Latein",
+   "stufe": "10",
+   "thema": "Partizipialkonstruktionen (PC und Abl. abs.)",
+   "tags": [
+    "participium coniunctum",
+    "pc",
+    "ablativus absolutus",
+    "ppp",
+    "ppa",
+    "pfa",
+    "partizip",
+    "zeitverhältnis"
+   ],
+   "text": "Participium coniunctum (PC): Partizip bezieht sich auf ein Wort im Satz (viri, ab hoste victi, fugerunt). Ablativus absolutus: Nomen + Partizip im Ablativ, grammatisch losgelöst. Zeitverhältnis: PPP vorzeitig (nachdem), PPA gleichzeitig (während), PFA nachzeitig (um zu, im Begriff). Übersetzung: Adverbialsatz oder Präpositionalausdruck."
+  },
+  {
+   "fach": "Latein",
+   "stufe": "10",
+   "thema": "Caesar: De bello Gallico",
+   "tags": [
+    "caesar",
+    "bellum gallicum",
+    "gallien",
+    "helvetier",
+    "ariovist",
+    "vercingetorix",
+    "alesia",
+    "58 v. chr."
+   ],
+   "text": "Caesar berichtet in 7 Büchern (58-52 v. Chr.) über den Gallischen Krieg, in der 3. Person (sachlich wirkende Selbstdarstellung). Beginn: Gallia est omnis divisa in partes tres. Themen: Helvetier (Orgetorix), Ariovist, Germanen, Kelten (Druiden), Britannien, Vercingetorix und die Schlacht bei Alesia (52 v. Chr.). Sprache: klar, knapp, Abl. abs. und indirekte Rede."
+  },
+  {
+   "fach": "Latein",
+   "stufe": "10",
+   "thema": "Cicero: Redner und Politiker",
+   "tags": [
+    "cicero",
+    "catilina",
+    "catilinarische reden",
+    "quo usque tandem",
+    "philippische reden",
+    "konsul",
+    "63 v. chr."
+   ],
+   "text": "Cicero (106-43 v. Chr.): Konsul 63 v. Chr., Redner, Philosoph. In den Catilinarischen Reden (63 v. Chr.) deckt er die Verschwörung des Catilina auf; berühmter Beginn: Quo usque tandem abutere, Catilina, patientia nostra? In den Philippischen Reden kämpft er gegen Antonius, er wurde 43 v. Chr. ermordet. Stil: Periodenbau, rhetorische Fragen, Tricola, Steigerung."
+  },
+  {
+   "fach": "Latein",
+   "stufe": "10",
+   "thema": "Ovid: Metamorphosen",
+   "tags": [
+    "ovid",
+    "metamorphosen",
+    "daphne",
+    "pyramus",
+    "thisbe",
+    "narziss",
+    "philemon",
+    "baucis",
+    "hexameter",
+    "verbannung"
+   ],
+   "text": "Ovid (43 v. - ca. 17 n. Chr.) schrieb die Metamorphosen in 15 Büchern (Hexameter): Verwandlungsgeschichten wie Daphne (Lorbeer), Pyramus und Thisbe, Narziss, Philemon und Baucis, Arachne. Er wurde 8 n. Chr. von Augustus nach Tomi am Schwarzen Meer verbannt. Weitere Werke: Ars amatoria, Fasti."
+  },
+  {
+   "fach": "Latein",
+   "stufe": "10",
+   "thema": "Hexameter und Distichon",
+   "tags": [
+    "hexameter",
+    "distichon",
+    "pentameter",
+    "daktylus",
+    "spondeus",
+    "zäsur",
+    "elision",
+    "metrik",
+    "vers"
+   ],
+   "text": "Hexameter: sechs Versfüße, jeweils Daktylus (lang kurz kurz) oder Spondeus (lang lang); der 5. Fuß ist meist ein Daktylus, der 6. Fuß zweisilbig. Zäsur: Einschnitt im Vers, meist im 3. Fuß. Elision: Auslassen eines Vokals vor Vokal. Distichon: Hexameter + Pentameter (Elegie)."
+  },
+  {
+   "fach": "Latein",
+   "stufe": "10",
+   "thema": "Stilmittel im Lateinischen",
+   "tags": [
+    "stilmittel",
+    "alliteration",
+    "anapher",
+    "asyndeton",
+    "polysyndeton",
+    "chiasmus",
+    "hyperbaton",
+    "trikolon",
+    "klimax",
+    "litotes"
+   ],
+   "text": "Alliteration (gleicher Anlaut), Anapher (Wiederholung am Anfang), Asyndeton (ohne Verbindung), Polysyndeton (viele Konjunktionen), Chiasmus (Kreuzstellung abba), Hyperbaton (getrennte Zusammengehöriges), Trikolon (Dreierfigur), Klimax (Steigerung), Litotes (Verneinung des Gegenteils), Antithese (Gegensatz)."
+  },
+  {
+   "fach": "Chemie",
+   "stufe": "10",
+   "thema": "Alkane und Substitution",
+   "tags": [
+    "alkane",
+    "methan",
+    "ethan",
+    "propan",
+    "butan",
+    "kohlenwasserstoffe",
+    "substitution",
+    "gesättigt",
+    "homologe reihe"
+   ],
+   "text": "Alkane sind gesättigte Kohlenwasserstoffe CnH2n+2: Methan CH4, Ethan C2H6, Propan C3H8, Butan C4H10, Pentan C5H12, Hexan C6H14. Sie reagieren unter Licht mit Halogenen durch radikalische Substitution (z. B. CH4 + Cl2 → CH3Cl + HCl). Mit steigender Kettenlänge steigen Siedetemperatur und Viskosität."
+  },
+  {
+   "fach": "Chemie",
+   "stufe": "10",
+   "thema": "Alkene und Alkine",
+   "tags": [
+    "alkene",
+    "alkine",
+    "ethen",
+    "ethin",
+    "doppelbindung",
+    "dreifachbindung",
+    "addition",
+    "bromwasser",
+    "ungesättigt"
+   ],
+   "text": "Alkene CnH2n haben mindestens eine C=C-Doppelbindung (Ethen C2H4), Alkine CnH2n-2 eine C≡C-Dreifachbindung (Ethin C2H2). Typische Reaktion: Addition (z. B. Brom an die Doppelbindung, Bromwasser entfärbt sich = Nachweis ungesättigter Verbindungen)."
+  },
+  {
+   "fach": "Chemie",
+   "stufe": "10",
+   "thema": "Alkohole und ihre Oxidation",
+   "tags": [
+    "alkohole",
+    "hydroxygruppe",
+    "methanol",
+    "ethanol",
+    "primär",
+    "sekundär",
+    "tertiär",
+    "aldehyd",
+    "keton",
+    "oxidation"
+   ],
+   "text": "Funktionelle Gruppe: Hydroxygruppe (-OH). Methanol CH3OH, Ethanol C2H5OH. Oxidation: primärer Alkohol → Aldehyd → Carbonsäure; sekundärer Alkohol → Keton; tertiärer Alkohol lässt sich nicht oxidieren. Alkohole sind mit Wasser mischbar, je länger die Kette, desto weniger."
+  },
+  {
+   "fach": "Chemie",
+   "stufe": "10",
+   "thema": "Carbonsäuren und Ester",
+   "tags": [
+    "carbonsäuren",
+    "ester",
+    "veresterung",
+    "essigsäure",
+    "ameisensäure",
+    "carboxygruppe",
+    "estergruppe"
+   ],
+   "text": "Carbonsäuren tragen die Carboxygruppe -COOH (Methansäure/Ameisensäure, Ethansäure/Essigsäure). Veresterung: Carbonsäure + Alkohol ⇌ Ester + Wasser (Gleichgewichtsreaktion, mit Säure als Katalysator). Ester R-COO-R' riechen oft fruchtig (Aromastoffe)."
+  },
+  {
+   "fach": "Chemie",
+   "stufe": "10",
+   "thema": "Redoxreaktionen",
+   "tags": [
+    "redox",
+    "oxidation",
+    "reduktion",
+    "elektronen",
+    "oxidationsmittel",
+    "reduktionsmittel",
+    "oxidationszahl",
+    "donator",
+    "akzeptor"
+   ],
+   "text": "Oxidation = Elektronenabgabe (Oxidationszahl steigt), Reduktion = Elektronenaufnahme (Oxidationszahl sinkt). Das Oxidationsmittel nimmt Elektronen auf und wird dabei reduziert; das Reduktionsmittel gibt sie ab. Beispiel: 2 Mg + O2 → 2 MgO (Mg gibt zwei Elektronen ab, O nimmt sie auf)."
+  },
+  {
+   "fach": "Chemie",
+   "stufe": "10",
+   "thema": "Galvanische Zelle und Elektrolyse",
+   "tags": [
+    "elektrochemie",
+    "galvanische zelle",
+    "daniell-element",
+    "elektrolyse",
+    "anode",
+    "kathode",
+    "standardpotential",
+    "batterie"
+   ],
+   "text": "Galvanische Zelle (z. B. Daniell-Element Zn/Zn2+ | Cu2+/Cu, etwa 1,1 V): Redoxreaktion liefert Spannung. An der Anode läuft immer die Oxidation ab, an der Kathode die Reduktion. Elektrolyse: Strom erzwingt eine Redoxreaktion (Anode dort positiv, Kathode negativ). Standardpotentiale ordnen Stoffe nach ihrem Bestreben, Elektronen aufzunehmen."
+  },
+  {
+   "fach": "Chemie",
+   "stufe": "10",
+   "thema": "Stoffmenge und Rechnen in der Chemie",
+   "tags": [
+    "mol",
+    "stoffmenge",
+    "molare masse",
+    "avogadro",
+    "konzentration",
+    "stöchiometrie",
+    "molares volumen"
+   ],
+   "text": "n = m / M (Stoffmenge in mol, Masse in g, molare Masse in g/mol). Avogadro-Konstante NA ≈ 6,022 · 10^23 pro mol. Molares Volumen idealer Gase bei Normbedingungen ca. 22,4 L/mol. Stoffmengenkonzentration c = n / V (mol/L). Reaktionsgleichungen geben die Stoffmengenverhältnisse an."
+  },
+  {
+   "fach": "Chemie",
+   "stufe": "10",
+   "thema": "Säure-Base-Reaktionen und Titration",
+   "tags": [
+    "säure",
+    "base",
+    "ph",
+    "titration",
+    "neutralisation",
+    "äquivalenzpunkt",
+    "oxonium",
+    "hydroxid",
+    "indikator"
+   ],
+   "text": "pH = -lg c(H3O+). Neutralisation: H3O+ + OH- → 2 H2O. Bei 25 °C gilt pH + pOH = 14. Titration: Maßlösung bekannter Konzentration wird zugegeben, bis der Äquivalenzpunkt erreicht ist (Indikator schlägt um); bei 1:1-Reaktion gilt c(Säure) · V(Säure) = c(Base) · V(Base)."
+  },
+  {
+   "fach": "Chemie",
+   "stufe": "10",
+   "thema": "Chemisches Gleichgewicht",
+   "tags": [
+    "gleichgewicht",
+    "massenwirkungsgesetz",
+    "le chatelier",
+    "haber-bosch",
+    "ammoniak",
+    "hinreaktion",
+    "rückreaktion"
+   ],
+   "text": "Im Gleichgewicht laufen Hin- und Rückreaktion gleich schnell ab, die Konzentrationen bleiben konstant. Massenwirkungsgesetz: K = c(C)^c · c(D)^d / (c(A)^a · c(B)^b). Prinzip von Le Chatelier: Das System weicht einem äußeren Zwang aus (Konzentration, Druck, Temperatur). Haber-Bosch: N2 + 3 H2 ⇌ 2 NH3 (exotherm). (Je nach Ausbildungsrichtung teils erst später im Lehrplan.)"
+  },
+  {
+   "fach": "Chemie",
+   "stufe": "10",
+   "thema": "Kunststoffe",
+   "tags": [
+    "kunststoffe",
+    "polymere",
+    "polymerisation",
+    "polykondensation",
+    "polyaddition",
+    "thermoplast",
+    "duroplast",
+    "elastomer",
+    "polyethylen"
+   ],
+   "text": "Polymere bestehen aus vielen Monomeren. Polymerisation: Doppelbindungen öffnen sich (Ethen → Polyethylen). Polykondensation: Verknüpfung unter Abspaltung kleiner Moleküle (Polyester, Nylon). Polyaddition: Verknüpfung ohne Abspaltung (Polyurethan). Thermoplaste sind erwärmbar verformbar, Duroplaste nicht, Elastomere sind elastisch."
+  },
+  {
+   "fach": "Chemie",
+   "stufe": "10",
+   "thema": "Fette und Kohlenhydrate",
+   "tags": [
+    "fette",
+    "triglyceride",
+    "glycerin",
+    "fettsäuren",
+    "kohlenhydrate",
+    "glucose",
+    "fructose",
+    "saccharose",
+    "stärke",
+    "cellulose"
+   ],
+   "text": "Fette sind Triglyceride: Glycerin + drei Fettsäuren (Esterbindungen). Kohlenhydrate: Glucose C6H12O6 (Einfachzucker), Saccharose = Glucose + Fructose (Zweifachzucker), Stärke und Cellulose sind Polysaccharide aus Glucose. Nachweise: Fehling-Probe auf reduzierende Zucker, Iod-Stärke-Reaktion (blau)."
+  },
+  {
+   "fach": "Physik",
+   "stufe": "10",
+   "thema": "Radioaktive Strahlung",
+   "tags": [
+    "radioaktivität",
+    "alpha",
+    "beta",
+    "gamma",
+    "strahlung",
+    "zerfall",
+    "abschirmung",
+    "kernzerfall"
+   ],
+   "text": "α-Strahlung: Heliumkerne (2 p, 2 n), geringe Reichweite (Papier schirmt ab); Zerfall: Kernladungszahl -2, Massenzahl -4. β--Strahlung: Elektronen (Neutron → Proton + Elektron); Kernladungszahl +1, Massenzahl gleich; Aluminiumblech schirmt ab. γ-Strahlung: energiereiche elektromagnetische Strahlung, sehr durchdringend; Blei oder Beton schirmen ab."
+  },
+  {
+   "fach": "Physik",
+   "stufe": "10",
+   "thema": "Zerfallsgesetz und Halbwertszeit",
+   "tags": [
+    "halbwertszeit",
+    "zerfallsgesetz",
+    "aktivität",
+    "becquerel",
+    "kohlenstoff-14",
+    "radiokarbonmethode",
+    "zerfall"
+   ],
+   "text": "Nach der Halbwertszeit T½ ist die Hälfte der Kerne zerfallen: N(t) = N0 · (1/2)^(t/T½). Aktivität A = Zerfälle pro Sekunde, Einheit Becquerel (1 Bq = 1/s). Die Radiokarbonmethode nutzt C-14 (T½ ≈ 5730 Jahre) zur Altersbestimmung organischer Reste."
+  },
+  {
+   "fach": "Physik",
+   "stufe": "10",
+   "thema": "Kernspaltung und Kernfusion",
+   "tags": [
+    "kernspaltung",
+    "kernfusion",
+    "uran-235",
+    "kettenreaktion",
+    "massendefekt",
+    "sonne",
+    "kernkraftwerk",
+    "e=mc2"
+   ],
+   "text": "Kernspaltung: Ein schwerer Kern (z. B. Uran-235) wird von einem Neutron gespalten, weitere Neutronen lösen eine Kettenreaktion aus (Kernkraftwerk). Kernfusion: Leichte Kerne (Deuterium, Tritium) verschmelzen zu Helium (Energiequelle der Sonne). Der Massendefekt Δm wird in Energie umgewandelt: E = Δm · c²."
+  },
+  {
+   "fach": "Physik",
+   "stufe": "10",
+   "thema": "Strahlenschutz und Dosis",
+   "tags": [
+    "dosis",
+    "sievert",
+    "gray",
+    "strahlenschutz",
+    "strahlenbelastung",
+    "abstand",
+    "abschirmung",
+    "aufenthaltsdauer"
+   ],
+   "text": "Energiedosis in Gray (Gy = J/kg), Äquivalentdosis in Sievert (Sv, berücksichtigt die Strahlenart). Natürliche Strahlenbelastung in Deutschland etwa 2 bis 3 mSv pro Jahr. Strahlenschutz: Abstand halten, Aufenthaltsdauer verkürzen, abschirmen, Aufnahme (Inkorporation) vermeiden."
+  },
+  {
+   "fach": "Physik",
+   "stufe": "10",
+   "thema": "Elektromagnetische Induktion",
+   "tags": [
+    "induktion",
+    "induktionsspannung",
+    "lenzsche regel",
+    "generator",
+    "dynamo",
+    "magnetischer fluss",
+    "faraday"
+   ],
+   "text": "Ändert sich der magnetische Fluss durch eine Spule, wird eine Spannung induziert (Faraday). Lenzsche Regel: Der Induktionsstrom wirkt seiner Ursache entgegen. Anwendungen: Generator (Bewegungsenergie → elektrische Energie), Dynamo, Transformator, Induktionsherd."
+  },
+  {
+   "fach": "Physik",
+   "stufe": "10",
+   "thema": "Transformator und Energieübertragung",
+   "tags": [
+    "transformator",
+    "windungszahl",
+    "hochspannung",
+    "wechselspannung",
+    "verluste",
+    "stromnetz",
+    "spannung"
+   ],
+   "text": "Idealer Transformator: U1/U2 = N1/N2 und I1/I2 = N2/N1, Leistung P1 = P2. Er funktioniert nur mit Wechselspannung. Hochspannung im Stromnetz verringert die Leitungsverluste, denn P_Verlust = I² · R; bei höherer Spannung genügt bei gleicher Leistung eine kleinere Stromstärke."
+  },
+  {
+   "fach": "Physik",
+   "stufe": "10",
+   "thema": "Schwingungen und Wellen",
+   "tags": [
+    "schwingung",
+    "periodendauer",
+    "frequenz",
+    "federpendel",
+    "fadenpendel",
+    "welle",
+    "wellenlänge",
+    "schallgeschwindigkeit",
+    "resonanz"
+   ],
+   "text": "Frequenz f = 1/T (Hertz). Federpendel: T = 2π · √(m/D). Fadenpendel (kleine Winkel): T = 2π · √(l/g). Wellen: c = λ · f. Schall in Luft bei 20 °C ca. 343 m/s. Resonanz: Anregung mit der Eigenfrequenz führt zu großen Amplituden."
+  },
+  {
+   "fach": "Physik",
+   "stufe": "10",
+   "thema": "Wärmelehre",
+   "tags": [
+    "wärme",
+    "wärmekapazität",
+    "temperatur",
+    "kelvin",
+    "schmelzwärme",
+    "verdampfungswärme",
+    "innere energie",
+    "q=cmδt"
+   ],
+   "text": "Zugeführte Wärme: Q = c · m · ΔT. Spezifische Wärmekapazität von Wasser ca. 4,19 kJ/(kg·K). Temperatur in Kelvin: T = θ + 273,15. Beim Schmelzen und Verdampfen wird Energie ohne Temperaturänderung aufgenommen (Schmelz-/Verdampfungswärme)."
+  },
+  {
+   "fach": "Physik",
+   "stufe": "10",
+   "thema": "Gleichmäßig beschleunigte Bewegung und freier Fall",
+   "tags": [
+    "kinematik",
+    "beschleunigung",
+    "freier fall",
+    "geschwindigkeit",
+    "weg-zeit",
+    "fallbeschleunigung",
+    "s=1/2at2"
+   ],
+   "text": "Aus der Ruhe: v = a · t, s = 1/2 · a · t², v² = 2 · a · s. Freier Fall ohne Luftwiderstand: a = g ≈ 9,81 m/s² (Ortsfaktor). Weg-Zeit-Diagramm: Steigung = Geschwindigkeit; Geschwindigkeit-Zeit-Diagramm: Steigung = Beschleunigung, Fläche = Weg."
+  },
+  {
+   "fach": "Physik",
+   "stufe": "10",
+   "thema": "Impuls und Stöße",
+   "tags": [
+    "impuls",
+    "impulserhaltung",
+    "stoß",
+    "elastisch",
+    "unelastisch",
+    "kraftstoß",
+    "rückstoß"
+   ],
+   "text": "Impuls p = m · v. In abgeschlossenen Systemen bleibt der Gesamtimpuls erhalten. Kraftstoß: F · Δt = Δp. Elastischer Stoß: kinetische Energie bleibt erhalten; unelastischer Stoß: Körper bleiben aneinander, ein Teil der Energie wird in Wärme/Verformung umgewandelt."
+  },
+  {
+   "fach": "Physik",
+   "stufe": "10",
+   "thema": "Kreisbewegung und Gravitation",
+   "tags": [
+    "kreisbewegung",
+    "zentripetalkraft",
+    "winkelgeschwindigkeit",
+    "gravitation",
+    "kepler",
+    "gravitationsgesetz",
+    "umlaufzeit"
+   ],
+   "text": "Kreisbewegung: v = ω · r, ω = 2π/T, Zentripetalkraft F = m · v²/r. Gravitationsgesetz: F = G · m1 · m2 / r² mit G ≈ 6,674 · 10^-11 N·m²/kg². Kepler: 1. Planeten laufen auf Ellipsen (Sonne im Brennpunkt), 2. Flächensatz, 3. T²/a³ ist konstant."
+  },
+  {
+   "fach": "Physik",
+   "stufe": "10",
+   "thema": "Linsen und Brechung",
+   "tags": [
+    "optik",
+    "linse",
+    "linsengleichung",
+    "brennweite",
+    "brechung",
+    "snellius",
+    "abbildung",
+    "abbildungsmaßstab"
+   ],
+   "text": "Brechungsgesetz: n1 · sin α1 = n2 · sin α2. Linsengleichung: 1/f = 1/g + 1/b. Abbildungsmaßstab: B/G = b/g. Sammellinse bildet je nach Gegenstandsweite reell oder virtuell ab; Brechkraft D = 1/f (Dioptrien)."
+  },
+  {
+   "fach": "Biologie",
+   "stufe": "10",
+   "thema": "DNA: Aufbau und Replikation",
+   "tags": [
+    "dna",
+    "doppelhelix",
+    "nukleotid",
+    "basenpaarung",
+    "replikation",
+    "semikonservativ",
+    "polymerase",
+    "helikase",
+    "meselson"
+   ],
+   "text": "DNA ist eine Doppelhelix aus Nukleotiden (Phosphat + Desoxyribose + Base). Basenpaarung: A-T (2 Wasserstoffbrücken), G-C (3). Replikation ist semikonservativ (jeder neue Doppelstrang enthält einen alten Strang; Meselson und Stahl 1958): Helikase öffnet, DNA-Polymerase baut neue Stränge."
+  },
+  {
+   "fach": "Biologie",
+   "stufe": "10",
+   "thema": "Proteinbiosynthese",
+   "tags": [
+    "proteinbiosynthese",
+    "transkription",
+    "translation",
+    "mrna",
+    "trna",
+    "ribosom",
+    "codon",
+    "anticodon",
+    "genetischer code",
+    "spleißen"
+   ],
+   "text": "Transkription (Zellkern): DNA → mRNA (RNA enthält Uracil statt Thymin; Spleißen bei Eukaryoten). Translation (Ribosom): mRNA-Codons (3 Basen) werden von tRNA mit passendem Anticodon gelesen, Aminosäuren werden zur Kette verknüpft. Startcodon AUG; Stopcodons UAA, UAG, UGA. Der genetische Code ist universell und degeneriert."
+  },
+  {
+   "fach": "Biologie",
+   "stufe": "10",
+   "thema": "Mutationen",
+   "tags": [
+    "mutation",
+    "genmutation",
+    "punktmutation",
+    "rasterverschiebung",
+    "chromosomenmutation",
+    "genommutation",
+    "trisomie",
+    "mutagen"
+   ],
+   "text": "Genmutation: Punktmutation (Substitution) oder Insertion/Deletion (Rasterverschiebung). Chromosomenmutation: Deletion, Duplikation, Inversion, Translokation. Genommutation: veränderte Chromosomenzahl (z. B. Trisomie 21). Mutagene: UV-, Röntgenstrahlung, Chemikalien. Nur Mutationen in Keimzellen werden vererbt."
+  },
+  {
+   "fach": "Biologie",
+   "stufe": "10",
+   "thema": "Humangenetik und Stammbäume",
+   "tags": [
+    "humangenetik",
+    "stammbaum",
+    "dominant",
+    "rezessiv",
+    "x-chromosomal",
+    "hämophilie",
+    "rot-grün-blindheit",
+    "trisomie 21",
+    "blutgruppen",
+    "kodominant"
+   ],
+   "text": "Mensch: 46 Chromosomen (22 Autosomenpaare + Gonosomen XX/XY). Erbgänge: autosomal dominant/rezessiv, X-chromosomal rezessiv (Rot-Grün-Blindheit, Bluterkrankheit; Männer sind häufiger betroffen). Trisomie 21 (Down-Syndrom): 47 Chromosomen. AB0-System: Allele IA, IB (kodominant) und i (rezessiv)."
+  },
+  {
+   "fach": "Biologie",
+   "stufe": "10",
+   "thema": "Gentechnik",
+   "tags": [
+    "gentechnik",
+    "pcr",
+    "gelelektrophorese",
+    "restriktionsenzyme",
+    "crispr",
+    "cas9",
+    "genetischer fingerabdruck",
+    "plasmid"
+   ],
+   "text": "PCR vervielfältigt DNA in Zyklen (Denaturierung ca. 95 °C, Annealing, Elongation ca. 72 °C mit hitzestabiler Polymerase). Gelelektrophorese trennt DNA-Fragmente nach Größe (kleine laufen weiter zum Pluspol). Restriktionsenzyme schneiden DNA. CRISPR/Cas9: gezielte \"Genschere\" (Nobelpreis Chemie 2020: Charpentier, Doudna). Genetischer Fingerabdruck: Vergleich von Fragmentmustern."
+  },
+  {
+   "fach": "Biologie",
+   "stufe": "10",
+   "thema": "Mitose und Meiose",
+   "tags": [
+    "mitose",
+    "meiose",
+    "reduktionsteilung",
+    "crossing-over",
+    "rekombination",
+    "keimzellen",
+    "diploid",
+    "haploid",
+    "zellzyklus"
+   ],
+   "text": "Mitose: identische Tochterzellen (2n → 2n), für Wachstum und Erneuerung. Meiose: Reduktionsteilung (2n → n), vier genetisch verschiedene Keimzellen; Rekombination durch Crossing-over und zufällige Verteilung der Chromosomen. Befruchtung stellt den diploiden Satz wieder her."
+  },
+  {
+   "fach": "Biologie",
+   "stufe": "10",
+   "thema": "Evolution: Belege und Theorien",
+   "tags": [
+    "evolution",
+    "darwin",
+    "lamarck",
+    "selektion",
+    "homolog",
+    "analog",
+    "rudiment",
+    "fossilien",
+    "archaeopteryx",
+    "synthetische evolutionstheorie"
+   ],
+   "text": "Belege: Fossilien (z. B. Archaeopteryx), homologe Organe (gleicher Grundbauplan, gemeinsame Abstammung), analoge Organe (gleiche Funktion, Konvergenz; Flügel von Vogel und Insekt), Rudimente, DNA-Vergleiche. Lamarck (Vererbung erworbener Eigenschaften) gilt als widerlegt. Darwin (1859): Variation, Überproduktion, Selektion. Synthetische Evolutionstheorie verbindet dies mit Genetik."
+  },
+  {
+   "fach": "Biologie",
+   "stufe": "10",
+   "thema": "Artbildung und Evolutionsfaktoren",
+   "tags": [
+    "artbildung",
+    "allopatrisch",
+    "sympatrisch",
+    "isolation",
+    "gendrift",
+    "mutation",
+    "selektion",
+    "rekombination",
+    "art"
+   ],
+   "text": "Evolutionsfaktoren: Mutation, Rekombination, Selektion, Isolation, Gendrift. Allopatrische Artbildung: geografische Trennung, dann getrennte Entwicklung; sympatrische: ohne räumliche Trennung. Biologischer Artbegriff: Individuen, die sich untereinander fortpflanzen und fruchtbare Nachkommen haben."
+  },
+  {
+   "fach": "Biologie",
+   "stufe": "10",
+   "thema": "Stammesgeschichte des Menschen",
+   "tags": [
+    "hominisation",
+    "australopithecus",
+    "lucy",
+    "homo erectus",
+    "neandertaler",
+    "homo sapiens",
+    "evolution mensch"
+   ],
+   "text": "Wichtige Stationen: Australopithecus (z. B. \"Lucy\", ca. 3,2 Mio. Jahre), Homo habilis, Homo erectus, Homo neanderthalensis in Europa, Homo sapiens (ca. 300 000 Jahre, Ursprung in Afrika). Merkmale: aufrechter Gang, größeres Gehirn, Werkzeuggebrauch, Sprache."
+  },
+  {
+   "fach": "Biologie",
+   "stufe": "10",
+   "thema": "Nervenzelle und Aktionspotenzial",
+   "tags": [
+    "neuron",
+    "nervenzelle",
+    "aktionspotenzial",
+    "ruhepotenzial",
+    "axon",
+    "dendrit",
+    "myelinscheide",
+    "synapse",
+    "transmitter",
+    "acetylcholin"
+   ],
+   "text": "Neuron: Dendriten, Zellkörper, Axon, Myelinscheide, Endknöpfchen. Ruhepotenzial etwa -70 mV. Aktionspotenzial: Alles-oder-Nichts-Reaktion (Depolarisation, Repolarisation, Hyperpolarisation); bei markhaltigen Axonen saltatorische Erregungsleitung. Synapse: Transmitter (z. B. Acetylcholin) gelangt über den synaptischen Spalt zu Rezeptoren; erregend oder hemmend."
+  },
+  {
+   "fach": "Biologie",
+   "stufe": "10",
+   "thema": "Hormone und Blutzuckerregulation",
+   "tags": [
+    "hormone",
+    "insulin",
+    "glucagon",
+    "blutzucker",
+    "diabetes",
+    "regelkreis",
+    "negative rückkopplung",
+    "bauchspeicheldrüse"
+   ],
+   "text": "Insulin (β-Zellen der Bauchspeicheldrüse) senkt den Blutzuckerspiegel, Glucagon (α-Zellen) erhöht ihn; Prinzip der negativen Rückkopplung (Regelkreis). Diabetes mellitus Typ 1: Insulinmangel (Autoimmunreaktion); Typ 2: Insulinresistenz (oft lebensstilbedingt)."
+  },
+  {
+   "fach": "Biologie",
+   "stufe": "10",
+   "thema": "Immunbiologie und Impfung",
+   "tags": [
+    "immunsystem",
+    "antikörper",
+    "b-lymphozyten",
+    "t-zellen",
+    "gedächtniszellen",
+    "impfung",
+    "aktive impfung",
+    "passive impfung",
+    "hiv",
+    "fresszellen"
+   ],
+   "text": "Unspezifische Abwehr: Haut, Schleimhäute, Fresszellen. Spezifische Abwehr: B-Lymphozyten bilden Antikörper (humoral), T-Zellen (T-Helferzellen, T-Killerzellen) wirken zellulär; Gedächtniszellen sorgen für schnellere Zweitreaktion. Aktive Impfung: Körper bildet selbst Antikörper; passive Impfung: fertige Antikörper. HIV befällt T-Helferzellen."
+  },
+  {
+   "fach": "Biologie",
+   "stufe": "10",
+   "thema": "Ökosysteme und Stoffkreisläufe",
+   "tags": [
+    "ökologie",
+    "ökosystem",
+    "nahrungskette",
+    "nahrungsnetz",
+    "produzenten",
+    "konsumenten",
+    "destruenten",
+    "kohlenstoffkreislauf",
+    "treibhauseffekt",
+    "abiotisch",
+    "biotisch"
+   ],
+   "text": "Biotische und abiotische Faktoren bestimmen ein Ökosystem. Produzenten (Pflanzen) → Konsumenten (1., 2., 3. Ordnung) → Destruenten. Faustregel: Nur etwa 10 % der Energie gelangen auf die nächste Trophiestufe. Kohlenstoffkreislauf: Fotosynthese bindet CO2, Atmung und Verbrennung setzen es frei; zusätzliche Treibhausgase verstärken den Treibhauseffekt."
+  },
+  {
+   "fach": "Geografie",
+   "stufe": "10",
+   "thema": "Globalisierung",
+   "tags": [
+    "globalisierung",
+    "welthandel",
+    "wto",
+    "multinationale konzerne",
+    "offshoring",
+    "arbeitsteilung",
+    "standortverlagerung"
+   ],
+   "text": "Globalisierung = wachsende weltweite Verflechtung von Wirtschaft, Politik, Kultur und Kommunikation. Treiber: moderne Transport- und Kommunikationstechnik, Abbau von Handelshemmnissen (WTO seit 1995), multinationale Unternehmen. Folgen: internationale Arbeitsteilung, Standortverlagerung, Chancen (Wachstum, Auswahl) und Risiken (Abhängigkeiten, Ungleichheit, Umweltbelastung)."
+  },
+  {
+   "fach": "Geografie",
+   "stufe": "10",
+   "thema": "Entwicklungsindikatoren und Disparitäten",
+   "tags": [
+    "entwicklung",
+    "hdi",
+    "bip",
+    "human development index",
+    "kindersterblichkeit",
+    "gini",
+    "industrieländer",
+    "entwicklungsländer",
+    "disparität"
+   ],
+   "text": "Indikatoren: Bruttoinlandsprodukt (BIP) pro Kopf, Human Development Index (HDI: Lebenserwartung, Bildung, Einkommen), Kindersterblichkeit, Alphabetisierung, Gini-Koeffizient (Einkommensverteilung). Ein einzelner Indikator reicht nicht aus, daher werden mehrere kombiniert. Ursachen für Unterschiede: Kolonialgeschichte, Klima, Konflikte, Weltmarktabhängigkeit."
+  },
+  {
+   "fach": "Geografie",
+   "stufe": "10",
+   "thema": "Demografischer Übergang und Bevölkerungspyramide",
+   "tags": [
+    "demografie",
+    "demografischer übergang",
+    "geburtenrate",
+    "sterberate",
+    "bevölkerungspyramide",
+    "bevölkerungswachstum",
+    "alterung"
+   ],
+   "text": "Modell in Phasen: 1 vorindustriell (Geburten- und Sterberate hoch), 2 frühtransformativ (Sterberate sinkt, starkes Wachstum), 3 mittlere Phase (Geburtenrate sinkt), 4 Rückgang des Wachstums, 5 postindustriell (niedrige Raten, mögliche Schrumpfung, Alterung). Pyramidenformen: Pyramide (junge Bevölkerung), Glocke, Urne (alternde Bevölkerung)."
+  },
+  {
+   "fach": "Geografie",
+   "stufe": "10",
+   "thema": "Verstädterung und Megacities",
+   "tags": [
+    "verstädterung",
+    "urbanisierung",
+    "megacity",
+    "landflucht",
+    "slum",
+    "push-faktoren",
+    "pull-faktoren",
+    "stadt"
+   ],
+   "text": "Megacity: Stadt mit mehr als 10 Mio. Einwohnern (z. B. Tokio, Delhi, Shanghai, São Paulo, Mexiko-Stadt, Lagos). Ursachen: Landflucht durch Push-Faktoren (Armut, fehlende Arbeit) und Pull-Faktoren (Arbeit, Bildung, Versorgung). Probleme: Slums, Verkehr, Wasser- und Luftbelastung, soziale Gegensätze."
+  },
+  {
+   "fach": "Geografie",
+   "stufe": "10",
+   "thema": "Klimawandel und Klimaschutz",
+   "tags": [
+    "klimawandel",
+    "treibhauseffekt",
+    "treibhausgase",
+    "co2",
+    "pariser abkommen",
+    "meeresspiegel",
+    "gletscher",
+    "erderwärmung"
+   ],
+   "text": "Der natürliche Treibhauseffekt macht die Erde bewohnbar; der zusätzliche menschengemachte Effekt entsteht v. a. durch CO2 (fossile Brennstoffe, Entwaldung), Methan und Lachgas. Folgen: Erwärmung, Gletscherschmelze, Meeresspiegelanstieg, Extremwetter. Pariser Abkommen (2015): Erwärmung auf deutlich unter 2 °C, möglichst 1,5 °C begrenzen."
+  },
+  {
+   "fach": "Geografie",
+   "stufe": "10",
+   "thema": "Nachhaltige Entwicklung",
+   "tags": [
+    "nachhaltigkeit",
+    "brundtland",
+    "agenda 2030",
+    "sdg",
+    "drei säulen",
+    "ökologie",
+    "ökonomie",
+    "soziales"
+   ],
+   "text": "Nachhaltige Entwicklung (Brundtland-Bericht, 1987): Bedürfnisse der Gegenwart befriedigen, ohne die Möglichkeiten künftiger Generationen zu gefährden. Drei Dimensionen: Ökologie, Ökonomie, Soziales. Agenda 2030 der UN (2015): 17 Ziele für nachhaltige Entwicklung (SDGs)."
+  },
+  {
+   "fach": "Geografie",
+   "stufe": "10",
+   "thema": "Energie und Energiewende",
+   "tags": [
+    "energie",
+    "erneuerbare energien",
+    "energiewende",
+    "windkraft",
+    "solar",
+    "wasserkraft",
+    "biomasse",
+    "geothermie",
+    "atomausstieg",
+    "fossile brennstoffe"
+   ],
+   "text": "Fossile Energieträger: Kohle, Erdöl, Erdgas (endlich, klimaschädlich). Erneuerbare: Wind, Sonne, Wasser, Biomasse, Geothermie. Energiewende in Deutschland: Umstieg auf erneuerbare Energien; die letzten Kernkraftwerke wurden im April 2023 abgeschaltet. Herausforderungen: Netzausbau, Speicherung, Versorgungssicherheit."
+  },
+  {
+   "fach": "Geografie",
+   "stufe": "10",
+   "thema": "Strukturwandel und Wirtschaftssektoren",
+   "tags": [
+    "strukturwandel",
+    "sektoren",
+    "primär",
+    "sekundär",
+    "tertiär",
+    "dienstleistung",
+    "ruhrgebiet",
+    "industrie",
+    "fourastié"
+   ],
+   "text": "Dreisektorenmodell: primärer Sektor (Land-/Forstwirtschaft), sekundärer (Industrie), tertiärer (Dienstleistung); oft kommt ein quartärer Sektor (Wissen, Information) hinzu. Strukturwandel am Beispiel Ruhrgebiet: Kohle und Stahl → Dienstleistung, Hochschulen, neue Industrien. Bayern: starker Hightech-, Automobil- und Dienstleistungssektor."
+  },
+  {
+   "fach": "Geografie",
+   "stufe": "10",
+   "thema": "Welthandel und Fairer Handel",
+   "tags": [
+    "fairtrade",
+    "fairer handel",
+    "welthandel",
+    "rohstoffabhängigkeit",
+    "mindestpreis",
+    "wto",
+    "handelsbilanz"
+   ],
+   "text": "Viele Entwicklungsländer exportieren Rohstoffe und sind von Weltmarktpreisen abhängig. Fairer Handel (z. B. Fairtrade): Mindestpreise, Prämien für Gemeinschaftsprojekte, langfristige Verträge, Verbot ausbeuterischer Kinderarbeit. Kritik: nur ein kleiner Teil des Welthandels."
+  },
+  {
+   "fach": "Geografie",
+   "stufe": "10",
+   "thema": "Raumordnung und Lebensverhältnisse in Deutschland und Bayern",
+   "tags": [
+    "raumordnung",
+    "zentrale orte",
+    "oberzentrum",
+    "mittelzentrum",
+    "metropolregion",
+    "gleichwertige lebensverhältnisse",
+    "ländlicher raum"
+   ],
+   "text": "Ziel der Raumordnung: gleichwertige Lebensverhältnisse in allen Teilräumen. Zentrale-Orte-System: Grundzentrum, Mittelzentrum, Oberzentrum mit abgestuften Versorgungsangeboten. Metropolregionen (z. B. München) wachsen, ländliche Räume haben teils Abwanderung und Alterung; Gegenmaßnahmen: Breitband, Verkehr, Behördenverlagerungen."
+  },
+  {
+   "fach": "Geografie",
+   "stufe": "10",
+   "thema": "Ernährungssicherung und Landwirtschaft",
+   "tags": [
+    "welternährung",
+    "hunger",
+    "grüne revolution",
+    "bewässerung",
+    "desertifikation",
+    "monokultur",
+    "landwirtschaft",
+    "bodenerosion"
+   ],
+   "text": "Hunger entsteht meist durch Armut und Verteilungsprobleme, nicht nur durch zu geringe Erzeugung. Grüne Revolution: Hochertragssorten, Dünger, Bewässerung (Ertragsplus, aber Umweltfolgen). Probleme: Bodenerosion, Versalzung, Desertifikation, Monokulturen, Wasserknappheit."
+  },
+  {
+   "fach": "Politik und Gesellschaft",
+   "stufe": "10",
+   "thema": "Bundestagswahl: Wahlsystem",
+   "tags": [
+    "bundestagswahl",
+    "wahlsystem",
+    "erststimme",
+    "zweitstimme",
+    "fünf-prozent-hürde",
+    "grundmandatsklausel",
+    "630 sitze",
+    "zweitstimmendeckung",
+    "wahlrechtsreform",
+    "personalisierte verhältniswahl"
+   ],
+   "text": "Personalisierte Verhältniswahl mit zwei Stimmen: Erststimme für eine Person im Wahlkreis (299 Wahlkreise), Zweitstimme für die Landesliste einer Partei; die Zweitstimme bestimmt die Sitzverteilung. Nach der Reform von 2023 ist der Bundestag auf 630 Sitze begrenzt, Überhang- und Ausgleichsmandate entfallen; es ziehen nur so viele Wahlkreisgewinner ein, wie die Zweitstimmen decken (Zweitstimmendeckung). Fünf-Prozent-Hürde; die Grundmandatsklausel (3 Direktmandate) gilt laut Bundesverfassungsgericht (Juli 2024) bis zu einer Neuregelung fort. Aktuellen Stand im Bundeswahlgesetz prüfen."
+  },
+  {
+   "fach": "Politik und Gesellschaft",
+   "stufe": "10",
+   "thema": "Verfassungsorgane des Bundes",
+   "tags": [
+    "bundespräsident",
+    "bundeskanzler",
+    "bundesrat",
+    "bundestag",
+    "bundesverfassungsgericht",
+    "richtlinienkompetenz",
+    "misstrauensvotum",
+    "bundesversammlung"
+   ],
+   "text": "Bundespräsident: Staatsoberhaupt, von der Bundesversammlung für 5 Jahre gewählt (einmalige Wiederwahl). Bundeskanzler: vom Bundestag gewählt, bestimmt die Richtlinien der Politik (Art. 65 GG); Abwahl nur durch konstruktives Misstrauensvotum (Art. 67 GG). Bundesrat: Vertretung der Länder. Bundesverfassungsgericht (Karlsruhe): Hüter der Verfassung, u. a. Verfassungsbeschwerde."
+  },
+  {
+   "fach": "Politik und Gesellschaft",
+   "stufe": "10",
+   "thema": "Parteien und politische Willensbildung",
+   "tags": [
+    "parteien",
+    "art. 21",
+    "willensbildung",
+    "innerparteiliche demokratie",
+    "parteiverbot",
+    "parteienfinanzierung",
+    "verbände",
+    "lobby"
+   ],
+   "text": "Nach Art. 21 GG wirken Parteien an der politischen Willensbildung mit; ihre innere Ordnung muss demokratisch sein. Über ein Parteiverbot entscheidet nur das Bundesverfassungsgericht. Daneben beeinflussen Verbände, Bürgerinitiativen und Medien die Politik (Interessenvertretung/Lobbyismus)."
+  },
+  {
+   "fach": "Politik und Gesellschaft",
+   "stufe": "10",
+   "thema": "Formen politischer Beteiligung",
+   "tags": [
+    "partizipation",
+    "volksbegehren",
+    "volksentscheid",
+    "bürgerentscheid",
+    "petition",
+    "demonstration",
+    "versammlungsfreiheit",
+    "wahlalter",
+    "direkte demokratie"
+   ],
+   "text": "Repräsentative Demokratie: Entscheidungen durch gewählte Abgeordnete; direkte Elemente: Volksbegehren/Volksentscheid (auf Landesebene, in Bayern auch Bürgerentscheide), auf Bundesebene bis auf Ausnahmen nicht vorgesehen. Weitere Beteiligung: Wahlen, Petitionen, Demonstrationen (Art. 8 GG), Mitarbeit in Parteien und Initiativen. Wahlalter: Bundestag, Landtag, Kommunalwahl ab 18, Europawahl in Deutschland ab 16."
+  },
+  {
+   "fach": "Politik und Gesellschaft",
+   "stufe": "10",
+   "thema": "Bayerisches Staatswesen",
+   "tags": [
+    "bayern",
+    "landtag",
+    "bayerische verfassung",
+    "ministerpräsident",
+    "freistaat",
+    "volksentscheid",
+    "staatsregierung",
+    "1946"
+   ],
+   "text": "Bayerische Verfassung vom 8. Dezember 1946. Der Landtag (mindestens 180 Abgeordnete) wird für 5 Jahre gewählt und wählt den Ministerpräsidenten. Der Ministerpräsident ernennt die Staatsminister (Staatsregierung). Bayern kennt Volksbegehren und Volksentscheid; der Bayerische Senat wurde 1999 per Volksentscheid abgeschafft."
+  },
+  {
+   "fach": "Politik und Gesellschaft",
+   "stufe": "10",
+   "thema": "Medien und Meinungsbildung",
+   "tags": [
+    "medien",
+    "pressefreiheit",
+    "art. 5",
+    "fake news",
+    "desinformation",
+    "filterblase",
+    "algorithmus",
+    "quellenkritik",
+    "social media"
+   ],
+   "text": "Pressefreiheit und Meinungsfreiheit (Art. 5 GG) sind Grundlage der Demokratie; Medien informieren, kontrollieren und bilden Meinung (\"vierte Gewalt\"). Risiken: Falschinformationen, Filterblasen und Echokammern durch Algorithmen. Quellenkritik: Wer ist der Absender? Gibt es Belege? Ist die Information aktuell und von mehreren Seiten bestätigt?"
+  },
+  {
+   "fach": "Politik und Gesellschaft",
+   "stufe": "10",
+   "thema": "Sozialstaat",
+   "tags": [
+    "sozialstaat",
+    "solidarität",
+    "subsidiarität",
+    "sozialversicherung",
+    "art. 20",
+    "soziale gerechtigkeit",
+    "generationenvertrag"
+   ],
+   "text": "Deutschland ist ein sozialer Bundesstaat (Art. 20 GG). Prinzipien: Solidarität (Gemeinschaft trägt Risiken), Subsidiarität (zuerst Selbsthilfe, dann Hilfe von unten nach oben), Leistungsgerechtigkeit, Bedarfsgerechtigkeit. Instrumente: Sozialversicherungen, Sozialhilfe und Grundsicherung, Wohngeld, Kindergeld."
+  },
+  {
+   "fach": "Politik und Gesellschaft",
+   "stufe": "10",
+   "thema": "Rechtsstaat und wehrhafte Demokratie",
+   "tags": [
+    "rechtsstaat",
+    "gewaltenteilung",
+    "art. 20",
+    "ewigkeitsklausel",
+    "art. 79",
+    "verfassungsschutz",
+    "grundrechte",
+    "unschuldsvermutung",
+    "rechtsweg"
+   ],
+   "text": "Rechtsstaatsprinzip: Bindung von Staat und Verwaltung an Gesetz und Recht, unabhängige Gerichte, Rechtsweg (Art. 19 Abs. 4 GG), Grundrechte. Wehrhafte Demokratie: Ewigkeitsklausel (Art. 79 Abs. 3 GG schützt u. a. Menschenwürde und Grundprinzipien), Parteienverbot, Verfassungsschutz."
+  },
+  {
+   "fach": "Politik und Gesellschaft",
+   "stufe": "10",
+   "thema": "Vereinte Nationen",
+   "tags": [
+    "uno",
+    "vereinte nationen",
+    "sicherheitsrat",
+    "veto",
+    "generalversammlung",
+    "menschenrechte",
+    "blauhelme",
+    "1945",
+    "igh"
+   ],
+   "text": "Gegründet 26. Juni 1945 (Charta von San Francisco), Sitz New York, 193 Mitgliedstaaten. Organe: Generalversammlung, Sicherheitsrat (15 Mitglieder, 5 ständige mit Vetorecht: USA, Russland, China, Frankreich, Vereinigtes Königreich), Generalsekretär, Internationaler Gerichtshof (Den Haag). Allgemeine Erklärung der Menschenrechte: 10. Dezember 1948."
+  },
+  {
+   "fach": "Politik und Gesellschaft",
+   "stufe": "10",
+   "thema": "Europäische Union: Funktionsweise",
+   "tags": [
+    "eu",
+    "binnenmarkt",
+    "grundfreiheiten",
+    "subsidiarität",
+    "gesetzgebungsverfahren",
+    "kommission",
+    "parlament",
+    "rat",
+    "euro",
+    "schengen"
+   ],
+   "text": "Binnenmarkt mit vier Grundfreiheiten: freier Verkehr von Waren, Personen, Dienstleistungen und Kapital. Gesetzgebung: Die Europäische Kommission schlägt vor, Europäisches Parlament und Rat der EU entscheiden gemeinsam. Subsidiaritätsprinzip: Die EU wird nur tätig, wenn Ziele auf EU-Ebene besser erreicht werden. Schengen-Raum: Grenzkontrollen entfallen weitgehend; Euro als gemeinsame Währung in vielen Mitgliedstaaten."
+  },
+  {
+   "fach": "Politik und Gesellschaft",
+   "stufe": "10",
+   "thema": "Sicherheitspolitik und Friedenssicherung",
+   "tags": [
+    "sicherheitspolitik",
+    "nato",
+    "osze",
+    "diplomatie",
+    "sanktionen",
+    "rüstungskontrolle",
+    "bundeswehr",
+    "parlamentsvorbehalt",
+    "friedenssicherung",
+    "blauhelme"
+   ],
+   "text": "Mittel der Friedenssicherung: Diplomatie, Sanktionen, Rüstungskontrolle, Friedensmissionen (Blauhelme), Bündnisse (NATO, gegründet 1949, Bündnisfall nach Art. 5). Die Bundeswehr ist eine Parlamentsarmee: Auslandseinsätze bedürfen der Zustimmung des Bundestages (Parlamentsvorbehalt)."
+  },
+  {
+   "fach": "Informatik",
+   "stufe": "10",
+   "thema": "Kryptologie: Verschlüsseln und Entschlüsseln",
+   "tags": [
+    "kryptologie",
+    "caesar",
+    "vigenère",
+    "rsa",
+    "symmetrisch",
+    "asymmetrisch",
+    "häufigkeitsanalyse",
+    "schlüssel",
+    "verschlüsselung"
+   ],
+   "text": "Caesar-Verfahren (monoalphabetisch): jeder Buchstabe wird um k Stellen verschoben; lässt sich mit Häufigkeitsanalyse brechen. Vigenère (polyalphabetisch): Schlüsselwort steuert wechselnde Verschiebungen. Symmetrisch: gleicher Schlüssel zum Ver- und Entschlüsseln. Asymmetrisch (z. B. RSA): öffentlicher Schlüssel zum Verschlüsseln, privater zum Entschlüsseln; Sicherheit beruht auf der Schwierigkeit, große Zahlen zu faktorisieren."
+  },
+  {
+   "fach": "Informatik",
+   "stufe": "10",
+   "thema": "Rekursion",
+   "tags": [
+    "rekursion",
+    "fakultät",
+    "abbruchbedingung",
+    "rekursiver aufruf",
+    "fibonacci",
+    "python"
+   ],
+   "text": "Ein rekursiver Algorithmus ruft sich selbst mit kleinerer Eingabe auf und braucht eine Abbruchbedingung. Beispiel Fakultät: n! = n · (n-1)!, 0! = 1. In Python: def fak(n): return 1 if n == 0 else n * fak(n-1). Ohne Abbruchbedingung entsteht eine Endlosrekursion."
+  },
+  {
+   "fach": "Informatik",
+   "stufe": "10",
+   "thema": "Sortieren und Suchen, Laufzeit",
+   "tags": [
+    "sortieren",
+    "suchen",
+    "bubblesort",
+    "selectionsort",
+    "insertionsort",
+    "binäre suche",
+    "lineare suche",
+    "laufzeit",
+    "komplexität"
+   ],
+   "text": "Einfache Sortierverfahren (Bubblesort, Selectionsort, Insertionsort) benötigen etwa n² Schritte. Lineare Suche: bis zu n Vergleiche. Binäre Suche: Liste muss sortiert sein, die Hälfte wird in jedem Schritt verworfen, etwa log2(n) Vergleiche. Aufwand wird in der O-Notation angegeben (z. B. O(n²), O(log n))."
+  },
+  {
+   "fach": "Informatik",
+   "stufe": "10",
+   "thema": "Datenstrukturen: Liste, Stapel, Schlange, Baum",
+   "tags": [
+    "datenstrukturen",
+    "liste",
+    "stapel",
+    "stack",
+    "lifo",
+    "schlange",
+    "queue",
+    "fifo",
+    "baum",
+    "binärbaum",
+    "push",
+    "pop"
+   ],
+   "text": "Liste: geordnete Folge von Elementen. Stapel (Stack): LIFO (zuletzt hinein, zuerst heraus), Operationen push/pop. Schlange (Queue): FIFO (zuerst hinein, zuerst heraus), Operationen enqueue/dequeue. Baum: Knoten mit Kindern, Wurzel oben, Blätter ohne Kinder; Binärbaum: höchstens zwei Kinder pro Knoten."
+  },
+  {
+   "fach": "Informatik",
+   "stufe": "10",
+   "thema": "Endliche Automaten",
+   "tags": [
+    "automat",
+    "endlicher automat",
+    "zustand",
+    "übergang",
+    "startzustand",
+    "endzustand",
+    "eingabealphabet",
+    "zustandsdiagramm"
+   ],
+   "text": "Ein endlicher Automat besteht aus Zuständen, Eingabealphabet, Übergängen, einem Startzustand und Endzuständen. Er akzeptiert ein Wort, wenn er nach dem Lesen in einem Endzustand steht. Darstellung als Zustandsdiagramm oder Tabelle; Anwendungen: Automaten, Textmuster, Steuerungen."
+  },
+  {
+   "fach": "Informatik",
+   "stufe": "10",
+   "thema": "Rechnernetze und Internet",
+   "tags": [
+    "netzwerk",
+    "internet",
+    "tcp/ip",
+    "ip-adresse",
+    "dns",
+    "http",
+    "https",
+    "port",
+    "router",
+    "protokoll",
+    "ipv4",
+    "ipv6"
+   ],
+   "text": "Schichten des TCP/IP-Modells: Netzzugang, Internet (IP), Transport (TCP/UDP), Anwendung (HTTP, SMTP, DNS). IPv4-Adresse: 32 Bit (z. B. 192.168.0.1), IPv6: 128 Bit. DNS übersetzt Domainnamen in IP-Adressen. Standardports: HTTP 80, HTTPS 443. Router leiten Pakete zwischen Netzen weiter."
+  },
+  {
+   "fach": "Informatik",
+   "stufe": "10",
+   "thema": "Datenschutz und Informationssicherheit",
+   "tags": [
+    "datenschutz",
+    "dsgvo",
+    "informationssicherheit",
+    "vertraulichkeit",
+    "integrität",
+    "verfügbarkeit",
+    "passwort",
+    "phishing",
+    "persönliche daten"
+   ],
+   "text": "DSGVO (seit 25. Mai 2018 anwendbar): Rechte auf Auskunft, Berichtigung, Löschung; Daten nur mit Rechtsgrundlage (z. B. Einwilligung) und zweckgebunden. Schutzziele der Informationssicherheit: Vertraulichkeit, Integrität, Verfügbarkeit. Praxis: starke und verschiedene Passwörter, Zwei-Faktor-Authentifizierung, Updates, Vorsicht bei Phishing."
+  },
+  {
+   "fach": "Informatik",
+   "stufe": "10",
+   "thema": "Boolesche Algebra und Zahlensysteme",
+   "tags": [
+    "boolesche algebra",
+    "und",
+    "oder",
+    "nicht",
+    "de morgan",
+    "hexadezimal",
+    "binär",
+    "wahrheitstabelle",
+    "logikgatter",
+    "xor"
+   ],
+   "text": "Grundoperationen: UND (∧), ODER (∨), NICHT (¬); Wahrheitstabellen. De Morgan: ¬(A ∧ B) = ¬A ∨ ¬B und ¬(A ∨ B) = ¬A ∧ ¬B. Hexadezimalsystem: Ziffern 0-9 und A-F, 0xFF = 255; ein Hex-Zeichen entspricht 4 Bit."
+  },
+  {
+   "fach": "Informatik",
+   "stufe": "10",
+   "thema": "Objektorientierte Modellierung (Klassendiagramm)",
+   "tags": [
+    "klassendiagramm",
+    "uml",
+    "klasse",
+    "objekt",
+    "attribut",
+    "methode",
+    "vererbung",
+    "assoziation",
+    "kapselung",
+    "python"
+   ],
+   "text": "Klassendiagramm: Kasten mit Klassenname, Attributen und Methoden; Pfeile für Vererbung (Unterklasse → Oberklasse) und Assoziationen. Kapselung: Attribute werden durch Methoden geschützt. In Python: class Tier: def __init__(self, name): self.name = name; Objekt: t = Tier(\"Rex\")."
+  },
+  {
+   "fach": "Wirtschaft und Recht",
+   "stufe": "10",
+   "thema": "Kaufvertrag und Verbraucherrechte",
+   "tags": [
+    "kaufvertrag",
+    "§ 433",
+    "gewährleistung",
+    "mängelrecht",
+    "widerruf",
+    "fernabsatz",
+    "agb",
+    "willenserklärung",
+    "verbraucher"
+   ],
+   "text": "Kaufvertrag: Angebot und Annahme (übereinstimmende Willenserklärungen). Pflichten: Verkäufer übergibt die Sache und verschafft Eigentum, Käufer zahlt und nimmt ab (§ 433 BGB). Mängelrechte: Nacherfüllung, Rücktritt, Minderung, Schadensersatz; Verjährung bei neuen Sachen in der Regel 2 Jahre. Fernabsatz (Internet): 14 Tage Widerrufsrecht. Trennungs- und Abstraktionsprinzip: Verpflichtungs- und Verfügungsgeschäft sind getrennt."
+  },
+  {
+   "fach": "Wirtschaft und Recht",
+   "stufe": "10",
+   "thema": "Rechtsformen von Unternehmen",
+   "tags": [
+    "rechtsformen",
+    "einzelunternehmen",
+    "ohg",
+    "kg",
+    "gmbh",
+    "ug",
+    "ag",
+    "haftung",
+    "stammkapital",
+    "grundkapital"
+   ],
+   "text": "Einzelunternehmen: Inhaber haftet unbeschränkt. OHG/KG: Personengesellschaften (Vollhafter, bei der KG zusätzlich Kommanditisten mit beschränkter Haftung). GmbH: Kapitalgesellschaft, Stammkapital mindestens 25 000 €, Haftung auf das Gesellschaftsvermögen beschränkt. UG (haftungsbeschränkt): ab 1 € Stammkapital. AG: Grundkapital mindestens 50 000 €, Anteile als Aktien."
+  },
+  {
+   "fach": "Wirtschaft und Recht",
+   "stufe": "10",
+   "thema": "Arbeitsrecht und Jugendarbeitsschutz",
+   "tags": [
+    "arbeitsrecht",
+    "arbeitsvertrag",
+    "kündigung",
+    "kündigungsschutz",
+    "jugendarbeitsschutz",
+    "mindestlohn",
+    "tarifvertrag",
+    "azubi"
+   ],
+   "text": "Arbeitsvertrag: Arbeitsleistung gegen Vergütung. Gesetzliche Kündigungsfrist: 4 Wochen zum 15. oder zum Monatsende (§ 622 BGB); Kündigungsschutzgesetz greift nach 6 Monaten Betriebszugehörigkeit in Betrieben mit mehr als 10 Beschäftigten. Jugendarbeitsschutz: Kinder unter 15 grundsätzlich nicht arbeiten, Jugendliche höchstens 8 Stunden täglich und 40 Stunden wöchentlich. Gesetzlicher Mindestlohn wird regelmäßig angepasst (aktuelle Höhe nachsehen)."
+  },
+  {
+   "fach": "Wirtschaft und Recht",
+   "stufe": "10",
+   "thema": "Magisches Vieleck und Wirtschaftspolitik",
+   "tags": [
+    "magisches viereck",
+    "wirtschaftspolitik",
+    "preisstabilität",
+    "beschäftigung",
+    "wirtschaftswachstum",
+    "außenwirtschaftliches gleichgewicht",
+    "stabilitätsgesetz"
+   ],
+   "text": "Ziele nach dem Stabilitäts- und Wachstumsgesetz (1967): stabiles Preisniveau, hoher Beschäftigungsstand, außenwirtschaftliches Gleichgewicht, stetiges und angemessenes Wachstum (magisches Viereck). Erweiterung zum Vieleck: Umweltschutz, gerechte Einkommensverteilung. Die Ziele können in Konflikt zueinander stehen."
+  },
+  {
+   "fach": "Wirtschaft und Recht",
+   "stufe": "10",
+   "thema": "Inflation und Geldpolitik",
+   "tags": [
+    "inflation",
+    "deflation",
+    "preisniveau",
+    "verbraucherpreisindex",
+    "ezb",
+    "leitzins",
+    "kaufkraft",
+    "geldmenge"
+   ],
+   "text": "Inflation: anhaltender Anstieg des allgemeinen Preisniveaus, die Kaufkraft sinkt. Messung: Verbraucherpreisindex (VPI). Ursachen: Nachfragesog, Kostendruck, Geldmengenausweitung. Die Europäische Zentralbank (EZB) strebt mittelfristig 2 % Inflation an und steuert dies über den Leitzins. Deflation: anhaltend sinkendes Preisniveau."
+  },
+  {
+   "fach": "Wirtschaft und Recht",
+   "stufe": "10",
+   "thema": "Konjunktur und Wachstum",
+   "tags": [
+    "konjunktur",
+    "aufschwung",
+    "boom",
+    "abschwung",
+    "rezession",
+    "bip",
+    "fiskalpolitik",
+    "geldpolitik",
+    "wirtschaftswachstum"
+   ],
+   "text": "Konjunkturphasen: Aufschwung, Hochkonjunktur (Boom), Abschwung, Rezession/Tiefpunkt. Maß: Bruttoinlandsprodukt (BIP) = Wert aller im Inland in einem Jahr erzeugten Waren und Dienstleistungen. Fiskalpolitik (Staat: Steuern, Ausgaben) und Geldpolitik (Zentralbank: Leitzins) beeinflussen die Konjunktur."
+  },
+  {
+   "fach": "Wirtschaft und Recht",
+   "stufe": "10",
+   "thema": "Sozialversicherung und Steuern",
+   "tags": [
+    "sozialversicherung",
+    "krankenversicherung",
+    "rentenversicherung",
+    "pflegeversicherung",
+    "arbeitslosenversicherung",
+    "unfallversicherung",
+    "umlageverfahren",
+    "einkommensteuer",
+    "umsatzsteuer"
+   ],
+   "text": "Fünf Zweige: Kranken-, Pflege-, Renten-, Arbeitslosen- und Unfallversicherung. Renten: Umlageverfahren (Beiträge der Beschäftigten finanzieren die laufenden Renten, Generationenvertrag). Beiträge werden meist je zur Hälfte von Arbeitnehmern und Arbeitgebern getragen; die Unfallversicherung zahlt der Arbeitgeber allein. Einkommensteuer ist progressiv, Umsatzsteuer (Regelsatz 19 %, ermäßigt 7 %) zahlt der Endverbraucher."
+  },
+  {
+   "fach": "Wirtschaft und Recht",
+   "stufe": "10",
+   "thema": "Jugendstrafrecht",
+   "tags": [
+    "jugendstrafrecht",
+    "strafmündigkeit",
+    "jgg",
+    "jugendliche",
+    "heranwachsende",
+    "erziehungsmaßregeln",
+    "zuchtmittel",
+    "jugendstrafe",
+    "straftat"
+   ],
+   "text": "Strafmündig ab 14 Jahren (§ 19 StGB). Jugendliche: 14-17 Jahre, Heranwachsende: 18-20 Jahre. Das Jugendgerichtsgesetz (JGG) betont Erziehung vor Strafe. Maßnahmen: Erziehungsmaßregeln (z. B. Weisungen), Zuchtmittel (Verwarnung, Auflagen, Jugendarrest), Jugendstrafe als letztes Mittel. Unschuldsvermutung gilt bis zur rechtskräftigen Verurteilung."
+  },
+  {
+   "fach": "Wirtschaft und Recht",
+   "stufe": "10",
+   "thema": "Marktformen und Wettbewerb",
+   "tags": [
+    "monopol",
+    "oligopol",
+    "polypol",
+    "wettbewerb",
+    "kartell",
+    "kartellverbot",
+    "bundeskartellamt",
+    "marktmacht"
+   ],
+   "text": "Marktformen nach Zahl der Anbieter: Monopol (ein Anbieter), Oligopol (wenige), Polypol (viele). Wettbewerb sorgt für Auswahl, faire Preise und Innovation. Kartelle (Preisabsprachen) sind verboten; das Bundeskartellamt überwacht den Wettbewerb und prüft Fusionen."
+  },
+  {
+   "fach": "Wirtschaft und Recht",
+   "stufe": "10",
+   "thema": "Soziale Marktwirtschaft",
+   "tags": [
+    "soziale marktwirtschaft",
+    "erhard",
+    "müller-armack",
+    "wettbewerb",
+    "sozialer ausgleich",
+    "planwirtschaft",
+    "marktwirtschaft"
+   ],
+   "text": "Soziale Marktwirtschaft verbindet Wettbewerb und freie Preisbildung mit sozialem Ausgleich durch den Staat (Ludwig Erhard, Alfred Müller-Armack). Gegenmodell: Zentralverwaltungswirtschaft (Planwirtschaft, z. B. DDR), in der der Staat Produktion und Preise festlegt."
+  },
+  {
+   "fach": "Wirtschaft und Recht",
+   "stufe": "10",
+   "thema": "Privatverschuldung und Kredit",
+   "tags": [
+    "schulden",
+    "kredit",
+    "effektiver jahreszins",
+    "schufa",
+    "überschuldung",
+    "girokonto",
+    "dispokredit",
+    "ratenkauf"
+   ],
+   "text": "Kredit: Geldleihe gegen Zinsen; zum Vergleich zählt der effektive Jahreszins. Dispokredit ist meist besonders teuer. Die SCHUFA speichert Informationen zur Kreditwürdigkeit. Warnsignale für Überschuldung: Raten übersteigen das Einkommen, neue Kredite zur Bezahlung alter. Hilfe: Schuldnerberatung."
+  },
+  {
+   "fach": "Musik",
+   "stufe": "10",
+   "thema": "Kadenz und Funktionsharmonik",
+   "tags": [
+    "kadenz",
+    "tonika",
+    "subdominante",
+    "dominante",
+    "funktionsharmonik",
+    "dominantseptakkord",
+    "stufen",
+    "akkord",
+    "t s d"
+   ],
+   "text": "Hauptfunktionen: Tonika (T, I. Stufe), Subdominante (S, IV.), Dominante (D, V.). Authentische Kadenz: T-S-D-T. Der Dominantseptakkord D7 strebt zur Tonika (in C-Dur: g-h-d-f → c-e-g). Nebenfunktionen: Parallelen (z. B. Tp = a-Moll in C-Dur)."
+  },
+  {
+   "fach": "Musik",
+   "stufe": "10",
+   "thema": "Musikalische Formen",
+   "tags": [
+    "formenlehre",
+    "rondo",
+    "variation",
+    "sonatenhauptsatzform",
+    "fuge",
+    "menuett",
+    "exposition",
+    "durchführung",
+    "reprise",
+    "liedform"
+   ],
+   "text": "Liedformen: AB, ABA. Rondo: Refrain wechselt mit Couplets (ABACA). Variation: ein Thema wird verändert. Sonatenhauptsatzform: Exposition (zwei Themen), Durchführung, Reprise. Fuge: Thema wird in allen Stimmen nacheinander eingeführt (Bach). Menuett mit Trio: dreiteilige Tanzform."
+  },
+  {
+   "fach": "Musik",
+   "stufe": "10",
+   "thema": "Zwölftontechnik und Neue Musik",
+   "tags": [
+    "zwölftontechnik",
+    "schönberg",
+    "berg",
+    "webern",
+    "wiener schule",
+    "reihe",
+    "krebs",
+    "umkehrung",
+    "atonalität",
+    "neue musik"
+   ],
+   "text": "Arnold Schönberg entwickelte um 1921-1923 die Zwölftontechnik: Eine Reihe enthält alle 12 Halbtöne genau einmal. Reihenformen: Grundreihe, Krebs (rückwärts), Umkehrung, Krebsumkehrung. Wiener Schule: Schönberg, Alban Berg, Anton Webern. Atonalität: Verzicht auf ein tonales Zentrum."
+  },
+  {
+   "fach": "Musik",
+   "stufe": "10",
+   "thema": "Impressionismus",
+   "tags": [
+    "impressionismus",
+    "debussy",
+    "ravel",
+    "ganztonleiter",
+    "pentatonik",
+    "klangfarbe",
+    "prélude à l'après-midi d'un faune",
+    "la mer"
+   ],
+   "text": "Claude Debussy und Maurice Ravel (Frankreich, um 1890-1920). Merkmale: Klangfarbe vor Melodie, schwebende Harmonik, Ganztonleiter, Pentatonik, Parallelverschiebung von Akkorden. Werke: Debussy \"Prélude à l'après-midi d'un faune\" (1894), \"La mer\"; Ravel \"Boléro\"."
+  },
+  {
+   "fach": "Musik",
+   "stufe": "10",
+   "thema": "Jazz: Geschichte und Merkmale",
+   "tags": [
+    "jazz",
+    "blues",
+    "swing",
+    "bebop",
+    "cool jazz",
+    "improvisation",
+    "blue notes",
+    "12-takt-blues",
+    "armstrong",
+    "new orleans",
+    "ragtime"
+   ],
+   "text": "Entstanden um 1900 in New Orleans aus Blues und Ragtime. Stilrichtungen: Swing (1930er, Big Bands: Duke Ellington, Count Basie), Bebop (1940er: Charlie Parker, Dizzy Gillespie), Cool Jazz (Miles Davis). Merkmale: Improvisation, Swing-Rhythmus, Blue Notes. 12-Takt-Blues: I I I I | IV IV I I | V IV I I."
+  },
+  {
+   "fach": "Musik",
+   "stufe": "10",
+   "thema": "Pop- und Rockgeschichte",
+   "tags": [
+    "rock'n'roll",
+    "pop",
+    "rock",
+    "punk",
+    "disco",
+    "hip-hop",
+    "techno",
+    "beatles",
+    "metal",
+    "popgeschichte",
+    "elektronische musik"
+   ],
+   "text": "Rock'n'Roll (1950er, z. B. Elvis Presley, Chuck Berry), Beatlemania (1960er), Hardrock/Heavy Metal (1970er), Punk (1970er), Disco, Hip-Hop (Bronx, 1970er), Techno/elektronische Musik (ab 1980er). Typische Besetzung der Rockband: Gesang, E-Gitarre, E-Bass, Schlagzeug."
+  },
+  {
+   "fach": "Musik",
+   "stufe": "10",
+   "thema": "Instrumentenkunde und Orchester",
+   "tags": [
+    "orchester",
+    "streicher",
+    "holzbläser",
+    "blechbläser",
+    "schlagwerk",
+    "partitur",
+    "transponierende instrumente",
+    "violine",
+    "fagott",
+    "posaune"
+   ],
+   "text": "Streicher: Violine, Viola, Violoncello, Kontrabass. Holzbläser: Flöte, Oboe, Klarinette, Fagott. Blechbläser: Trompete, Horn, Posaune, Tuba. Schlagwerk: u. a. Pauken. Partitur: alle Stimmen untereinander, durch Taktstriche verbunden. Transponierende Instrumente (z. B. Klarinette in B, Horn in F) klingen anders als notiert."
+  },
+  {
+   "fach": "Musik",
+   "stufe": "10",
+   "thema": "Oper und Musiktheater",
+   "tags": [
+    "oper",
+    "arie",
+    "rezitativ",
+    "ouvertüre",
+    "monteverdi",
+    "mozart",
+    "zauberflöte",
+    "wagner",
+    "leitmotiv",
+    "bayreuth",
+    "musical"
+   ],
+   "text": "Oper entsteht um 1600 in Italien (Monteverdi, \"L'Orfeo\" 1607). Bestandteile: Ouvertüre, Rezitativ, Arie, Ensemble, Chor. Mozart: \"Die Zauberflöte\" (1791). Richard Wagner: Musikdrama mit Leitmotiven; Bayreuther Festspiele seit 1876. Musical verbindet Gesang, Tanz und Schauspiel."
+  },
+  {
+   "fach": "Musik",
+   "stufe": "10",
+   "thema": "Tonarten und Quintenzirkel",
+   "tags": [
+    "quintenzirkel",
+    "tonarten",
+    "vorzeichen",
+    "dur",
+    "moll",
+    "parallele tonart",
+    "kreuz",
+    "be",
+    "c-dur",
+    "a-moll"
+   ],
+   "text": "Kreuztonarten: G (1 ♯), D (2), A (3), E (4), H (5), Fis (6). B-Tonarten: F (1 ♭), B (2), Es (3), As (4). Reihenfolge der ♯: Fis Cis Gis Dis Ais Eis His; der ♭: B Es As Des Ges Ces Fes. Die parallele Molltonart liegt eine kleine Terz tiefer (C-Dur ↔ a-Moll)."
+  },
+  {
+   "fach": "Musik",
+   "stufe": "10",
+   "thema": "Programmmusik und Romantik",
+   "tags": [
+    "romantik",
+    "programmmusik",
+    "berlioz",
+    "liszt",
+    "symphonische dichtung",
+    "smetana",
+    "moldau",
+    "musorgski",
+    "bilder einer ausstellung"
+   ],
+   "text": "Programmmusik stellt außermusikalische Inhalte dar. Beispiele: Berlioz \"Symphonie fantastique\" (1830), Liszt (symphonische Dichtung), Smetana \"Die Moldau\" (aus \"Má vlast\"), Mussorgski \"Bilder einer Ausstellung\". Gegenbegriff: absolute Musik ohne Programm."
+  },
+  {
+   "fach": "Musik",
+   "stufe": "10",
+   "thema": "Minimal Music",
+   "tags": [
+    "minimal music",
+    "reich",
+    "glass",
+    "riley",
+    "in c",
+    "phasenverschiebung",
+    "pattern",
+    "wiederholung",
+    "loop"
+   ],
+   "text": "Steve Reich, Philip Glass und Terry Riley (\"In C\", 1964): kurze Patterns werden stark wiederholt und nur allmählich verändert (z. B. Phasenverschiebung). Wirkung: hypnotisch, rhythmisch, wenig harmonische Entwicklung."
+  },
+  {
+   "fach": "Musik",
+   "stufe": "10",
+   "thema": "Filmmusik",
+   "tags": [
+    "filmmusik",
+    "leitmotiv",
+    "underscoring",
+    "mickey-mousing",
+    "williams",
+    "zimmer",
+    "morricone",
+    "soundtrack"
+   ],
+   "text": "Funktionen: Stimmung erzeugen, Figuren und Orte charakterisieren (Leitmotive), Handlung verstärken oder kommentieren. Techniken: Underscoring (Musik unterlegt die Szene), Mickey-Mousing (Musik folgt jeder Bewegung). Bekannte Komponisten: John Williams, Hans Zimmer, Ennio Morricone."
+  },
+  {
+   "fach": "Mathematik",
+   "stufe": "10",
+   "thema": "Bogenmaß und besondere Werte",
+   "tags": [
+    "bogenmaß",
+    "grad",
+    "pi",
+    "sinus",
+    "kosinus",
+    "tangens",
+    "30°",
+    "45°",
+    "60°",
+    "einheitskreis"
+   ],
+   "text": "Umrechnung: 180° = π, 360° = 2π; x (Bogenmaß) = α · π / 180°. Besondere Werte: sin 30° = 1/2, cos 60° = 1/2, sin 45° = cos 45° = √2/2, sin 60° = cos 30° = √3/2, tan 45° = 1. Am Einheitskreis gilt: Punkt P(cos α | sin α)."
+  },
+  {
+   "fach": "Mathematik",
+   "stufe": "10",
+   "thema": "Sinussatz und Kosinussatz",
+   "tags": [
+    "sinussatz",
+    "kosinussatz",
+    "dreieck",
+    "seitenlängen",
+    "winkel",
+    "flächeninhalt",
+    "umkreisradius"
+   ],
+   "text": "Sinussatz: a/sin α = b/sin β = c/sin γ = 2r (r = Umkreisradius). Kosinussatz: c² = a² + b² - 2ab · cos γ (für γ = 90° wird daraus der Satz des Pythagoras). Flächeninhalt: A = 1/2 · a · b · sin γ. Sinussatz bei gegebenen Winkel-Seiten-Paaren, Kosinussatz bei SSS oder SWS."
+  },
+  {
+   "fach": "Mathematik",
+   "stufe": "10",
+   "thema": "Trigonometrische Funktionen",
+   "tags": [
+    "sinusfunktion",
+    "kosinusfunktion",
+    "periode",
+    "amplitude",
+    "tangensfunktion",
+    "schwingung",
+    "f(x)=a sin(b(x-c))+d"
+   ],
+   "text": "Sinus und Kosinus: Periode 2π (360°), Wertemenge [-1; 1]. Sinus ist punktsymmetrisch zum Ursprung, Kosinus achsensymmetrisch zur y-Achse; cos x = sin(x + π/2). Allgemein f(x) = a · sin(b · (x - c)) + d: Amplitude |a|, Periode 2π/|b|, Verschiebung c nach rechts, d nach oben. Tangens: Periode π, Polstellen bei π/2 + k·π."
+  },
+  {
+   "fach": "Mathematik",
+   "stufe": "10",
+   "thema": "Potenzgesetze und Wurzeln",
+   "tags": [
+    "potenzen",
+    "potenzgesetze",
+    "wurzeln",
+    "exponent",
+    "rationale exponenten",
+    "negative exponenten"
+   ],
+   "text": "a^m · a^n = a^(m+n); a^m / a^n = a^(m-n); (a^m)^n = a^(m·n); (a·b)^n = a^n · b^n; a^(-n) = 1/a^n; a^0 = 1 (a ≠ 0); a^(1/n) = n-te Wurzel aus a (a ≥ 0); a^(m/n) = n-te Wurzel aus a^m."
+  },
+  {
+   "fach": "Mathematik",
+   "stufe": "10",
+   "thema": "Exponentialfunktionen",
+   "tags": [
+    "exponentialfunktion",
+    "exponentielles wachstum",
+    "zerfall",
+    "eulersche zahl",
+    "e",
+    "asymptote",
+    "wachstumsfaktor"
+   ],
+   "text": "f(x) = a · b^x mit b > 0, b ≠ 1. Wachstum für b > 1, Zerfall für 0 < b < 1. Graph geht durch (0 | a), die x-Achse ist waagerechte Asymptote. Eulersche Zahl e ≈ 2,718. Prozentuales Wachstum: Faktor b = 1 + p/100. Verdopplungs- und Halbwertszeit sind konstant."
+  },
+  {
+   "fach": "Mathematik",
+   "stufe": "10",
+   "thema": "Logarithmus",
+   "tags": [
+    "logarithmus",
+    "logarithmengesetze",
+    "zehnerlogarithmus",
+    "natürlicher logarithmus",
+    "ln",
+    "lg",
+    "exponentialgleichung"
+   ],
+   "text": "log_b(x) = y ⇔ b^y = x (x > 0). Gesetze: log(u·v) = log u + log v; log(u/v) = log u - log v; log(u^k) = k · log u. lg = Zehnerlogarithmus, ln = Logarithmus zur Basis e. Exponentialgleichung b^x = c: x = log c / log b."
+  },
+  {
+   "fach": "Mathematik",
+   "stufe": "10",
+   "thema": "Zinseszins und Wachstumsprozesse",
+   "tags": [
+    "zinseszins",
+    "kapital",
+    "prozentrechnung",
+    "wachstum",
+    "verdopplungszeit",
+    "halbwertszeit",
+    "endkapital"
+   ],
+   "text": "Endkapital: K_n = K_0 · (1 + p/100)^n. Beispiel: 1000 € bei 3 % Zinsen nach 10 Jahren ≈ 1343,92 €. Verdopplungszeit T: (1 + p/100)^T = 2 → T = log 2 / log(1 + p/100). Ähnlich bei Zerfall mit Faktor kleiner 1."
+  },
+  {
+   "fach": "Mathematik",
+   "stufe": "10",
+   "thema": "Quadratische Funktionen und Gleichungen",
+   "tags": [
+    "quadratische funktion",
+    "parabel",
+    "scheitelpunkt",
+    "scheitelform",
+    "abc-formel",
+    "quadratische ergänzung",
+    "nullstellen",
+    "diskriminante"
+   ],
+   "text": "Normalform f(x) = ax² + bx + c, Scheitelform f(x) = a(x - d)² + e mit Scheitel S(d | e). a > 0: nach oben geöffnet, a < 0: nach unten. Nullstellen: x = (-b ± √(b² - 4ac)) / (2a); D = b² - 4ac entscheidet über 0, 1 oder 2 Lösungen. Quadratische Ergänzung führt auf die Scheitelform."
+  },
+  {
+   "fach": "Mathematik",
+   "stufe": "10",
+   "thema": "Körperberechnung",
+   "tags": [
+    "pyramide",
+    "kegel",
+    "kugel",
+    "zylinder",
+    "prisma",
+    "volumen",
+    "oberfläche",
+    "mantelfläche",
+    "raumgeometrie"
+   ],
+   "text": "Prisma/Zylinder: V = G · h, Zylinder V = π r² h. Pyramide: V = 1/3 · G · h. Kegel: V = 1/3 π r² h, Mantel M = π · r · s mit s = √(r² + h²). Kugel: V = 4/3 π r³, O = 4 π r²."
+  },
+  {
+   "fach": "Mathematik",
+   "stufe": "10",
+   "thema": "Wahrscheinlichkeit: Pfadregeln und bedingte Wahrscheinlichkeit",
+   "tags": [
+    "wahrscheinlichkeit",
+    "laplace",
+    "pfadregel",
+    "baumdiagramm",
+    "vierfeldertafel",
+    "bedingte wahrscheinlichkeit",
+    "unabhängigkeit",
+    "gegenereignis"
+   ],
+   "text": "Laplace: P(E) = günstige / mögliche Ergebnisse. Gegenereignis: P(nicht A) = 1 - P(A). Pfadregeln: Wahrscheinlichkeiten entlang eines Pfades multiplizieren, Pfade eines Ereignisses addieren. Bedingte Wahrscheinlichkeit: P_A(B) = P(A ∩ B) / P(A). Unabhängig: P(A ∩ B) = P(A) · P(B). Vierfeldertafel ordnet Häufigkeiten oder Wahrscheinlichkeiten."
+  },
+  {
+   "fach": "Mathematik",
+   "stufe": "10",
+   "thema": "Kombinatorik",
+   "tags": [
+    "kombinatorik",
+    "fakultät",
+    "permutation",
+    "binomialkoeffizient",
+    "lotto",
+    "ziehen mit zurücklegen",
+    "anordnungen",
+    "variationen"
+   ],
+   "text": "n Objekte lassen sich auf n! Arten anordnen. k aus n mit Reihenfolge: ohne Zurücklegen n!/(n-k)!, mit Zurücklegen n^k. Ohne Reihenfolge, ohne Zurücklegen: Binomialkoeffizient (n über k) = n! / (k! · (n-k)!). Lotto 6 aus 49: 13 983 816 Möglichkeiten."
+  },
+  {
+   "fach": "Mathematik",
+   "stufe": "10",
+   "thema": "Statistik: Lage- und Streuungsmaße",
+   "tags": [
+    "statistik",
+    "mittelwert",
+    "median",
+    "standardabweichung",
+    "boxplot",
+    "spannweite",
+    "quartile",
+    "korrelation"
+   ],
+   "text": "Lagemaße: arithmetisches Mittel, Median (mittlerer Wert der geordneten Liste), Modus. Streuungsmaße: Spannweite, Quartilsabstand, Standardabweichung. Boxplot: Minimum, Q1, Median, Q3, Maximum. Korrelation bedeutet nicht Kausalität."
+  },
+  {
+   "fach": "Mathematik",
+   "stufe": "10",
+   "thema": "Folgen und Reihen",
+   "tags": [
+    "folgen",
+    "arithmetische folge",
+    "geometrische folge",
+    "reihe",
+    "summenformel",
+    "differenz",
+    "quotient"
+   ],
+   "text": "Arithmetische Folge: a_n = a_1 + (n-1) · d, Summe s_n = n · (a_1 + a_n) / 2. Geometrische Folge: a_n = a_1 · q^(n-1), Summe s_n = a_1 · (q^n - 1) / (q - 1) für q ≠ 1. Anwendungen: lineares bzw. exponentielles Wachstum, Sparpläne."
+  },
+  {
+   "fach": "Mathematik",
+   "stufe": "10",
+   "thema": "Strahlensätze und Ähnlichkeit",
+   "tags": [
+    "strahlensatz",
+    "ähnlichkeit",
+    "streckfaktor",
+    "zentrische streckung",
+    "verhältnis"
+   ],
+   "text": "Strahlensätze: Bei parallelen Geraden gilt z. B. ZA/ZA' = ZB/ZB' = AB/A'B'. Ähnliche Figuren haben gleiche Winkel und proportionale Seiten; Streckfaktor k: Längen × k, Flächen × k², Volumina × k³."
+  },
+  {
+   "fach": "Englisch",
+   "stufe": "10",
+   "thema": "Conditional sentences und Wishes",
+   "tags": [
+    "conditional",
+    "if-clause",
+    "type 1",
+    "type 2",
+    "type 3",
+    "mixed conditional",
+    "wish",
+    "would"
+   ],
+   "text": "Type 1: If + simple present, will-future. Type 2: If + simple past, would + infinitive (If I were you, I would go). Type 3: If + past perfect, would have + past participle. Mixed: If I had studied, I would be a doctor now. Wishes: I wish I had more time (present), I wish I had known (past), I wish he would stop (annoyance)."
+  },
+  {
+   "fach": "Englisch",
+   "stufe": "10",
+   "thema": "Gerund oder Infinitive",
+   "tags": [
+    "gerund",
+    "infinitive",
+    "to-infinitive",
+    "-ing form",
+    "enjoy",
+    "avoid",
+    "decide",
+    "stop",
+    "remember",
+    "try"
+   ],
+   "text": "Gerund (-ing) nach enjoy, avoid, finish, suggest, mind, keep, practise; to-infinitive nach want, decide, hope, plan, promise, manage, refuse. Bedeutungsunterschied: stop doing (aufhören) vs. stop to do (anhalten, um zu); remember doing (sich erinnern) vs. remember to do (nicht vergessen); try doing (ausprobieren) vs. try to do (sich bemühen)."
+  },
+  {
+   "fach": "Englisch",
+   "stufe": "10",
+   "thema": "Relative clauses",
+   "tags": [
+    "relative clause",
+    "defining",
+    "non-defining",
+    "who",
+    "which",
+    "that",
+    "whose",
+    "contact clause",
+    "relative pronoun"
+   ],
+   "text": "Defining: notwendige Information, ohne Komma (The man who lives next door). Non-defining: zusätzliche Information, mit Kommas, nie that (My brother, who lives in Berlin, ...). Contact clause: Relativpronomen als Objekt darf entfallen (the book I read). which kann sich auf einen ganzen Satz beziehen (He passed, which surprised us)."
+  },
+  {
+   "fach": "Englisch",
+   "stufe": "10",
+   "thema": "Participle clauses",
+   "tags": [
+    "participle clause",
+    "present participle",
+    "past participle",
+    "having done",
+    "reduced clause"
+   ],
+   "text": "Present participle: Walking home, I met Tom (gleichzeitig). Perfect participle: Having finished my work, I went out (vorzeitig). Past participle (passiv): Written in 1960, the book is still popular. Teilsätze kürzen Hauptsatz oder Nebensatz; gleiches Subjekt erforderlich."
+  },
+  {
+   "fach": "Englisch",
+   "stufe": "10",
+   "thema": "Reported speech",
+   "tags": [
+    "reported speech",
+    "indirect speech",
+    "backshift",
+    "said",
+    "told",
+    "asked",
+    "time expressions",
+    "commands"
+   ],
+   "text": "Backshift: present → past, will → would, present perfect/past → past perfect (He said he was tired). Fragen: He asked if/whether ... bzw. mit Fragewort, ohne Inversion. Befehle: He told me to wait. Zeitangaben: now → then, today → that day, yesterday → the day before, tomorrow → the next day, here → there. Kein Backshift, wenn die Aussage noch gilt."
+  },
+  {
+   "fach": "Englisch",
+   "stufe": "10",
+   "thema": "Future forms",
+   "tags": [
+    "future",
+    "will",
+    "going to",
+    "present progressive",
+    "future progressive",
+    "future perfect",
+    "timetable"
+   ],
+   "text": "will: spontane Entscheidung, Vorhersage ohne Beleg. going to: Plan oder Vorhersage mit Anzeichen. Present progressive: feste Verabredung. Simple present: Fahrpläne. Future progressive: will be doing (zu einem Zeitpunkt in der Zukunft im Gange). Future perfect: will have done (bis zu einem Zeitpunkt abgeschlossen)."
+  },
+  {
+   "fach": "Englisch",
+   "stufe": "10",
+   "thema": "Passive voice in Detail",
+   "tags": [
+    "passive",
+    "passive voice",
+    "modal passive",
+    "personal passive",
+    "have something done",
+    "be + past participle",
+    "agent"
+   ],
+   "text": "Bildung: Form von be + past participle. Perfekt: has been done. Mit Modalverb: must be done. Personal passive: He is said to be rich. Veranlassen: I had my car repaired (have something done). Handelnde mit by: The song was written by her."
+  },
+  {
+   "fach": "Englisch",
+   "stufe": "10",
+   "thema": "Stylistic devices",
+   "tags": [
+    "stylistic devices",
+    "simile",
+    "metaphor",
+    "personification",
+    "hyperbole",
+    "understatement",
+    "irony",
+    "alliteration",
+    "rhetorical question",
+    "climax",
+    "antithesis",
+    "symbolism"
+   ],
+   "text": "Simile (Vergleich mit like/as), metaphor, personification, hyperbole (Übertreibung), understatement (Untertreibung), irony, alliteration, rhetorical question, repetition, climax, antithesis, symbolism. Analyse: Mittel nennen (device), Textstelle belegen, Wirkung erklären (effect)."
+  },
+  {
+   "fach": "Englisch",
+   "stufe": "10",
+   "thema": "Analysing a short story",
+   "tags": [
+    "short story",
+    "plot",
+    "exposition",
+    "rising action",
+    "climax",
+    "falling action",
+    "resolution",
+    "narrator",
+    "point of view",
+    "characterization",
+    "theme",
+    "setting",
+    "mood",
+    "tone"
+   ],
+   "text": "Plot: exposition, rising action, climax, falling action, resolution. Narrator: first-person, third-person limited, omniscient. Characterization: direct (narrator tells) vs. indirect (actions, speech, thoughts). Außerdem: setting, mood, tone, theme, symbolism. Wichtig: Aussagen mit Textstellen belegen."
+  },
+  {
+   "fach": "Englisch",
+   "stufe": "10",
+   "thema": "Writing: essay, comment, summary",
+   "tags": [
+    "essay",
+    "comment",
+    "summary",
+    "introduction",
+    "conclusion",
+    "topic sentence",
+    "linking words",
+    "however",
+    "moreover",
+    "on the other hand",
+    "in conclusion"
+   ],
+   "text": "Essay: introduction (thesis), body paragraphs (topic sentence + arguments + examples), conclusion. Comment: eigene Meinung mit Argumenten. Summary: present tense, eigene Worte, kein direktes Zitat, ca. ein Drittel der Länge. Linking words: however, moreover, therefore, on the other hand, in conclusion."
+  },
+  {
+   "fach": "Englisch",
+   "stufe": "10",
+   "thema": "False friends",
+   "tags": [
+    "false friends",
+    "actual",
+    "eventually",
+    "sensible",
+    "gift",
+    "become",
+    "chef",
+    "handy",
+    "sympathetic",
+    "fehler"
+   ],
+   "text": "actual = tatsächlich (nicht aktuell → current); eventually = schließlich (nicht eventuell → possibly); sensible = vernünftig (nicht sensibel → sensitive); gift = Geschenk (Gift → poison); become = werden (bekommen → get/receive); chef = Koch (Chef → boss); handy = praktisch (Handy → mobile phone); sympathetic = mitfühlend (sympathisch → nice)."
+  },
+  {
+   "fach": "Englisch",
+   "stufe": "10",
+   "thema": "UK and USA: political systems",
+   "tags": [
+    "uk",
+    "usa",
+    "parliament",
+    "monarchy",
+    "house of commons",
+    "house of lords",
+    "president",
+    "congress",
+    "senate",
+    "supreme court",
+    "federalism"
+   ],
+   "text": "UK: parliamentary system and constitutional monarchy; Parliament = House of Commons (elected) and House of Lords; the Prime Minister leads the government. USA: presidential and federal system; Congress = Senate (100 members) and House of Representatives (435 members); President as head of state and government; Supreme Court; 50 states; capital Washington, D.C."
+  },
+  {
+   "fach": "Religion",
+   "stufe": "10",
+   "thema": "Aufbau und Entstehung der Bibel",
+   "tags": [
+    "bibel",
+    "altes testament",
+    "neues testament",
+    "tora",
+    "tanach",
+    "evangelien",
+    "synoptiker",
+    "zwei-quellen-theorie",
+    "logienquelle"
+   ],
+   "text": "Altes Testament: 39 Bücher (evangelisch), 46 mit den deuterokanonischen Büchern (katholisch); jüdisch: Tanach (Tora, Propheten, Schriften). Neues Testament: 27 Bücher (vier Evangelien, Apostelgeschichte, Briefe, Offenbarung). Synoptiker: Markus, Matthäus, Lukas; Zwei-Quellen-Theorie: Markus und die Logienquelle Q sind Quellen von Matthäus und Lukas."
+  },
+  {
+   "fach": "Religion",
+   "stufe": "10",
+   "thema": "Bibelauslegung und historisch-kritische Methode",
+   "tags": [
+    "historisch-kritische methode",
+    "exegese",
+    "textkritik",
+    "literarkritik",
+    "formgeschichte",
+    "redaktionsgeschichte",
+    "gattungen",
+    "gleichnis"
+   ],
+   "text": "Historisch-kritische Methode fragt nach Entstehung und Aussageabsicht der Texte: Textkritik, Literarkritik, Form-, Traditions- und Redaktionsgeschichte. Biblische Gattungen: Erzählung, Gleichnis, Wundererzählung, Hymnus, Brief, Prophetenwort. Wörtliches Lesen und historisch-kritisches Lesen führen zu unterschiedlichen Deutungen."
+  },
+  {
+   "fach": "Religion",
+   "stufe": "10",
+   "thema": "Schöpfung und Naturwissenschaft",
+   "tags": [
+    "schöpfung",
+    "genesis",
+    "urknall",
+    "evolution",
+    "kreationismus",
+    "intelligent design",
+    "komplementarität",
+    "lemaître",
+    "priesterschrift"
+   ],
+   "text": "Gen 1 (Priesterschrift: sechs Tage und Ruhetag) und Gen 2 (jahwistische Erzählung: Adam, Paradies) sind Glaubenstexte, keine Naturkunde. Naturwissenschaft fragt nach dem Wie (z. B. Urknall vor ca. 13,8 Mrd. Jahren, Evolution), der Schöpfungsglaube nach dem Woher und Wozu. Der Urknall wurde von Georges Lemaître, einem katholischen Priester und Physiker, vorgeschlagen. Kreationismus lehnt wissenschaftliche Befunde ab."
+  },
+  {
+   "fach": "Religion",
+   "stufe": "10",
+   "thema": "Kirche im Nationalsozialismus",
+   "tags": [
+    "nationalsozialismus",
+    "bonhoeffer",
+    "bekennende kirche",
+    "barmer erklärung",
+    "von galen",
+    "niemöller",
+    "rupert mayer",
+    "reichskonkordat",
+    "widerstand"
+   ],
+   "text": "Reichskonkordat 1933, Barmer Theologische Erklärung 1934 (Bekennende Kirche). Dietrich Bonhoeffer wurde am 9. April 1945 in Flossenbürg hingerichtet. Bischof Clemens August Graf von Galen predigte 1941 öffentlich gegen die Krankenmorde (\"Aktion T4\"). Martin Niemöller war als Pfarrer in Haft. Pater Rupert Mayer wirkte in München gegen die NS-Politik."
+  },
+  {
+   "fach": "Religion",
+   "stufe": "10",
+   "thema": "Gewissen, Verantwortung und Ethik",
+   "tags": [
+    "gewissen",
+    "ethik",
+    "verantwortungsethik",
+    "gesinnungsethik",
+    "goldene regel",
+    "kategorischer imperativ",
+    "nächstenliebe",
+    "norm",
+    "schuld"
+   ],
+   "text": "Gewissen: innere Instanz für das Beurteilen von Gut und Böse; es kann irren und muss gebildet werden. Goldene Regel (Mt 7,12), Doppelgebot der Liebe (Mk 12,28-34), kategorischer Imperativ (Kant). Gesinnungsethik beurteilt nach der Absicht, Verantwortungsethik nach den Folgen (Max Weber)."
+  },
+  {
+   "fach": "Religion",
+   "stufe": "10",
+   "thema": "Konfessionen und Ökumene",
+   "tags": [
+    "konfessionen",
+    "ökumene",
+    "katholisch",
+    "evangelisch",
+    "orthodox",
+    "sakramente",
+    "priestertum aller gläubigen",
+    "rechtfertigungslehre",
+    "1999"
+   ],
+   "text": "Katholisch: Papst, sieben Sakramente. Evangelisch: zwei Sakramente (Taufe, Abendmahl), Priestertum aller Gläubigen, sola fide/sola scriptura. Orthodox: Patriarchen, Ikonen, Liturgie. Ökumene strebt Verständigung an; Gemeinsame Erklärung zur Rechtfertigungslehre (1999, Augsburg) von katholischer Kirche und Lutherischem Weltbund."
+  },
+  {
+   "fach": "Religion",
+   "stufe": "10",
+   "thema": "Judentum und Islam",
+   "tags": [
+    "judentum",
+    "islam",
+    "tora",
+    "talmud",
+    "koran",
+    "schabbat",
+    "pessach",
+    "jom kippur",
+    "hidschra",
+    "fünf säulen",
+    "abraham",
+    "synagoge",
+    "moschee"
+   ],
+   "text": "Judentum: Tora, Talmud, Schabbat, Feste (Pessach, Jom Kippur), Synagoge. Islam: Koran, Muhammad (ca. 570-632), Hidschra 622 als Beginn der islamischen Zeitrechnung, fünf Säulen (Bekenntnis, Gebet, Almosen, Fasten im Ramadan, Pilgerfahrt), Moschee. Gemeinsamer Bezug auf Abraham (Ibrahim); interreligiöser Dialog."
+  },
+  {
+   "fach": "Religion",
+   "stufe": "10",
+   "thema": "Buddhismus und Hinduismus",
+   "tags": [
+    "buddhismus",
+    "hinduismus",
+    "buddha",
+    "vier edle wahrheiten",
+    "achtfacher pfad",
+    "karma",
+    "samsara",
+    "moksha",
+    "brahman",
+    "veden",
+    "nirwana"
+   ],
+   "text": "Buddhismus: Siddhartha Gautama (Buddha, ca. 5. Jh. v. Chr.); Vier Edle Wahrheiten (Leiden, Ursache, Aufhebung, Weg), Achtfacher Pfad, Ziel: Nirwana. Hinduismus: Veden, Brahman, Karma, Samsara (Wiedergeburt), Moksha (Befreiung), viele Gottheiten (z. B. Vishnu, Shiva)."
+  },
+  {
+   "fach": "Religion",
+   "stufe": "10",
+   "thema": "Gottesfrage und Theodizee",
+   "tags": [
+    "gott",
+    "theodizee",
+    "atheismus",
+    "agnostizismus",
+    "gottesbeweise",
+    "anselm",
+    "thomas von aquin",
+    "feuerbach",
+    "projektion",
+    "epikur",
+    "leid"
+   ],
+   "text": "Theodizee (Leibniz, 1710): Wie lässt sich Leid mit einem guten, allmächtigen Gott vereinbaren? Antworten: Freiheit des Menschen, Mitleiden Gottes, Hoffnung auf Vollendung. Kritik: Feuerbach (Gott als Projektion), Marx, Freud. Gottesbeweise (Anselm, Thomas von Aquin) sind philosophisch umstritten; Atheismus verneint, Agnostizismus hält Gott für unerkennbar."
+  },
+  {
+   "fach": "Religion",
+   "stufe": "10",
+   "thema": "Tod, Sterben und Hoffnung",
+   "tags": [
+    "tod",
+    "sterben",
+    "auferstehung",
+    "palliativmedizin",
+    "hospiz",
+    "patientenverfügung",
+    "sterbehilfe",
+    "trauer",
+    "hoffnung"
+   ],
+   "text": "Christliche Hoffnung: Auferstehung der Toten, Leben bei Gott. Ethische Fragen am Lebensende: Patientenverfügung, Hospiz und Palliativmedizin, Sterbehilfe (aktiv, passiv, indirekt; die Rechtslage prüfen). Trauer braucht Zeit, Rituale und Gemeinschaft."
+  },
+  {
+   "fach": "Religion",
+   "stufe": "10",
+   "thema": "Botschaft Jesu: Bergpredigt und Gleichnisse",
+   "tags": [
+    "jesus",
+    "bergpredigt",
+    "seligpreisungen",
+    "feindesliebe",
+    "gleichnis",
+    "barmherziger samariter",
+    "verlorener sohn",
+    "reich gottes"
+   ],
+   "text": "Bergpredigt (Mt 5-7): Seligpreisungen (Mt 5,3-12), Antithesen (\"Ihr habt gehört ... ich aber sage euch\"), Feindesliebe. Gleichnisse: Barmherziger Samariter (Lk 10,25-37), verlorener Sohn (Lk 15,11-32). Zentrale Botschaft: Anbruch des Reiches Gottes, Zuwendung zu Armen und Ausgegrenzten."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "10",
+   "thema": "Erster Weltkrieg",
+   "tags": [
+    "erster weltkrieg",
+    "sarajevo",
+    "attentat",
+    "entente",
+    "mittelmächte",
+    "schlieffenplan",
+    "verdun",
+    "somme",
+    "versailler vertrag",
+    "1914",
+    "1918"
+   ],
+   "text": "Auslöser: Attentat von Sarajevo am 28. Juni 1914 (Franz Ferdinand). Bündnisse: Entente gegen Mittelmächte. Westfront: Stellungskrieg (Verdun, Somme 1916). 1917: Kriegseintritt der USA. Waffenstillstand am 11. November 1918; Versailler Vertrag am 28. Juni 1919 (Gebietsverluste, Reparationen, Kriegsschuldartikel)."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "10",
+   "thema": "Weimarer Republik",
+   "tags": [
+    "weimarer republik",
+    "novemberrevolution",
+    "weimarer verfassung",
+    "hyperinflation",
+    "hitlerputsch",
+    "dawes-plan",
+    "locarno",
+    "weltwirtschaftskrise",
+    "artikel 48"
+   ],
+   "text": "Novemberrevolution 1918, Ausrufung der Republik am 9. November, Weimarer Verfassung vom 11. August 1919 (Art. 48: Notverordnungen). Krisenjahr 1923: Hyperinflation, Ruhrbesetzung, Hitlerputsch in München (8./9. November). Stabilisierung: Dawes-Plan 1924, Locarno 1925. Weltwirtschaftskrise ab 1929, Präsidialkabinette, 30. Januar 1933 Hitler Reichskanzler."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "10",
+   "thema": "Machtübernahme und Gleichschaltung",
+   "tags": [
+    "machtergreifung",
+    "reichstagsbrand",
+    "ermächtigungsgesetz",
+    "gleichschaltung",
+    "röhm-putsch",
+    "hindenburg",
+    "führer",
+    "1933",
+    "1934"
+   ],
+   "text": "Reichstagsbrand 27. Februar 1933, Reichstagsbrandverordnung (28. Februar) setzt Grundrechte außer Kraft. Ermächtigungsgesetz am 23. März 1933 (SPD stimmt dagegen). Verbot von Parteien und Gewerkschaften, Gleichschaltung. 30. Juni 1934 \"Röhm-Putsch\", nach Hindenburgs Tod (2. August 1934) wird Hitler \"Führer und Reichskanzler\"."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "10",
+   "thema": "NS-Ideologie, Verfolgung und Holocaust",
+   "tags": [
+    "nationalsozialismus",
+    "antisemitismus",
+    "nürnberger gesetze",
+    "reichspogromnacht",
+    "wannsee-konferenz",
+    "holocaust",
+    "auschwitz",
+    "dachau",
+    "kz",
+    "shoa"
+   ],
+   "text": "Rassenideologie und Antisemitismus. Nürnberger Gesetze (15. September 1935), Reichspogromnacht (9./10. November 1938). Das KZ Dachau bei München entstand im März 1933. Wannsee-Konferenz (20. Januar 1942) organisierte die Ermordung der europäischen Juden (Holocaust/Shoa, etwa 6 Millionen Opfer; u. a. Auschwitz-Birkenau, Treblinka). Auch Sinti und Roma, politische Gegner, Menschen mit Behinderung und andere wurden verfolgt."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "10",
+   "thema": "Zweiter Weltkrieg",
+   "tags": [
+    "zweiter weltkrieg",
+    "1939",
+    "polen",
+    "sowjetunion",
+    "pearl harbor",
+    "stalingrad",
+    "d-day",
+    "kapitulation",
+    "hiroshima",
+    "1945"
+   ],
+   "text": "1. September 1939: Überfall auf Polen. 1940 Westfeldzug; 22. Juni 1941 Überfall auf die Sowjetunion; 7. Dezember 1941 Pearl Harbor, Kriegseintritt der USA. Stalingrad (Winter 1942/43) als Wendepunkt. 6. Juni 1944 Landung in der Normandie (D-Day). 8. Mai 1945 Kapitulation Deutschlands; Atombomben auf Hiroshima (6. August) und Nagasaki (9. August 1945); Kapitulation Japans am 2. September 1945."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "10",
+   "thema": "Widerstand gegen den Nationalsozialismus",
+   "tags": [
+    "widerstand",
+    "stauffenberg",
+    "20. juli 1944",
+    "weiße rose",
+    "scholl",
+    "georg elser",
+    "kreisauer kreis",
+    "bürgerbräukeller"
+   ],
+   "text": "Georg Elser verübte am 8. November 1939 im Münchner Bürgerbräukeller ein Attentat auf Hitler. Die Weiße Rose (München, 1942/43: Hans und Sophie Scholl, Christoph Probst u. a.) verteilte Flugblätter; hingerichtet im Februar 1943. 20. Juli 1944: Attentat durch Claus Schenk Graf von Stauffenberg scheitert. Weitere: Kreisauer Kreis, Kirchenvertreter, Einzelne (z. B. Retter von Juden)."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "10",
+   "thema": "Deutschland nach 1945",
+   "tags": [
+    "nachkriegszeit",
+    "potsdamer konferenz",
+    "besatzungszonen",
+    "nürnberger prozesse",
+    "entnazifizierung",
+    "vertreibung",
+    "währungsreform",
+    "berlin-blockade",
+    "luftbrücke",
+    "1949"
+   ],
+   "text": "Potsdamer Konferenz (Juli/August 1945), vier Besatzungszonen, Nürnberger Prozesse ab 20. November 1945, Entnazifizierung. Flucht und Vertreibung von etwa 12 Millionen Deutschen. Währungsreform 20. Juni 1948, Berlin-Blockade 1948/49 mit Luftbrücke. Gründung der Bundesrepublik am 23. Mai 1949, der DDR am 7. Oktober 1949."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "10",
+   "thema": "Kalter Krieg",
+   "tags": [
+    "kalter krieg",
+    "ost-west-konflikt",
+    "truman-doktrin",
+    "marshallplan",
+    "nato",
+    "warschauer pakt",
+    "kubakrise",
+    "wettrüsten",
+    "entspannung",
+    "ostpolitik",
+    "helsinki"
+   ],
+   "text": "Systemkonflikt USA/Westen und Sowjetunion/Ostblock. Truman-Doktrin 1947, Marshallplan 1948, NATO 1949, Warschauer Pakt 1955. Koreakrieg 1950-53, Kubakrise Oktober 1962, Vietnamkrieg. Entspannung: Ostpolitik (Brandt, Kniefall in Warschau 1970), KSZE-Schlussakte Helsinki 1975; NATO-Doppelbeschluss 1979."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "10",
+   "thema": "Die DDR und die Wende 1989/90",
+   "tags": [
+    "ddr",
+    "sed",
+    "stasi",
+    "planwirtschaft",
+    "17. juni 1953",
+    "mauerbau",
+    "mauerfall",
+    "montagsdemonstrationen",
+    "wiedervereinigung",
+    "zwei-plus-vier",
+    "1989",
+    "1990"
+   ],
+   "text": "SED-Staat mit Staatssicherheit und Planwirtschaft. Volksaufstand 17. Juni 1953, Mauerbau 13. August 1961. 1989: Ungarn öffnet die Grenze, Montagsdemonstrationen in Leipzig, 9. November Mauerfall. 18. März 1990 erste freie Volkskammerwahl, 1. Juli Währungsunion, 12. September Zwei-plus-Vier-Vertrag, 3. Oktober 1990 Wiedervereinigung."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "10",
+   "thema": "Bundesrepublik bis 1990",
+   "tags": [
+    "bundesrepublik",
+    "adenauer",
+    "erhard",
+    "brandt",
+    "schmidt",
+    "kohl",
+    "wirtschaftswunder",
+    "westbindung",
+    "studentenbewegung",
+    "1968",
+    "raf"
+   ],
+   "text": "Kanzler: Konrad Adenauer (1949-63, Westbindung), Ludwig Erhard (1963-66, Wirtschaftswunder), Kurt Georg Kiesinger (1966-69), Willy Brandt (1969-74, Ostpolitik), Helmut Schmidt (1974-82), Helmut Kohl (1982-98). Studentenbewegung 1968, Terror der RAF in den 1970ern."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "10",
+   "thema": "Europäische Integration",
+   "tags": [
+    "europäische integration",
+    "montanunion",
+    "römische verträge",
+    "ewg",
+    "maastricht",
+    "euro",
+    "schengen",
+    "osterweiterung",
+    "brexit",
+    "lissabon-vertrag"
+   ],
+   "text": "Montanunion (EGKS) 1951, Römische Verträge 1957 (EWG, Euratom), Maastrichter Vertrag 1992/93 (Europäische Union), Schengen (1985/1995), Euro-Bargeld 2002, Osterweiterung 2004, Vertrag von Lissabon 2009, Brexit (Austritt des Vereinigten Königreichs am 31. Januar 2020)."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "10",
+   "thema": "Dekolonisation",
+   "tags": [
+    "dekolonisation",
+    "kolonien",
+    "indien",
+    "1947",
+    "jahr afrikas",
+    "1960",
+    "algerienkrieg",
+    "bandung",
+    "blockfreie"
+   ],
+   "text": "Nach 1945 endeten die Kolonialreiche: Indien und Pakistan 1947 unabhängig, 1960 \"Jahr Afrikas\" (17 Staaten), Algerienkrieg (1954-1962). Bandung-Konferenz 1955 und Bewegung der Blockfreien. Folgen: Staatengründungen mit Grenzen aus der Kolonialzeit, Entwicklungsprobleme, Stellvertreterkriege im Kalten Krieg."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "10",
+   "thema": "Ende des Ostblocks",
+   "tags": [
+    "gorbatschow",
+    "glasnost",
+    "perestroika",
+    "auflösung sowjetunion",
+    "1991",
+    "ungarn",
+    "paneuropäisches picknick",
+    "jugoslawien"
+   ],
+   "text": "Michail Gorbatschow (ab 1985): Glasnost (Offenheit) und Perestroika (Umbau). 1989: Reformen und Proteste im Ostblock, Grenzöffnung Ungarns (Paneuropäisches Picknick 19. August 1989). Auflösung der Sowjetunion am 26. Dezember 1991. In den 1990er-Jahren Kriege im zerfallenden Jugoslawien."
+  },
+  {
+   "fach": "Geschichte",
+   "stufe": "10",
+   "thema": "Bayern im 20. Jahrhundert",
+   "tags": [
+    "bayern",
+    "eisner",
+    "räterepublik",
+    "freistaat",
+    "verfassung 1946",
+    "heimatvertriebene",
+    "strauß",
+    "olympia 1972",
+    "münchner attentat"
+   ],
+   "text": "Revolution im November 1918 unter Kurt Eisner (Freistaat Bayern), Räterepublik 1919. Hitlerputsch 1923 in München, München \"Hauptstadt der Bewegung\", KZ Dachau. Nach 1945: Bayerische Verfassung (8. Dezember 1946), Aufnahme von Heimatvertriebenen, Wandel vom Agrar- zum Industrie- und Hightech-Land. 1972: Olympische Spiele in München (Attentat am 5. September)."
+  }
+ ]
 }
